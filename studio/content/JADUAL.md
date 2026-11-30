@@ -85,3 +85,18 @@ Semua 21 siaran dipindahkan ke slot kedua (FB 10:00 · TikTok 12:00 · Google 13
 - 2 Dis: 24-barber-bukan-sekadar
 - 3 Dis: 17-lima-jenis-pelanggan
 Video harian biasa untuk 1–3 Dis kekal pada slot asal.
+
+## Tambahan 4 Dis 2026 (Jumaat): haircut-3011, transformasi pelanggan sebenar
+
+Video edit muzik (hip-hop 90 BPM, tanpa suara) dari footage Drive "HAIRCUT 30-11-2026". Pelanggan sebenar, jadi tidak ditanda AI.
+Slot puncak utama hari ini sudah dipakai oleh video siri "air panas atau sejuk", jadi video ini guna puncak kedua setiap platform:
+
+| Masa | Platform | Fail |
+|---|---|---|
+| 12:00 | Instagram Reel | haircut-3011.mp4 |
+| 13:00 | Google Business (photo) | haircut-3011-gbp-30s.mp4 |
+| 16:00 | TikTok | haircut-3011.mp4 |
+| 17:00 | YouTube Short | haircut-3011.mp4 |
+| 19:00 | Facebook Reel | haircut-3011.mp4 |
+| 20:00 | YouTube video 16:9 | haircut-3011-16x9.mp4 |
+| 21:00 | Threads | haircut-3011.mp4 |
