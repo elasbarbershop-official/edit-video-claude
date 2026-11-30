@@ -22,7 +22,6 @@ bad = [f"{k}:{f.get('severity')}:{f.get('code')}:{(f.get('message') or '')[:120]
 open("check-summary.txt", "w").write(f"ok={d.get('ok')}\n" + "\n".join(bad) + "\n")
 EOF
     npx hyperframes render -q delivery -o raw.mp4 > render.log 2>&1 &&
-    ffmpeg -nostdin -v error -y -i raw.mp4 -c:v copy -af "loudnorm=I=-15:TP=-1.5:LRA=11" -ar 48000 -c:a aac -b:a 192k \
-      -movflags +faststart "$out" && rm -f raw.mp4 && echo "rendered $slug" || echo "FAILED $slug"
+    python3 ../../brand/tools/loudnorm.py raw.mp4 "$out" && rm -f raw.mp4 && echo "rendered $slug" || echo "FAILED $slug"
   )
 done

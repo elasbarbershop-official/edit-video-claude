@@ -2094,7 +2094,7 @@
    "subseries": "Bisnes Di Sebalik Gunting",
    "style": "stickman",
    "title": "Jualan RM30,000 sebulan, tetapi berapa keuntungan sebenar?",
-   "status": "Script",
+   "status": "Review",
    "slug": "68-untung-sebenar-rm30k",
    "needs_fact_check": false,
    "group": "biz",
@@ -2104,6 +2104,10 @@
     {
      "date": "2026-11-30",
      "status": "Script"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Review"
     }
    ],
    "priority": 3
