@@ -11,13 +11,13 @@ from html import escape
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from footage_reel import ROOT, NAVY, YEL, CREAM, sh, dur, f2, fit, scaffold  # noqa: E402
 
-BEAT = 0.6  # elas-trap-100: 100 BPM, downbeat at 0
+BEAT = 0.6  # default: elas-trap-100 (100 BPM, downbeat at 0); an edit may set its own "bpm" and "offset"
 
 # shot: clip, media start, beats, focus y (portrait), landscape focus y, transition, speed
 # transitions: punch (zoom slam), flash (white flash), shake (whip + tilt), drift (plain cut, slow push)
 EDITS = {
     "haircut-3011": dict(
-        title="Transformasi: panjang ke fade bertekstur", music="elas-trap-100",
+        title="Transformasi: panjang ke fade bertekstur", music="elas-hiphop-90", bpm=90, offset=0.028,
         shots=[
             ("c05", 3.0, 4, 0.40, 0.47, "punch", 1.0),     # hook: final look first
             ("c04", 0.0, 4, 0.33, 0.40, "flash", 1.0),     # SEBELUM: long top clipped up
@@ -48,8 +48,9 @@ EDITS = {
 
 def plan(edit):
     t, shots = 0.0, []
+    beat = 60 / edit["bpm"] if "bpm" in edit else BEAT
     for i, (c, ms, beats, fy, lfy, tr, sp) in enumerate(edit["shots"]):
-        d = beats * BEAT
+        d = beats * beat
         shots.append(dict(i=i, clip=c, ms=ms, dur=round(d, 2), start=round(t, 2), fy=fy, lfy=lfy, tr=tr, sp=sp))
         t += d
     outro = round(t - 0.4, 2)  # last shot runs 0.4 s past the outro start
@@ -171,7 +172,7 @@ def html(edit, shots, outro, land):
       <!-- SFX -->
       {nl.join(sfx_html)}
       <!-- MUSIC: brand/music/{music}.mp3 looped; no voiceover, music leads, fade-out under the outro -->
-      <audio id="music-bed" class="clip" src="assets/music/{music}-60s.mp3" data-start="0" data-duration="{f2(total)}" data-volume="0.8" data-fade-out="1.6" data-track-index="9"></audio>
+      <audio id="music-bed" class="clip" src="assets/music/{music}-60s.mp3" data-start="0" data-duration="{f2(total)}" data-media-start="{f2(edit.get('offset', 0))}" data-volume="0.8" data-fade-out="1.6" data-track-index="9"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {{}};
@@ -210,7 +211,7 @@ def main():
     open(f"{land}/index.html", "w").write(html(edit, shots, outro, True)[0])
     rows = "\n".join(f"| {s['start']:.1f}–{s['start']+s['dur']:.1f} | {s['clip']} @{s['ms']}s | {s['tr']} | {s['sp']}× |" for s in shots)
     open(f"{proj}/SHOTS.md", "w").write(
-        f"# {edit['title']} ({total:.1f} s)\n\nEdit muzik tanpa suara: {edit['music']} (100 BPM, potong ikut rentak 0.6 s). "
+        f"# {edit['title']} ({total:.1f} s)\n\nEdit muzik tanpa suara: {edit['music']} ({edit.get('bpm', 100)} BPM, potong ikut rentak). "
         f"Satu pelanggan, satu barber. Logo outro bermula pada {outro:.2f} s.\n\n| Masa | Klip | Transisi | Laju |\n|---|---|---|---|\n{rows}\n\n"
         "Dijana oleh `brand/tools/music_edit.py`.\n")
     print(f"{name}: {total:.2f}s, outro at {outro}")

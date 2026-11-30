@@ -11,7 +11,7 @@ Elas Barbershop social reels (1080×1920, Malay).
    point so the wipe reveals over it. Never edit the outro inside a project; change the master in
    `brand/elas-outro/` and re-install it everywhere.
 2. **Background music on every video.** Bed tracks are in `brand/music/` (`elas-lofi-90.mp3` default,
-   `elas-trap-100.mp3` energetic). They are 30 s seamless loops: extend to the film length with
+   `elas-trap-100.mp3` energetic, `elas-hiphop-90.mp3` upbeat hip-hop for music-only footage edits, 40 s, not a loop). They are 30 s seamless loops: extend to the film length with
    ffmpeg `-stream_loop`, put them in the root as `<audio id="music-bed">`, about 0.25 volume under
    voice, raised to about 0.6 over the outro, with a fade-out at the end.
 3. Colours: navy `#091936`, yellow `#FFBA00`, off-white `#FAF8F2`. Font: Montserrat 800/900.
