@@ -1163,3 +1163,443 @@ Rancang buka cawangan? Komen "CAWANGAN" ✂️
 #BisnesBarber #UsahawanMalaysia #DiSebalikKerusiBarber #ElasBarbershop
 """),
 ]
+
+# ---------------------------------------------------------------- Studio v2 batch 2 (6-12 Feb 2027: topics 92, 148, 6, 118, 76, 130, 151)
+O_, M_, P_, A_ = "KISAH DI SEBALIK GUNTING", "BARBER DIGITAL", "DRAMA BARBERSHOP", "SAINS RAMBUT"
+VIDEOS += [
+ V("73-jangkitan-peralatan", J_, 92, ["#kebersihan", "#barbershop", "#kesihatankulit", "#DiSebalikKerusiBarber", "#IlmuBarber"], [
+   hook("Bolehkah jangkitan kulit merebak melalui peralatan barber?", ["JANGKITAN KULIT", "MELALUI", "ALAT BARBER?"], [2], "razor", "Jawapannya: boleh"),
+   rows("Jabatan kesihatan New South Wales di Australia menyatakan, jangkitan kulit seperti kurap dan impetigo boleh merebak apabila peralatan tidak dibersihkan antara pelanggan. Ulasan kajian juga menyatakan, pisau cukur yang digunakan semula tanpa dibasmi kuman meningkatkan risiko jangkitan melalui darah, seperti hepatitis B dan C.",
+        "Apa yang boleh merebak?", [
+            dict(icon="scalp", label="KURAP", desc="Jangkitan kulat kulit kepala & janggut.", cue="kurap"),
+            dict(icon="bandage", label="IMPETIGO", desc="Jangkitan bakteria pada kulit.", cue="impetigo"),
+            dict(icon="razor", label="PISAU GUNA SEMULA", desc="Risiko jangkitan melalui darah.", cue="pisau")]),
+   point("Ramai pembawa kuman nampak sihat. Sebab itu langkah kebersihan perlu untuk setiap pelanggan, bukan hanya yang nampak sakit.",
+         ["NAMPAK", "SIHAT"], "Kebersihan untuk SEMUA pelanggan", "person", "pembawa"),
+   tts(tip("Cara selamat: bilah dibersihkan dan dibasmi kuman antara pelanggan, dan pisau cukur pakai buang untuk setiap pelanggan. Jika ada ruam atau luka yang tidak sembuh selepas bercukur, jumpa doktor.",
+           ["PISAU BARU", "SETIAP PELANGGAN"], "Ruam tak sembuh? Jumpa doktor", "check", "pakai"),
+       "Cara selamat: <break time=\"0.3s\" /> bilah dibersihkan dan dibasmi kuman antara pelanggan, dan pisau cukur pakai buang untuk setiap pelanggan. Jika ada ruam atau luka yang tidak sembuh selepas bercukur, jumpa doktor."),
+   cta("Barber anda guna pisau baru setiap kali? Komen BARU.", ["Barber anda guna", "pisau baru?"], "BARU", "Kongsi pengalaman!"),
+ ], voice="pendidikan", caption="""# Caption — 73-jangkitan-peralatan (Barber Bersih, Pelanggan Selamat · #92)
+
+## TikTok
+
+Boleh ke jangkitan kulit merebak melalui alat barber? 😳
+Tengok sampai habis 👇
+Barber anda guna pisau baru setiap kali? Komen "BARU" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan #IlmuBarber #fyp #barbershopmalaysia
+
+## Instagram
+
+Bolehkah jangkitan kulit merebak melalui peralatan barber? 👇
+
+✂️ NSW Health (Australia): kurap & impetigo boleh merebak bila alat tak dibersihkan antara pelanggan
+✨ Pisau cukur guna semula tanpa dibasmi kuman: risiko jangkitan melalui darah (hepatitis B & C)
+⏳ Ramai pembawa kuman nampak sihat, jadi kebersihan untuk SETIAP pelanggan
+💡 Bilah dibasmi kuman + pisau cukur pakai buang setiap pelanggan
+
+Ruam atau luka tak sembuh selepas bercukur? Jumpa doktor.
+
+Save & share. Barber anda guna pisau baru? Komen "BARU" 📩
+
+Sumber: NSW Health; ulasan jangkitan di barbershop (PMC11836655).
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan #IlmuBarber #PenjagaanRambut #kesihatankulit #barbershopmalaysia #barbermalaysia #reelsmalaysia #tipsrambut
+
+## Facebook
+
+Anda pernah terfikir, adakah alat yang barber guna pada pelanggan sebelum anda betul-betul bersih?
+
+Jabatan kesihatan NSW di Australia menyatakan jangkitan kulit seperti kurap dan impetigo boleh merebak apabila peralatan tidak dibersihkan antara pelanggan. Ulasan kajian pula menyatakan pisau cukur yang digunakan semula tanpa dibasmi kuman meningkatkan risiko jangkitan melalui darah. Dan ramai pembawa kuman nampak sihat.
+
+Sebab itu bilah perlu dibasmi kuman dan pisau cukur pakai buang perlu ditukar untuk setiap pelanggan. Apa yang anda perhatikan bila bercukur di barbershop? Kongsi di komen 👇
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan
+
+## YouTube Shorts
+
+Tajuk: Jangkitan Kulit Boleh Merebak Melalui Alat Barber? | Kebersihan Barbershop
+Penerangan: Kurap, impetigo dan risiko pisau cukur guna semula, serta langkah kebersihan antara pelanggan. Bukan nasihat perubatan. Sumber: NSW Health; PMC11836655. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: kebersihan barbershop, jangkitan kulit, pisau cukur, barber Malaysia
+
+## Threads
+
+Boleh ke jangkitan kulit merebak melalui alat barber? 😳
+Tengok sampai habis 👇
+Barber anda guna pisau baru setiap kali? Komen "BARU" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan #IlmuBarber
+"""),
+ V("74-pengorbanan-bisnes", O_, 148, ["#kisah", "#usahawan", "#bisneskecil", "#DiSebalikKerusiBarber", "#motivasi"], [
+   dict(t="shop", vo="Ini kisah rekaan, tetapi mungkin dekat dengan kehidupan ramai pemilik kedai. Hafiz membuka kedai gunting rambut pertamanya di sebuah taman perumahan.",
+        lines=["KISAH REKAAN:", "DI SEBALIK", "SEBUAH KEDAI"], hl=[2]),
+   point("Orang nampak kedainya penuh. Tetapi tiada siapa nampak dia membuka kedai seawal pagi, dan menutupnya lewat malam.",
+         ["BUKA AWAL,", "TUTUP LEWAT"], "Yang orang tak nampak", "clock", "awal"),
+   point("Bila jualan perlahan, gaji pekerja dibayar dahulu. Gajinya sendiri, kemudian.",
+         ["GAJI PEKERJA", "DAHULU"], "Gaji sendiri, kemudian", "coin", "gaji"),
+   point("Hari jadi anak, majlis keluarga, cuti hujung minggu. Banyak yang terlepas, demi pelanggan yang sudah menempah.",
+         ["MASA YANG", "TERLEPAS"], "Majlis keluarga & cuti", "calendar", "keluarga"),
+   tts(tip("Di sebalik setiap perniagaan kecil, ada pengorbanan yang tidak dilihat. Hargailah mereka, dan sokonglah perniagaan tempatan.",
+           ["SOKONG BISNES", "TEMPATAN"], "Hargai pengorbanan mereka", "thumb", "sokonglah"),
+       "Di sebalik setiap perniagaan kecil, <break time=\"0.5s\" /> ada pengorbanan yang tidak dilihat. Hargailah mereka, dan sokonglah perniagaan tempatan."),
+   follow("Ikuti kami untuk lebih banyak cerita di sebalik kerusi barber.", ["Ikuti kami untuk", "cerita di sebalik", "kerusi barber"], "Lebih daripada sekadar gunting rambut"),
+ ], voice="emosi", handle="@elasbarbershop.official", tagline="Lebih daripada sekadar gunting rambut.", caption="""# Caption — 74-pengorbanan-bisnes (Kisah Di Sebalik Gunting · #148)
+
+## TikTok
+
+Orang nampak kedai penuh… tapi tak nampak pengorbanannya 🥲
+Tengok sampai habis 👇
+Tag pemilik bisnes kecil yang anda hargai ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #UsahawanMalaysia #bisneskecil #fyp #motivasi
+
+## Instagram
+
+Pengorbanan yang tidak dilihat di sebalik sebuah perniagaan 👇
+(Kisah rekaan, tetapi dekat dengan ramai pemilik kedai.)
+
+✂️ Buka kedai seawal pagi, tutup lewat malam
+✨ Bila jualan perlahan: gaji pekerja dahulu, gaji sendiri kemudian
+⏳ Hari jadi anak, majlis keluarga, cuti hujung minggu… banyak yang terlepas
+
+Di sebalik setiap perniagaan kecil, ada pengorbanan yang tidak dilihat. Hargai mereka & sokong bisnes tempatan 🤝
+
+Save & share pada pemilik bisnes yang anda kenal.
+
+#DiSebalikKerusiBarber #ElasBarbershop #UsahawanMalaysia #bisneskecil #sokongbisnestempatan #motivasi #barbermalaysia #kisahinspirasi #BarberMalaysia #reelsmalaysia
+
+## Facebook
+
+Ini kisah rekaan tentang Hafiz, pemilik sebuah kedai gunting rambut di taman perumahan. Orang nampak kedainya penuh. Tapi tiada siapa nampak dia buka kedai seawal pagi dan tutup lewat malam. Bila jualan perlahan, gaji pekerja dibayar dulu, gajinya sendiri kemudian. Hari jadi anak dan majlis keluarga banyak yang terlepas.
+
+Kisah ini rekaan, tetapi ramai pemilik bisnes kecil akan rasa dekat dengannya. Siapa pemilik bisnes kecil yang anda nak hargai hari ini? Tag atau ceritakan di komen 👇
+
+#DiSebalikKerusiBarber #ElasBarbershop #UsahawanMalaysia
+
+## YouTube Shorts
+
+Tajuk: Pengorbanan Yang Tidak Dilihat Di Sebalik Sebuah Perniagaan | Kisah Rekaan
+Penerangan: Kisah rekaan tentang seorang pemilik kedai gunting rambut dan pengorbanan di sebalik perniagaan kecil. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: kisah usahawan, bisnes kecil, pemilik kedai, motivasi
+
+## Threads
+
+Orang nampak kedai penuh… tapi tak nampak pengorbanannya 🥲
+Tengok sampai habis 👇
+Tag pemilik bisnes kecil yang anda hargai ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #UsahawanMalaysia #bisneskecil
+"""),
+ V("75-tak-cuci-7-hari", A_, 6, ["#penjagaanrambut", "#kulitkepala", "#tipsrambut", "#DiSebalikKerusiBarber", "#SainsRambut"], [
+   hook("Apa yang berlaku jika anda tidak mencuci rambut selama tujuh hari?", ["7 HARI", "TAK CUCI", "RAMBUT?"], [2], "shower", "Ini yang berlaku"),
+   rows("Kulit kepala menghasilkan minyak semula jadi yang dipanggil sebum. Bila tidak dicuci, minyak ini mula terkumpul. Lama-kelamaan, rambut nampak leper dan berminyak. Bersama peluh dan kotoran, ia boleh menyebabkan bau dan rasa gatal.",
+        "Hari demi hari", [
+            dict(icon="oil", label="MINYAK TERKUMPUL", desc="Sebum kulit kepala bertambah.", cue="minyak"),
+            dict(icon="hair-texture", label="LEPER & BERMINYAK", desc="Rambut hilang isipadu.", cue="leper"),
+            dict(icon="scalp", label="BAU & GATAL", desc="Minyak + peluh + kotoran.", cue="bau")]),
+   point("Tetapi kekerapan mencuci bergantung pada jenis kulit kepala. Menurut Akademi Dermatologi Amerika, kulit kepala yang berminyak mungkin perlu dicuci setiap hari.",
+         ["IKUT JENIS", "KULIT KEPALA"], "Berminyak: mungkin setiap hari", "drop", "bergantung"),
+   point("Dan kelemumur bukan semestinya tanda tidak menjaga kebersihan. Ia boleh berpunca daripada kulit berminyak dan faktor lain.",
+         ["KELEMUMUR", "≠ KOTOR"], "Banyak faktor lain", "scalp", "kelemumur"),
+   tip("Cuci ikut keperluan kulit kepala anda. Jika gatal atau bersisik berpanjangan, jumpa doktor kulit.",
+       ["CUCI IKUT", "KEPERLUAN"], "Berpanjangan? Jumpa doktor kulit", "shower", "keperluan"),
+   cta("Anda cuci rambut berapa kali seminggu? Komen BERAPA.", ["Cuci rambut", "berapa kali?"], "BERAPA", "Kongsi rutin anda!"),
+ ], voice="pendidikan", caption="""# Caption — 75-tak-cuci-7-hari (Sains Rambut · #6)
+
+## TikTok
+
+7 hari tak cuci rambut… apa jadi? 😬
+Tengok sampai habis 👇
+Anda cuci rambut berapa kali seminggu? Komen "BERAPA" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #PenjagaanRambut #SainsRambut #fyp #tipsrambut
+
+## Instagram
+
+Apa berlaku kalau tak cuci rambut selama 7 hari? 👇
+
+✂️ Sebum (minyak semula jadi kulit kepala) terkumpul
+✨ Rambut nampak leper & berminyak; bersama peluh & kotoran boleh jadi bau & gatal
+⏳ Kekerapan mencuci ikut jenis kulit kepala: yang berminyak mungkin perlu setiap hari (American Academy of Dermatology)
+💡 Kelemumur bukan semestinya tanda kotor, banyak faktor lain
+
+Gatal atau bersisik berpanjangan? Jumpa doktor kulit.
+
+Save & share. Anda cuci berapa kali seminggu? Komen "BERAPA" 📩
+
+Sumber: American Academy of Dermatology (aad.org).
+
+#DiSebalikKerusiBarber #ElasBarbershop #PenjagaanRambut #SainsRambut #tipsrambut #kulitkepala #rambutlelaki #hairtipsmalaysia #lelakimalaysia #reelsmalaysia
+
+## Facebook
+
+Ada orang cuci rambut setiap hari, ada yang seminggu sekali. Jadi apa sebenarnya berlaku kalau 7 hari tak cuci?
+
+Kulit kepala hasilkan minyak semula jadi (sebum). Bila tak dicuci, ia terkumpul, rambut nampak leper dan berminyak, dan bersama peluh boleh jadi bau dan gatal. Tapi kekerapan mencuci bergantung pada jenis kulit kepala. American Academy of Dermatology menyatakan kulit kepala berminyak mungkin perlu dicuci setiap hari. Dan kelemumur bukan semestinya sebab kotor.
+
+Anda pula, berapa kali seminggu cuci rambut? Kongsi di komen 👇
+
+#DiSebalikKerusiBarber #ElasBarbershop #PenjagaanRambut
+
+## YouTube Shorts
+
+Tajuk: Apa Jadi Kalau 7 Hari Tak Cuci Rambut? | Sains Rambut
+Penerangan: Sebum, rambut berminyak, bau dan gatal, serta berapa kerap patut cuci ikut jenis kulit kepala. Sumber: American Academy of Dermatology. Bukan nasihat perubatan. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: cuci rambut, kulit kepala berminyak, kelemumur, penjagaan rambut lelaki
+
+## Threads
+
+7 hari tak cuci rambut… apa jadi? 😬
+Tengok sampai habis 👇
+Anda cuci rambut berapa kali seminggu? Komen "BERAPA" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #PenjagaanRambut #SainsRambut
+"""),
+ V("76-kerusi-kosong-ada-kos", D_, 118, ["#bisnesbarber", "#usahawanmalaysia", "#tipsbisnes", "#DiSebalikKerusiBarber", "#barbershopmalaysia"], [
+   dict(t="shop", vo="Kerusi barber yang kosong nampak tidak merugikan apa-apa. Hakikatnya, setiap kerusi kosong ada kosnya.",
+        lines=["KERUSI KOSONG,", "ADA KOSNYA?"], hl=[1]),
+   rows("Ini contoh ilustrasi. Sewa ruang untuk satu kerusi, seribu dua ratus ringgit sebulan. Gaji asas barber, seribu lapan ratus. Utiliti dan peralatan, lima ratus.",
+        "Kos tetap 1 kerusi (contoh ilustrasi)", [
+            dict(icon="shop", label="SEWA RUANG", desc="RM1,200 sebulan", cue="sewa"),
+            dict(icon="coin", label="GAJI ASAS", desc="RM1,800 sebulan", cue="gaji"),
+            dict(icon="bolt", label="UTILITI & ALAT", desc="RM500 sebulan", cue="utiliti")]),
+   tts(point("Jumlahnya tiga ribu lima ratus ringgit sebulan. Jika kedai dibuka dua puluh enam hari, kerusi itu kos kira-kira seratus tiga puluh lima ringgit sehari, ada pelanggan atau tidak.",
+             ["±RM135", "SEHARI"], "Contoh ilustrasi: ada pelanggan atau tidak", "clock", "sehari"),
+       "Jumlahnya tiga ribu lima ratus ringgit sebulan. Jika kedai dibuka dua puluh enam hari, kerusi itu kos kira-kira seratus tiga puluh lima ringgit sehari, <break time=\"0.4s\" /> ada pelanggan atau tidak."),
+   point("Pada harga dua puluh lima ringgit satu potongan, kerusi itu perlukan kira-kira enam pelanggan sehari, hanya untuk menampung kos tetapnya.",
+         ["±6 PELANGGAN", "SEHARI"], "Baru tampung kos tetap (ilustrasi)", "person", "enam"),
+   tip("Penyelesaiannya, isi waktu lengang dengan tempahan, promosi waktu sunyi, dan servis tambahan.",
+       ["ISI WAKTU", "LENGANG"], "Tempahan, promosi sunyi, servis tambahan", "calendar", "lengang"),
+   cta("Berapa pelanggan sehari untuk satu kerusi di kedai anda? Komen KERUSI.", ["Berapa pelanggan", "sehari?"], "KERUSI", "Kami jawab!"),
+ ], voice="perniagaan", caption="""# Caption — 76-kerusi-kosong-ada-kos (Bisnes Di Sebalik Gunting · #118)
+
+## TikTok
+
+Kerusi barber kosong pun ada kos? 😮
+Tengok sampai habis 👇
+Berapa pelanggan sehari untuk satu kerusi? Komen "KERUSI" ✂️
+
+#BisnesBarber #UsahawanMalaysia #DiSebalikKerusiBarber #ElasBarbershop #fyp #barbershopmalaysia
+
+## Instagram
+
+Kenapa setiap kerusi barber yang kosong ada kosnya? 👇
+
+✂️ Contoh ilustrasi kos tetap satu kerusi: sewa RM1,200 + gaji asas RM1,800 + utiliti & alat RM500 = RM3,500 sebulan
+✨ Buka 26 hari → kira-kira RM135 sehari, ada pelanggan atau tidak
+⏳ Pada RM25 satu potongan → kira-kira 6 pelanggan sehari hanya untuk tampung kos tetap
+💡 Isi waktu lengang: tempahan, promosi waktu sunyi, servis tambahan
+
+Save untuk rujukan & share pada rakan usahawan. Komen "KERUSI" atau DM kami 📩
+
+*Semua angka ialah contoh ilustrasi, bukan angka sebenar Ela's Barbershop.
+
+#BisnesBarber #UsahawanMalaysia #DiSebalikKerusiBarber #ElasBarbershop #barbershopmalaysia #barbermalaysia #tipsbisnes #bisneskecil #pengurusankewangan #reelsmalaysia
+
+## Facebook
+
+Kerusi kosong nampak macam tak rugi apa-apa. Tapi sewa, gaji asas, utiliti dan peralatan tetap perlu dibayar, ada pelanggan atau tidak.
+
+Dalam contoh ilustrasi kami, satu kerusi kos sekitar RM3,500 sebulan, atau kira-kira RM135 sehari jika kedai dibuka 26 hari. Pada RM25 satu potongan, kerusi itu perlukan kira-kira 6 pelanggan sehari hanya untuk tampung kos tetapnya. (Contoh ilustrasi sahaja, bukan angka sebenar Ela's Barbershop.)
+
+Pemilik kedai, macam mana anda isi waktu lengang? Kongsi idea di komen 👇
+
+#BisnesBarber #UsahawanMalaysia #ElasBarbershop
+
+## YouTube Shorts
+
+Tajuk: Kenapa Kerusi Barber Kosong Pun Ada Kos? | Bisnes Barber
+Penerangan: Simulasi kos tetap satu kerusi barber dan berapa pelanggan sehari diperlukan untuk menampungnya. Angka ialah contoh ilustrasi. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: bisnes barber, kos tetap, pulang modal, usahawan Malaysia
+
+## Threads
+
+Kerusi barber kosong pun ada kos? 😮
+Tengok sampai habis 👇
+Berapa pelanggan sehari untuk satu kerusi? Komen "KERUSI" ✂️
+
+#BisnesBarber #UsahawanMalaysia #DiSebalikKerusiBarber #ElasBarbershop
+"""),
+ V("77-pelanggan-menghilang", H_, 76, ["#psikologi", "#servispelanggan", "#barberlife", "#DiSebalikKerusiBarber", "#bisnesbarber"], [
+   hook("Kenapa sesetengah pelanggan tidak mengadu, tetapi terus menghilang?", ["TAK MENGADU,", "TERUS", "MENGHILANG?"], [2], "stress", "Kenapa ini berlaku?"),
+   point("Satu kajian peruncitan yang dilaporkan oleh Wharton mendapati ramai pelanggan yang tidak berpuas hati memilih untuk diam, kerana mengadu terasa terlalu menyusahkan.",
+         ["MENGADU", "MENYUSAHKAN"], "Lebih mudah diam", "chat", "kajian"),
+   point("Daripada pemerhatian di kedai, ada juga yang segan, tidak mahu bergaduh, atau rasa tiada apa yang akan berubah.",
+         ["SEGAN &", "TAK MAHU GADUH"], "Pemerhatian biasa di kedai", "talk", "segan"),
+   point("Mereka tidak berkata apa-apa. Mereka cuma tidak kembali, dan mungkin bercerita kepada kawan.",
+         ["DIAM,", "TAK KEMBALI"], "Senyap tetapi merugikan", "cross", "kembali"),
+   tts(tip("Jadi, jangan tunggu aduan. Tanya pendapat pelanggan selepas setiap potongan, dan permudahkan mereka memberi maklum balas.",
+           ["TANYA", "DULU"], "Mudahkan maklum balas", "check", "tanya"),
+       "Jadi, <break time=\"0.4s\" /> jangan tunggu aduan. Tanya pendapat pelanggan selepas setiap potongan, dan permudahkan mereka memberi maklum balas."),
+   cta("Pernah diam dan tak kembali ke barber? Komen SENYAP.", ["Pernah diam", "& tak kembali?"], "SENYAP", "Kongsi cerita!"),
+ ], voice="psikologi", caption="""# Caption — 77-pelanggan-menghilang (Psikologi Di Sebalik Kerusi · #76)
+
+## TikTok
+
+Pelanggan tak puas hati… tapi tak cakap apa-apa, terus hilang 🤐
+Tengok sampai habis 👇
+Pernah diam dan tak kembali ke barber? Komen "SENYAP" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #BisnesBarber #psikologi #fyp #barbershopmalaysia
+
+## Instagram
+
+Kenapa sesetengah pelanggan tak mengadu, tapi terus menghilang? 👇
+
+✂️ Kajian peruncitan (dilaporkan Wharton): ramai yang tak puas hati pilih diam, sebab mengadu terasa menyusahkan
+✨ Pemerhatian di kedai: segan, tak mahu bergaduh, atau rasa tiada apa akan berubah
+⏳ Mereka tak cakap apa-apa, cuma tak kembali, dan mungkin bercerita pada kawan
+💡 Jangan tunggu aduan: tanya pendapat selepas setiap potongan & mudahkan maklum balas
+
+Save & share pada rakan pemilik kedai. Komen "SENYAP" kalau anda pernah buat begini 📩
+
+Sumber: Knowledge at Wharton, Retail Customer Dissatisfaction Study (2006).
+
+#DiSebalikKerusiBarber #ElasBarbershop #BisnesBarber #psikologi #servispelanggan #barbermalaysia #barbershopmalaysia #UsahawanMalaysia #DuniaBarber #reelsmalaysia
+
+## Facebook
+
+Pernah tak anda kurang puas hati dengan potongan rambut, tapi senyap sahaja… dan lepas tu tak datang lagi ke kedai tu?
+
+Satu kajian peruncitan yang dilaporkan oleh Wharton mendapati ramai pelanggan yang tidak berpuas hati memilih untuk diam, kerana mengadu terasa terlalu menyusahkan. Di kedai pula, ada yang segan atau tak mahu bergaduh. Mereka cuma tak kembali.
+
+Untuk pemilik kedai: jangan tunggu aduan. Tanya pendapat selepas setiap potongan. Untuk pelanggan: barber yang baik memang mahu tahu. Anda pernah senyap dan tak kembali? Kongsi di komen 👇
+
+#DiSebalikKerusiBarber #ElasBarbershop #BisnesBarber
+
+## YouTube Shorts
+
+Tajuk: Kenapa Pelanggan Tak Mengadu Tapi Terus Hilang? | Psikologi Pelanggan
+Penerangan: Kenapa ramai pelanggan yang tidak berpuas hati memilih untuk diam, dan cara barbershop boleh mendapatkan maklum balas. Sumber: Knowledge at Wharton (2006). Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: psikologi pelanggan, servis pelanggan, maklum balas, bisnes barber
+
+## Threads
+
+Pelanggan tak puas hati… tapi tak cakap apa-apa, terus hilang 🤐
+Tengok sampai habis 👇
+Pernah diam dan tak kembali ke barber? Komen "SENYAP" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #BisnesBarber #psikologi
+"""),
+ V("78-robot-ganti-barber", M_, 130, ["#teknologi", "#AI", "#masadepan", "#DiSebalikKerusiBarber", "#BarberDigital"], [
+   hook("Apa akan berlaku jika robot menggantikan barber?", ["ROBOT", "GANTI", "BARBER?"], [2], "bolt", "Jom fikir sejenak"),
+   rows("Teknologi sudah membantu barbershop hari ini, melalui tempahan dan giliran digital, rekod pelanggan, dan aplikasi cadangan gaya rambut.",
+        "Teknologi yang sudah membantu", [
+            dict(icon="calendar", label="TEMPAHAN & GILIRAN", desc="Tempah dan tunggu giliran secara digital.", cue="tempahan"),
+            dict(icon="book", label="REKOD PELANGGAN", desc="Sejarah potongan & pilihan gaya.", cue="rekod"),
+            dict(icon="camera", label="CADANGAN GAYA", desc="Aplikasi cuba gaya rambut.", cue="aplikasi")]),
+   point("Tetapi menggunting rambut memerlukan tangan yang mahir, mata yang teliti, dan keupayaan menyesuaikan gaya dengan bentuk kepala setiap orang.",
+         ["TANGAN &", "MATA MAHIR"], "Setiap kepala berbeza", "scissors", "tangan"),
+   point("Dan ramai pelanggan datang bukan sekadar untuk potongan, tetapi untuk perbualan dan layanan.",
+         ["SENTUHAN", "MANUSIA"], "Perbualan & layanan", "talk", "perbualan"),
+   tts(tip("Masa depan yang lebih mungkin: barber yang menggunakan teknologi akan mendahului barber yang tidak.",
+           ["BARBER +", "TEKNOLOGI"], "Guna teknologi, kekal relevan", "bolt", "mungkin"),
+       "Masa depan yang lebih mungkin: <break time=\"0.5s\" /> barber yang menggunakan teknologi akan mendahului barber yang tidak."),
+   cta("Anda percaya robot boleh potong rambut? Komen ROBOT.", ["Robot boleh", "potong rambut?"], "ROBOT", "Kongsi pendapat!"),
+ ], voice="teknologi", caption="""# Caption — 78-robot-ganti-barber (Barber Digital · #130)
+
+## TikTok
+
+Robot akan ganti barber? 🤖✂️
+Tengok sampai habis 👇
+Anda percaya robot boleh potong rambut? Komen "ROBOT"
+
+#BarberDigital #DiSebalikKerusiBarber #ElasBarbershop #AI #fyp #teknologi
+
+## Instagram
+
+Adakah robot akan menggantikan barber pada masa hadapan? 👇
+
+✂️ Teknologi sudah membantu hari ini: tempahan & giliran digital, rekod pelanggan, aplikasi cadangan gaya
+✨ Tapi menggunting perlukan tangan mahir, mata teliti & gaya yang disesuaikan dengan setiap kepala
+⏳ Ramai pelanggan datang untuk perbualan & layanan, bukan sekadar potongan
+💡 Lebih mungkin: barber yang guna teknologi akan mendahului yang tidak
+
+Apa pendapat anda? Komen "ROBOT" 📩 Save & share.
+
+#BarberDigital #DiSebalikKerusiBarber #ElasBarbershop #AI #teknologi #masadepan #BisnesBarber #barbermalaysia #DuniaBarber #reelsmalaysia
+
+## Facebook
+
+Hari ini, ramai barbershop sudah guna sistem tempahan, giliran digital dan rekod pelanggan. Ada juga aplikasi untuk "cuba" gaya rambut. Jadi, adakah satu hari nanti robot akan menggunting rambut kita?
+
+Pada pandangan kami, menggunting rambut perlukan tangan yang mahir, mata yang teliti dan pertimbangan untuk setiap bentuk kepala. Dan ramai pelanggan datang juga untuk berbual dan dilayan. Yang lebih mungkin: barber yang menggunakan teknologi akan mendahului barber yang tidak.
+
+Anda setuju? Kongsi pendapat di komen 👇
+
+#BarberDigital #DiSebalikKerusiBarber #ElasBarbershop
+
+## YouTube Shorts
+
+Tajuk: Adakah Robot Akan Ganti Barber? | Barber Digital
+Penerangan: Teknologi yang sudah membantu barbershop hari ini, dan kenapa sentuhan manusia masih penting. Pandangan Ela's Barbershop. Siri Di Sebalik Kerusi Barber.
+Tag: robot barber, AI barbershop, teknologi barbershop, masa depan barber
+
+## Threads
+
+Robot akan ganti barber? 🤖✂️
+Tengok sampai habis 👇
+Anda percaya robot boleh potong rambut? Komen "ROBOT"
+
+#BarberDigital #DiSebalikKerusiBarber #ElasBarbershop #AI
+"""),
+ V("79-gambar-artis-korea", P_, 151, ["#komedi", "#barberlife", "#gayarambut", "#DiSebalikKerusiBarber", "#DramaBarbershop"], [
+   dict(t="shop", vo="Pelanggan masuk, terus tunjuk telefon. Bang, nak potong macam artis Korea ni.",
+        lines=["“BANG, NAK MACAM", "ARTIS KOREA NI!”"], hl=[1]),
+   point("Barber tengok gambar. Rambut artis: lurus, lebat, digayakan oleh stylist profesional. Rambut pelanggan: kerinting, dan baru bangun tidur.",
+         ["GAMBAR", "VS REALITI"], "Lurus vs kerinting", "photo", "gambar"),
+   point("Barber tetap buat yang terbaik. Potong, gaya, siap. Pelanggan tengok cermin, lama.",
+         ["TENGOK", "CERMIN…"], "Suspens…", "mirror", "cermin"),
+   tts(tip("Bang, ini lagi sesuai dengan muka saya. Terima kasih!",
+           ["“LAGI SESUAI", "DENGAN SAYA!”"], "Gaya terbaik: yang sesuai dengan anda", "thumb", "sesuai"),
+       "<break time=\"0.4s\" /> Bang, ini lagi sesuai dengan muka saya. Terima kasih!"),
+   cta("Pernah bawa gambar artis ke barber? Komen KOREA.", ["Pernah bawa", "gambar artis?"], "KOREA", "Kongsi cerita!"),
+ ], voice="komedi", music="trap", caption="""# Caption — 79-gambar-artis-korea (Drama Barbershop · #151)
+
+## TikTok
+
+Bila pelanggan tunjuk gambar artis Korea 📱😂
+Tengok sampai habis, ada twist 👇
+Pernah bawa gambar artis ke barber? Komen "KOREA" ✂️
+
+#DramaBarbershop #DiSebalikKerusiBarber #ElasBarbershop #barberlife #fyp #komedi
+
+## Instagram
+
+Bila pelanggan tunjuk gambar rambut artis Korea… 😂👇
+
+✂️ Gambar: lurus, lebat, digayakan stylist profesional
+✨ Realiti: kerinting & baru bangun tidur
+⏳ Barber tetap buat yang terbaik… pelanggan tengok cermin, lama…
+💡 Twist: "Bang, ini lagi sesuai dengan muka saya!"
+
+Gaya terbaik ialah yang sesuai dengan anda. Tag kawan yang selalu bawa gambar artis 😆
+
+#DramaBarbershop #DiSebalikKerusiBarber #ElasBarbershop #barberlife #komedi #gayarambut #DuniaBarber #barbermalaysia #lelakimalaysia #reelsmalaysia
+
+## Facebook
+
+Siapa pernah masuk kedai gunting, terus tunjuk gambar rambut artis Korea? 😂
+
+Gambar: lurus, lebat, digayakan stylist profesional. Realiti: kerinting dan baru bangun tidur. Tapi barber tetap buat yang terbaik… dan hasilnya? Tengok video sampai habis.
+
+Gaya terbaik ialah gaya yang sesuai dengan muka dan jenis rambut anda. Tag kawan yang selalu bawa gambar artis 👇
+
+#DramaBarbershop #DiSebalikKerusiBarber #ElasBarbershop
+
+## YouTube Shorts
+
+Tajuk: Bila Pelanggan Tunjuk Gambar Artis Korea 😂 | Drama Barbershop
+Penerangan: Situasi lucu di barbershop: gambar artis vs realiti, dengan twist di hujung. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: komedi barbershop, rambut artis Korea, barber Malaysia, drama barbershop
+
+## Threads
+
+Bila pelanggan tunjuk gambar artis Korea 📱😂
+Tengok sampai habis, ada twist 👇
+Pernah bawa gambar artis ke barber? Komen "KOREA" ✂️
+
+#DramaBarbershop #DiSebalikKerusiBarber #ElasBarbershop #barberlife
+"""),
+]

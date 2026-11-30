@@ -1,0 +1,81 @@
+{
+ "content_id": 130,
+ "category": "M — Teknologi, AI & Digitalisasi Barbershop",
+ "subseries": "Barber Digital",
+ "title": "Adakah robot akan menggantikan barber pada masa hadapan?",
+ "group": "Teknologi & AI",
+ "format": "G — What If",
+ "structure": [
+  "Apa akan berlaku jika...",
+  "Simulasi situasi",
+  "Kesan berperingkat",
+  "Risiko atau manfaat",
+  "Kesimpulan"
+ ],
+ "scene_plan": [
+  "hook",
+  "rows",
+  "point",
+  "tip",
+  "cta"
+ ],
+ "duration_s": [
+  30,
+  90
+ ],
+ "voice": {
+  "desc": "Moden dan dinamik",
+  "stability": 0.45,
+  "style": 0.4
+ },
+ "animation": "Futuristic motion graphics, animasi UI & dashboard",
+ "renderer": "siri-biz",
+ "environments": {
+  "digital-barbershop": {
+   "render": "dashboard svg (style_biz.dashboard_svg)"
+  },
+  "dashboard": {
+   "render": "dashboard svg (style_biz.dashboard_svg)"
+  }
+ },
+ "characters": {
+  "digital-expert": {
+   "name": "The Digital Expert",
+   "role": "Teknologi, POS, automasi, AI",
+   "render": "stickman(pose='point', ink=navy, acc=yellow) + dashboard",
+   "outfit": "hoodie navy, tablet"
+  },
+  "owner": {
+   "name": "The Business Owner",
+   "role": "Pemilik barbershop: pengurusan, pekerja, kewangan",
+   "render": "stickman(ink=navy, acc=yellow, tie=True)",
+   "outfit": "kemeja + tali leher kuning"
+  }
+ },
+ "hook_options": [
+  "Apa yang sebenarnya berlaku apabila…",
+  "Bayangkan anda mempunyai sebuah kedai gunting rambut…",
+  "Pernah tak anda terfikir…"
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#BarberDigital",
+  "#BisnesBarber"
+ ],
+ "music": "elas-trap-100",
+ "needs_fact_check": false,
+ "sources": [],
+ "status": "Script",
+ "accuracy_rules": [
+  "Hanya fungsi yang benar-benar ada; jaga privasi data pelanggan."
+ ],
+ "spec": "siri/specs.py (topic_id=130, voice=\"teknologi\")",
+ "outputs": {
+  "portrait": "siri/renders/78-robot-ganti-barber.mp4",
+  "landscape": "siri/renders/landscape/78-robot-ganti-barber-16x9.mp4",
+  "gbp": "siri/renders/gbp/78-robot-ganti-barber-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/130-adakah-robot-akan-menggantikan-barber-pada/78-robot-ganti-barber.srt",
+  "caption": "siri/78-robot-ganti-barber/CAPTION.md"
+ }
+}

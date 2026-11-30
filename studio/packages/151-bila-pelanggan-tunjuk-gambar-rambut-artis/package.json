@@ -1,0 +1,86 @@
+{
+ "content_id": 151,
+ "category": "P — Situasi Komedi & Sindiran Industri",
+ "subseries": "Drama Barbershop",
+ "title": "Bila pelanggan tunjuk gambar rambut artis Korea.",
+ "group": "Komedi & hiburan",
+ "format": "E — Comedy",
+ "structure": [
+  "Situasi biasa",
+  "Konflik lucu berkembang",
+  "Reaksi watak",
+  "Unexpected twist",
+  "Punchline"
+ ],
+ "scene_plan": [
+  "shop",
+  "point",
+  "point",
+  "tip"
+ ],
+ "duration_s": [
+  15,
+  30
+ ],
+ "voice": {
+  "desc": "Santai dan ekspresif",
+  "stability": 0.35,
+  "style": 0.6
+ },
+ "animation": "Cartoon comedy, stickman premium, timing komedi",
+ "renderer": "siri-biz",
+ "environments": {
+  "neighbourhood-barbershop": {
+   "render": "shop scene (siri/tools/style_biz.s_shop)"
+  },
+  "premium-barbershop": {
+   "render": "shop scene (siri/tools/style_biz.s_shop)"
+  }
+ },
+ "characters": {
+  "barber": {
+   "name": "The Barber",
+   "role": "Barber profesional berpengalaman, berdisiplin",
+   "render": "stickman(ink=navy, acc=yellow, prop='clipper') / character(hair='crop', shirt='#1c2d55')",
+   "outfit": "apron kuning, baju navy"
+  },
+  "customer": {
+   "name": "The Customer",
+   "role": "Pelanggan biasa, pelbagai situasi",
+   "render": "stickman(pose='sit', cape=True) / character(face=...)",
+   "outfit": "kain cape bergaris"
+  },
+  "owner": {
+   "name": "The Business Owner",
+   "role": "Pemilik barbershop: pengurusan, pekerja, kewangan",
+   "render": "stickman(ink=navy, acc=yellow, tie=True)",
+   "outfit": "kemeja + tali leher kuning"
+  }
+ },
+ "hook_options": [
+  "Apa yang anda nampak bukan keseluruhan ceritanya.",
+  "Kenapa perkara ini sering berlaku?",
+  "Pernah tak anda terfikir…"
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#DuniaBarber",
+  "#BarberMalaysia"
+ ],
+ "music": "elas-hiphop-90",
+ "needs_fact_check": false,
+ "sources": [],
+ "status": "Script",
+ "accuracy_rules": [
+  "Label kisah rekaan; jangan reka pengalaman pemilik; jangan dedah identiti pelanggan/pekerja."
+ ],
+ "spec": "siri/specs.py (topic_id=151, voice=\"komedi\")",
+ "outputs": {
+  "portrait": "siri/renders/79-gambar-artis-korea.mp4",
+  "landscape": "siri/renders/landscape/79-gambar-artis-korea-16x9.mp4",
+  "gbp": "siri/renders/gbp/79-gambar-artis-korea-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/151-bila-pelanggan-tunjuk-gambar-rambut-artis/79-gambar-artis-korea.srt",
+  "caption": "siri/79-gambar-artis-korea/CAPTION.md"
+ }
+}

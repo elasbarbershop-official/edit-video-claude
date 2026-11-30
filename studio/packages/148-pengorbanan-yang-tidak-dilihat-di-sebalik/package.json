@@ -1,0 +1,93 @@
+{
+ "content_id": 148,
+ "category": "O — Kisah Kehidupan & Penceritaan Beremosi",
+ "subseries": "Kisah Di Sebalik Gunting",
+ "title": "Pengorbanan yang tidak dilihat di sebalik sebuah perniagaan.",
+ "group": "Penceritaan & motivasi",
+ "format": "D — Emotional Storytelling",
+ "structure": [
+  "Perkenalkan watak",
+  "Konflik kehidupan",
+  "Cabaran dan pengorbanan",
+  "Titik kebangkitan",
+  "Pengajaran",
+  "Penutup emosional"
+ ],
+ "scene_plan": [
+  "shop",
+  "point",
+  "point",
+  "morph",
+  "tip",
+  "follow"
+ ],
+ "duration_s": [
+  60,
+  120
+ ],
+ "voice": {
+  "desc": "Perlahan dan penuh penghayatan",
+  "stability": 0.55,
+  "style": 0.45
+ },
+ "animation": "Cinematic 2.5D, watak faceless, pencahayaan dramatik",
+ "renderer": "siri-biz",
+ "environments": {
+  "cinematic-space": {
+   "render": "planned"
+  },
+  "family-home": {
+   "render": "planned"
+  },
+  "neighbourhood-barbershop": {
+   "render": "shop scene (siri/tools/style_biz.s_shop)"
+  }
+ },
+ "characters": {
+  "narrator": {
+   "name": "The Narrator",
+   "role": "Pencerita dokumentari dan kisah kehidupan",
+   "render": "suara sahaja (Brian, gaya dokumentari/emosi)",
+   "outfit": "-"
+  },
+  "barber": {
+   "name": "The Barber",
+   "role": "Barber profesional berpengalaman, berdisiplin",
+   "render": "stickman(ink=navy, acc=yellow, prop='clipper') / character(hair='crop', shirt='#1c2d55')",
+   "outfit": "apron kuning, baju navy"
+  },
+  "owner": {
+   "name": "The Business Owner",
+   "role": "Pemilik barbershop: pengurusan, pekerja, kewangan",
+   "render": "stickman(ink=navy, acc=yellow, tie=True)",
+   "outfit": "kemeja + tali leher kuning"
+  }
+ },
+ "hook_options": [
+  "Bayangkan anda mempunyai sebuah kedai gunting rambut…",
+  "Ada satu perkara yang jarang dibincangkan dalam industri barber.",
+  "Ini bukan sekadar cerita tentang seorang barber."
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#TVETMalaysia",
+  "#BarberMalaysia"
+ ],
+ "music": "elas-lofi-90",
+ "needs_fact_check": false,
+ "sources": [],
+ "status": "Script",
+ "accuracy_rules": [
+  "Semak Jabatan Pembangunan Kemahiran (JPK) dan agensi rasmi; tiada dakwaan pengiktirafan tanpa pengesahan.",
+  "Label kisah rekaan; jangan reka pengalaman pemilik; jangan dedah identiti pelanggan/pekerja."
+ ],
+ "spec": "siri/specs.py (topic_id=148, voice=\"emosi\")",
+ "outputs": {
+  "portrait": "siri/renders/74-pengorbanan-bisnes.mp4",
+  "landscape": "siri/renders/landscape/74-pengorbanan-bisnes-16x9.mp4",
+  "gbp": "siri/renders/gbp/74-pengorbanan-bisnes-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/148-pengorbanan-yang-tidak-dilihat-di-sebalik/74-pengorbanan-bisnes.srt",
+  "caption": "siri/74-pengorbanan-bisnes/CAPTION.md"
+ }
+}

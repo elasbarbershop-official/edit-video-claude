@@ -1,0 +1,99 @@
+{
+ "content_id": 92,
+ "category": "J — Kebersihan & Keselamatan Barbershop",
+ "subseries": "Barber Bersih, Pelanggan Selamat",
+ "title": "Bolehkah jangkitan kulit merebak melalui peralatan barber?",
+ "group": "Pendidikan & fakta menarik",
+ "format": "G — What If",
+ "structure": [
+  "Apa akan berlaku jika...",
+  "Simulasi situasi",
+  "Kesan berperingkat",
+  "Risiko atau manfaat",
+  "Kesimpulan"
+ ],
+ "scene_plan": [
+  "hook",
+  "rows",
+  "point",
+  "tip",
+  "cta"
+ ],
+ "duration_s": [
+  30,
+  60
+ ],
+ "voice": {
+  "desc": "Jelas dan informatif",
+  "stability": 0.5,
+  "style": 0.3
+ },
+ "animation": "Scientific explainer, infografik & demonstrasi animasi",
+ "renderer": "siri-style2",
+ "environments": {
+  "premium-barbershop": {
+   "render": "shop scene (siri/tools/style_biz.s_shop)"
+  },
+  "science-lab": {
+   "render": "theme background + science icons (dna, scalp, dropper)"
+  }
+ },
+ "characters": {
+  "scientist": {
+   "name": "The Scientist",
+   "role": "Sains rambut, kulit kepala, kebersihan",
+   "render": "character(hair='sidepart', shirt='#faf8f2') + ikon dna/scalp/dropper",
+   "outfit": "kot makmal putih"
+  },
+  "barber": {
+   "name": "The Barber",
+   "role": "Barber profesional berpengalaman, berdisiplin",
+   "render": "stickman(ink=navy, acc=yellow, prop='clipper') / character(hair='crop', shirt='#1c2d55')",
+   "outfit": "apron kuning, baju navy"
+  }
+ },
+ "hook_options": [
+  "Pernah tak anda terfikir…",
+  "Kalau anda seorang barber, anda perlu tahu perkara ini.",
+  "Apa yang sebenarnya berlaku apabila…"
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#IlmuBarber",
+  "#PenjagaanRambut",
+  "#SainsRambut",
+  "#DuniaBarber"
+ ],
+ "music": "elas-lofi-90",
+ "needs_fact_check": true,
+ "sources": [
+  {
+   "url": "https://www.health.nsw.gov.au/environment/factsheets/Pages/hairdressing-hygiene.aspx",
+   "note": "NSW Health: impetigo & tinea boleh merebak jika alat tak dibersihkan antara pelanggan",
+   "added": "2026-11-30"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11836655",
+   "note": "Ulasan: pisau cukur guna semula tanpa dibasmi kuman tingkatkan risiko HBV/HCV/HIV",
+   "added": "2026-11-30"
+  },
+  {
+   "url": "https://ldh.la.gov/assets/oph/Center-PHCH/Center-CH/infectious-epi/EpiManual/BarberInfectionControl.pdf",
+   "note": "LDH: ramai pembawa kuman nampak sihat; langkah berjaga-jaga standard",
+   "added": "2026-11-30"
+  }
+ ],
+ "status": "Script",
+ "accuracy_rules": [
+  "Sumber dermatologi/kajian; tiada diagnosis atau dakwaan penyembuhan; cadangkan jumpa profesional."
+ ],
+ "spec": "siri/specs.py (topic_id=92, voice=\"pendidikan\")",
+ "outputs": {
+  "portrait": "siri/renders/73-jangkitan-peralatan.mp4",
+  "landscape": "siri/renders/landscape/73-jangkitan-peralatan-16x9.mp4",
+  "gbp": "siri/renders/gbp/73-jangkitan-peralatan-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/092-bolehkah-jangkitan-kulit-merebak-melalui-peralatan/73-jangkitan-peralatan.srt",
+  "caption": "siri/73-jangkitan-peralatan/CAPTION.md"
+ }
+}

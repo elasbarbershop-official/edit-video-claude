@@ -1,0 +1,51 @@
+{
+ "hash": "14adcaa08907",
+ "text": "Anda percaya robot boleh potong rambut? Komen ROBOT. <break time=\"1.0s\" /> Elas Barbershop.",
+ "dur": 5.092,
+ "words": [
+  [
+   "Anda",
+   0.0
+  ],
+  [
+   "percaya",
+   0.16
+  ],
+  [
+   "robot",
+   0.64
+  ],
+  [
+   "boleh",
+   0.92
+  ],
+  [
+   "potong",
+   1.2
+  ],
+  [
+   "rambut?",
+   1.56
+  ],
+  [
+   "Comment",
+   2.18
+  ],
+  [
+   "robot.",
+   2.46
+  ],
+  [
+   "Ellis",
+   3.62
+  ],
+  [
+   "Barber",
+   4.32
+  ],
+  [
+   "Shop",
+   4.74
+  ]
+ ]
+}

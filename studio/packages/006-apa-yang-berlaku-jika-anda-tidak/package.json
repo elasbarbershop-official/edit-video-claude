@@ -1,0 +1,94 @@
+{
+ "content_id": 6,
+ "category": "A — Pendidikan Rambut & Kulit Kepala",
+ "subseries": "Sains Rambut",
+ "title": "Apa yang berlaku jika anda tidak mencuci rambut selama 7 hari?",
+ "group": "Pendidikan & fakta menarik",
+ "format": "G — What If",
+ "structure": [
+  "Apa akan berlaku jika...",
+  "Simulasi situasi",
+  "Kesan berperingkat",
+  "Risiko atau manfaat",
+  "Kesimpulan"
+ ],
+ "scene_plan": [
+  "hook",
+  "rows",
+  "point",
+  "tip",
+  "cta"
+ ],
+ "duration_s": [
+  30,
+  60
+ ],
+ "voice": {
+  "desc": "Jelas dan informatif",
+  "stability": 0.5,
+  "style": 0.3
+ },
+ "animation": "2D motion graphics, ikon & watak Elas",
+ "renderer": "siri-style2",
+ "environments": {
+  "minimalist-studio": {
+   "render": "navy/cream/yellow theme backgrounds (style2)"
+  },
+  "science-lab": {
+   "render": "theme background + science icons (dna, scalp, dropper)"
+  }
+ },
+ "characters": {
+  "scientist": {
+   "name": "The Scientist",
+   "role": "Sains rambut, kulit kepala, kebersihan",
+   "render": "character(hair='sidepart', shirt='#faf8f2') + ikon dna/scalp/dropper",
+   "outfit": "kot makmal putih"
+  },
+  "customer": {
+   "name": "The Customer",
+   "role": "Pelanggan biasa, pelbagai situasi",
+   "render": "stickman(pose='sit', cape=True) / character(face=...)",
+   "outfit": "kain cape bergaris"
+  }
+ },
+ "hook_options": [
+  "Apa yang sebenarnya berlaku apabila…",
+  "Bayangkan anda mempunyai sebuah kedai gunting rambut…",
+  "Pernah tak anda terfikir…"
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#IlmuBarber",
+  "#PenjagaanRambut",
+  "#SainsRambut",
+  "#DuniaBarber"
+ ],
+ "music": "elas-lofi-90",
+ "needs_fact_check": true,
+ "sources": [
+  {
+   "url": "https://www.aad.org/news/how-to-treat-dandruff",
+   "note": "AAD: kekerapan cuci ikut minyak kulit kepala; kelemumur bukan semestinya sebab kebersihan",
+   "added": "2026-11-30"
+  },
+  {
+   "url": "https://newsroom.clevelandclinic.org/2025/01/24/how-often-should-you-wash-your-hair",
+   "note": "Cleveland Clinic: kekerapan mencuci rambut",
+   "added": "2026-11-30"
+  }
+ ],
+ "status": "Script",
+ "accuracy_rules": [
+  "Sumber dermatologi/kajian; tiada diagnosis atau dakwaan penyembuhan; cadangkan jumpa profesional."
+ ],
+ "spec": "siri/specs.py (topic_id=6, voice=\"pendidikan\")",
+ "outputs": {
+  "portrait": "siri/renders/75-tak-cuci-7-hari.mp4",
+  "landscape": "siri/renders/landscape/75-tak-cuci-7-hari-16x9.mp4",
+  "gbp": "siri/renders/gbp/75-tak-cuci-7-hari-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/006-apa-yang-berlaku-jika-anda-tidak/75-tak-cuci-7-hari.srt",
+  "caption": "siri/75-tak-cuci-7-hari/CAPTION.md"
+ }
+}

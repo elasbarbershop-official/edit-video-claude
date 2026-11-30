@@ -492,13 +492,29 @@
    "subseries": "Sains Rambut",
    "style": "2d-motion",
    "title": "Apa yang berlaku jika anda tidak mencuci rambut selama 7 hari?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "75-tak-cuci-7-hari",
    "needs_fact_check": true,
    "group": "edu",
    "format": "G",
-   "sources": [],
-   "history": []
+   "sources": [
+    {
+     "url": "https://www.aad.org/news/how-to-treat-dandruff",
+     "note": "AAD: kekerapan cuci ikut minyak kulit kepala; kelemumur bukan semestinya sebab kebersihan",
+     "added": "2026-11-30"
+    },
+    {
+     "url": "https://newsroom.clevelandclinic.org/2025/01/24/how-often-should-you-wash-your-hair",
+     "note": "Cleveland Clinic: kekerapan mencuci rambut",
+     "added": "2026-11-30"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "Script"
+    }
+   ]
   },
   {
    "id": 7,
@@ -1590,13 +1606,24 @@
    "subseries": "Psikologi Di Sebalik Kerusi",
    "style": "2.5d-story",
    "title": "Kenapa sesetengah pelanggan tidak mengadu tetapi terus menghilang?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "77-pelanggan-menghilang",
    "needs_fact_check": true,
    "group": "psy",
    "format": "A",
-   "sources": [],
-   "history": [],
+   "sources": [
+    {
+     "url": "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/beware-of-dissatisfied-consumers-they-like-to-blab/",
+     "note": "Wharton 2006 Retail Customer Dissatisfaction Study: ramai diam kerana terlalu susah mengadu",
+     "added": "2026-11-30"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "Script"
+    }
+   ],
    "priority": 6
   },
   {
@@ -1861,13 +1888,34 @@
    "subseries": "Barber Bersih, Pelanggan Selamat",
    "style": "2d-motion",
    "title": "Bolehkah jangkitan kulit merebak melalui peralatan barber?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "73-jangkitan-peralatan",
    "needs_fact_check": true,
    "group": "edu",
    "format": "G",
-   "sources": [],
-   "history": []
+   "sources": [
+    {
+     "url": "https://www.health.nsw.gov.au/environment/factsheets/Pages/hairdressing-hygiene.aspx",
+     "note": "NSW Health: impetigo & tinea boleh merebak jika alat tak dibersihkan antara pelanggan",
+     "added": "2026-11-30"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11836655",
+     "note": "Ulasan: pisau cukur guna semula tanpa dibasmi kuman tingkatkan risiko HBV/HCV/HIV",
+     "added": "2026-11-30"
+    },
+    {
+     "url": "https://ldh.la.gov/assets/oph/Center-PHCH/Center-CH/infectious-epi/EpiManual/BarberInfectionControl.pdf",
+     "note": "LDH: ramai pembawa kuman nampak sihat; langkah berjaga-jaga standard",
+     "added": "2026-11-30"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "Script"
+    }
+   ]
   },
   {
    "id": 93,
@@ -2280,13 +2328,18 @@
    "subseries": "Bisnes Di Sebalik Gunting",
    "style": "stickman",
    "title": "Kenapa setiap kerusi barber yang kosong mempunyai kos?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "76-kerusi-kosong-ada-kos",
    "needs_fact_check": false,
    "group": "biz",
    "format": "C",
    "sources": [],
-   "history": [],
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "Script"
+    }
+   ],
    "priority": 10
   },
   {
@@ -2461,13 +2514,18 @@
    "subseries": "Barber Digital",
    "style": "tech",
    "title": "Adakah robot akan menggantikan barber pada masa hadapan?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "78-robot-ganti-barber",
    "needs_fact_check": false,
    "group": "tech",
    "format": "G",
    "sources": [],
-   "history": [],
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "Script"
+    }
+   ],
    "priority": 8
   },
   {
@@ -2758,13 +2816,18 @@
    "subseries": "Kisah Di Sebalik Gunting",
    "style": "2.5d-story",
    "title": "Pengorbanan yang tidak dilihat di sebalik sebuah perniagaan.",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "74-pengorbanan-bisnes",
    "needs_fact_check": false,
    "group": "story",
    "format": "D",
    "sources": [],
-   "history": [],
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "Script"
+    }
+   ],
    "priority": 14
   },
   {
@@ -2804,13 +2867,18 @@
    "subseries": "Drama Barbershop",
    "style": "stickman",
    "title": "Bila pelanggan tunjuk gambar rambut artis Korea.",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "79-gambar-artis-korea",
    "needs_fact_check": false,
    "group": "fun",
    "format": "E",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "Script"
+    }
+   ]
   },
   {
    "id": 152,
