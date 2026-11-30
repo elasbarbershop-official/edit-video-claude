@@ -16,13 +16,12 @@ BEAT = 0.6  # default: elas-trap-100 (100 BPM, downbeat at 0); an edit may set i
 # shot: clip, media start, beats, focus y (portrait), landscape focus y, transition, speed
 # transitions: punch (zoom slam), flash (white flash), shake (whip + tilt), drift (plain cut, slow push)
 EDITS = {
-    # Cinematic style after the owner's reference reels (Drive "reference"), in the Elas logo colours: navy/gold grade, B&W/colour
+    # Cinematic style after the owner's reference reels (Drive "reference"), Elas colours as accents only: clear grade, B&W/colour
     # flicker title card, RGB-glitch and sepia flash frames on cuts, 60 fps slow-mo on the result, 3x3 result grid.
     "haircut-3011": dict(
         title="Transformasi: panjang ke fade bertekstur (cinematic)", music="elas-hiphop-90", bpm=90, offset=0.028,
-        # Elas logo palette: navy shadows, gold (#FFBA00) highlights; navy vignette and yellow flashes are in the page
-        grade="eq=contrast=1.15:saturation=0.75:gamma=0.92:brightness=-0.03,"
-              "colorbalance=rs=-0.08:gs=-0.04:bs=0.12:rm=0.03:gm=0.01:bm=-0.04:rh=0.09:gh=0.05:bh=-0.10,noise=alls=5:allf=t",
+        # Clean, bright grade (owner: no gold tint, keep it clear): a touch of contrast, saturation and sharpening
+        grade="eq=contrast=1.08:saturation=1.08:gamma=1.03:brightness=0.01,unsharp=5:5:0.5",
         titlecard=("ELA'S", "BARBERSHOP", "TRANSFORMASI"),
         grid=[("c02", 4.0, 0.42), ("c03", 2.0, 0.42), ("c05", 3.0, 0.40), ("c03", 7.0, 0.42), ("c05", 10.0, 0.40),
               ("c02", 11.0, 0.42), ("c05", 15.0, 0.40), ("c02", 18.0, 0.42), ("c03", 11.0, 0.42)],
@@ -32,17 +31,17 @@ EDITS = {
             ("c04", 10.0, 2, 0.30, 0.40, "shake", 1.0, ""),
             ("c06", 1.0, 4, 0.35, 0.42, "punch", 1.5, ""),          # fade on the sides
             ("c08", 2.6, 2, 0.35, 0.42, "shake", 1.5, "glitch"),
-            ("c08", 9.5, 2, 0.35, 0.42, "shake", 1.5, "sepia"),
+            ("c08", 9.5, 2, 0.35, 0.42, "shake", 1.5, ""),
             ("c10", 0.5, 4, 0.40, 0.47, "flash", 1.0, ""),          # top cut
             ("c09", 6.0, 2, 0.40, 0.47, "shake", 1.0, ""),
             ("c09", 12.0, 2, 0.40, 0.47, "shake", 1.0, "glitch"),
             ("c01", 0.5, 4, 0.30, 0.52, "punch", 1.5, ""),          # barber styles the top
             ("c07", 4.5, 2, 0.62, 0.60, "shake", 1.5, ""),
             ("c01", 15.0, 2, 0.30, 0.52, "shake", 1.5, "glitch"),
-            ("c07", 13.6, 2, 0.62, 0.60, "shake", 1.5, "sepia"),
+            ("c07", 13.6, 2, 0.62, 0.60, "shake", 1.5, ""),
             ("c03", 0.0, 4, 0.42, 0.49, "reveal", 1.0, ""),         # result
             ("c05", 9.7, 4, 0.40, 0.47, "drift", 0.5, ""),          # 60 fps slow-mo
-            ("c02", 4.4, 2, 0.42, 0.49, "shake", 1.0, "sepia"),
+            ("c02", 4.4, 2, 0.42, 0.49, "shake", 1.0, ""),
             ("c02", 17.7, 2, 0.42, 0.49, "shake", 1.0, ""),
             ("GRID", 0, 4, 0.5, 0.5, "flash", 1.0, ""),             # 3x3 of the result
             ("c05", 3.0, 4, 0.40, 0.47, "drift", 0.5, ""),          # slow-mo; outro wipes over it
@@ -66,9 +65,8 @@ def plan(edit):
 
 
 FX = {
-    # B&W with two gold flickers on the beats, colour from beat 3, fade up from black
+    # B&W with two colour flickers on the beats, colour from beat 3, fade up from black
     "bwpulse": lambda b: (f"hue=s=0:enable='lt(t,{3*b:.3f})*not(between(t,{b:.3f},{b+0.12:.3f}))*not(between(t,{2*b:.3f},{2*b+0.12:.3f}))',"
-                          f"colorchannelmixer=rr=1.2:gg=0.95:bb=0.35:enable='between(t,{b:.3f},{b+0.12:.3f})+between(t,{2*b:.3f},{2*b+0.12:.3f})',"
                           "fade=t=in:d=0.35:color=0x091936"),
     "glitch": lambda b: "rgbashift=rh=-22:bh=22:gv=6:enable='lt(t,0.13)'",
     # gold duotone flash on the last frames of the shot (logo yellow over navy)
@@ -157,7 +155,7 @@ def html(edit, shots, outro, land):
         big, small, top = edit["titlecard"]
         d0 = shots[0]["dur"]
         bs, ss = (300, 64) if land else (210, 52)
-        groups.append(f'<div id="tc" class="grp" style="opacity:1"><div class="tc-wrap">'
+        groups.append(f'<div id="tc" class="grp" style="opacity:1"><div class="tc-band"></div><div class="tc-wrap">'
                       f'<div id="tc-top" class="tc-top">{escape(top)}</div><div id="tc-big" class="tc-big" style="font-size:{bs}px">{escape(big)}</div>'
                       f'<div id="tc-small" class="tc-small" style="font-size:{ss}px">{escape(small)}</div></div></div>')
         b0 = shots[0]["beat"]
@@ -211,12 +209,14 @@ def html(edit, shots, outro, land):
       .shot {{ position: absolute; left: 0; top: 0; width: {W}px; height: {shotH}px; object-fit: cover; z-index: 1; }}
       #flash {{ position: absolute; inset: 0; background: {YEL}; opacity: 0; z-index: 8; }}
       #vignette {{ position: absolute; inset: 0; z-index: 7; pointer-events: none;
-        background: radial-gradient(ellipse at 50% 45%, rgba(9,25,54,0) 55%, rgba(9,25,54,0.55) 85%, rgba(9,25,54,0.8) 100%); }}
+        background: radial-gradient(ellipse at 50% 45%, rgba(9,25,54,0) 65%, rgba(9,25,54,0.22) 88%, rgba(9,25,54,0.4) 100%); }}
       .grp {{ position: absolute; inset: 0; z-index: 10; opacity: 0; }}
       .band {{ position: absolute; }}
       {band_css}
       .chip {{ position: absolute; padding: 6px 30px 14px; background: {YEL}; color: {NAVY}; font-weight: 900; line-height: 1;
         letter-spacing: -0.01em; transform-origin: 0% 50%; white-space: nowrap; }}
+      .tc-band {{ position: absolute; left: 0; right: 0; top: {'230px' if land else '560px'}; height: {'620px' if land else '760px'};
+        background: linear-gradient(180deg, rgba(9,25,54,0) 0%, rgba(9,25,54,0.6) 30%, rgba(9,25,54,0.6) 70%, rgba(9,25,54,0) 100%); }}
       .tc-wrap {{ position: absolute; left: 0; right: 0; top: {'330px' if land else '700px'}; text-align: center; }}
       .tc-top {{ color: {CREAM}; font-weight: 800; font-size: {44 if land else 40}px; letter-spacing: 0.45em; margin-bottom: 18px; padding-left: 0.45em; }}
       .tc-big {{ color: {CREAM}; font-weight: 900; line-height: 0.95; text-shadow: 0 10px 40px rgba(0,0,0,0.55); }}

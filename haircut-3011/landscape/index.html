@@ -11,12 +11,14 @@
       .shot { position: absolute; left: 0; top: 0; width: 1920px; height: 3413px; object-fit: cover; z-index: 1; }
       #flash { position: absolute; inset: 0; background: #ffba00; opacity: 0; z-index: 8; }
       #vignette { position: absolute; inset: 0; z-index: 7; pointer-events: none;
-        background: radial-gradient(ellipse at 50% 45%, rgba(9,25,54,0) 55%, rgba(9,25,54,0.55) 85%, rgba(9,25,54,0.8) 100%); }
+        background: radial-gradient(ellipse at 50% 45%, rgba(9,25,54,0) 65%, rgba(9,25,54,0.22) 88%, rgba(9,25,54,0.4) 100%); }
       .grp { position: absolute; inset: 0; z-index: 10; opacity: 0; }
       .band { position: absolute; }
       .band-l{left:0;top:0;width:1200px;height:1080px;background:linear-gradient(90deg,rgba(9,25,54,.7) 0%,rgba(9,25,54,.35) 50%,rgba(9,25,54,0) 100%)}
       .chip { position: absolute; padding: 6px 30px 14px; background: #ffba00; color: #091936; font-weight: 900; line-height: 1;
         letter-spacing: -0.01em; transform-origin: 0% 50%; white-space: nowrap; }
+      .tc-band { position: absolute; left: 0; right: 0; top: 230px; height: 620px;
+        background: linear-gradient(180deg, rgba(9,25,54,0) 0%, rgba(9,25,54,0.6) 30%, rgba(9,25,54,0.6) 70%, rgba(9,25,54,0) 100%); }
       .tc-wrap { position: absolute; left: 0; right: 0; top: 330px; text-align: center; }
       .tc-top { color: #faf8f2; font-weight: 800; font-size: 44px; letter-spacing: 0.45em; margin-bottom: 18px; padding-left: 0.45em; }
       .tc-big { color: #faf8f2; font-weight: 900; line-height: 0.95; text-shadow: 0 10px 40px rgba(0,0,0,0.55); }
@@ -50,7 +52,7 @@
       <div id="vignette"></div>
       <div id="flash"></div>
       <!-- LABELS -->
-      <div id="tc" class="grp" style="opacity:1"><div class="tc-wrap"><div id="tc-top" class="tc-top">TRANSFORMASI</div><div id="tc-big" class="tc-big" style="font-size:300px">ELA&#x27;S</div><div id="tc-small" class="tc-small" style="font-size:64px">BARBERSHOP</div></div></div>
+      <div id="tc" class="grp" style="opacity:1"><div class="tc-band"></div><div class="tc-wrap"><div id="tc-top" class="tc-top">TRANSFORMASI</div><div id="tc-big" class="tc-big" style="font-size:300px">ELA&#x27;S</div><div id="tc-small" class="tc-small" style="font-size:64px">BARBERSHOP</div></div></div>
       <div id="elas-outro" data-composition-id="elas-outro" data-composition-src="compositions/elas-outro-16x9.html"
         data-start="35.6" data-duration="4.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 20"></div>
       <!-- SFX -->
