@@ -60,3 +60,19 @@ Elas Barbershop social reels (1080×1920, Malay).
     #fyp, under 500 characters) · YouTube normal video 16:9 14:00 (moved from 21:00 per Metricool best-time data). Animated videos are marked AI-generated
     on IG/YT/TikTok; real-customer footage is not. Media URLs are the public raw.githubusercontent links on
     this branch, so push the renders before scheduling.
+11. **Raw customer footage (default format, approved by the owner 30 Nov 2026).** When the owner uploads raw haircut
+    clips (Google Drive), assume they are **one client and one barber = one video** unless told otherwise. Build it with
+    `brand/tools/music_edit.py` (add an entry to `EDITS`, copy `haircut-3011` as the template):
+    - **No voiceover, no explanation.** Music only: `brand/music/elas-hiphop-90.mp3` (upbeat hip-hop, 90 BPM, cuts on
+      the beat), plus light whoosh/impact SFX.
+    - Order the clips as the real process: before → fade/cut → styling → result. Fast cuts (2–4 beats), process clips
+      sped up 1.5×, result in 60 fps slow-mo, one zoom-slam reveal.
+    - Look (from the owner's reference reels in Drive "reference"): **clear, bright grade with cool blue shadows**
+      (`eq=contrast=1.1:saturation=1.0,colorbalance=rs=-0.05:gs=-0.01:bs=0.1:rm=-0.02:bm=0.04,unsharp=5:5:0.5`), **thin
+      navy vignette**, **no gold tint**. Transitions: punch zoom, yellow flash, whip/shake, RGB glitch frames.
+    - Opening title card: B&W "before" shot with colour flickers on the beat, centred **ELA'S** + yellow **BARBERSHOP**
+      + "TRANSFORMASI". Near the end a **3×3 grid** of the result (yellow gaps). No other on-screen text.
+    - **Credit the barber** with the `BARBER <NAME>` lower-third while the barber is on screen, and in the captions.
+      Ask the owner for the barber's name if it is not given; never guess it.
+    - Locked logo outro (with the clipper sound) on the last beat; both 9:16 and full-screen 16:9; a ≤30 s GBP cut.
+    - Real customer footage: not marked as AI-generated.
