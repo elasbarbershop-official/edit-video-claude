@@ -1,0 +1,56 @@
+1
+00:00:00,150 --> 00:00:02,696
+Apa akan berlaku jika robot menggantikan barber?
+
+2
+00:00:03,370 --> 00:00:05,770
+Teknologi sudah membantu barbershop hari ini,
+
+3
+00:00:05,790 --> 00:00:09,210
+melalui tempahan dan giliran digital,
+
+4
+00:00:09,230 --> 00:00:10,210
+rekod pelanggan,
+
+5
+00:00:10,230 --> 00:00:12,520
+dan aplikasi cadangan gaya rambut.
+
+6
+00:00:13,190 --> 00:00:16,630
+Tetapi menggunting rambut memerlukan tangan yang mahir,
+
+7
+00:00:16,650 --> 00:00:17,730
+mata yang teliti,
+
+8
+00:00:17,750 --> 00:00:21,300
+dan keupayaan menyesuaikan gaya dengan bentuk kepala setiap orang.
+
+9
+00:00:21,970 --> 00:00:24,830
+Dan ramai pelanggan datang bukan sekadar untuk potongan,
+
+10
+00:00:24,850 --> 00:00:26,918
+tetapi untuk perbualan dan layanan.
+
+11
+00:00:27,580 --> 00:00:30,160
+Masa depan yang lebih mungkin: barber yang
+
+12
+00:00:30,180 --> 00:00:33,516
+menggunakan teknologi akan mendahului barber yang tidak.
+
+13
+00:00:34,190 --> 00:00:37,790
+Anda percaya robot boleh potong rambut?
+
+14
+00:00:37,810 --> 00:00:39,262
+Komen ROBOT.
+

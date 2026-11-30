@@ -1,0 +1,84 @@
+1
+00:00:00,150 --> 00:00:01,350
+Pelanggan masuk,
+
+2
+00:00:01,370 --> 00:00:02,770
+terus tunjuk telefon.
+
+3
+00:00:02,790 --> 00:00:03,370
+Bang,
+
+4
+00:00:03,390 --> 00:00:04,691
+nak potong macam artis Korea ni.
+
+5
+00:00:05,360 --> 00:00:06,660
+Barber tengok gambar.
+
+6
+00:00:06,680 --> 00:00:08,120
+Rambut artis: lurus,
+
+7
+00:00:08,140 --> 00:00:08,720
+lebat,
+
+8
+00:00:08,740 --> 00:00:11,760
+digayakan oleh stylist profesional.
+
+9
+00:00:11,780 --> 00:00:13,080
+Rambut pelanggan: kerinting,
+
+10
+00:00:13,100 --> 00:00:13,993
+dan baru bangun tidur.
+
+11
+00:00:14,660 --> 00:00:16,420
+Barber tetap buat yang terbaik.
+
+12
+00:00:16,440 --> 00:00:17,060
+Potong,
+
+13
+00:00:17,080 --> 00:00:17,660
+gaya,
+
+14
+00:00:17,680 --> 00:00:18,260
+siap.
+
+15
+00:00:18,280 --> 00:00:19,000
+Pelanggan tengok cermin,
+
+16
+00:00:19,020 --> 00:00:19,600
+lama.
+
+17
+00:00:20,060 --> 00:00:20,640
+Bang,
+
+18
+00:00:20,660 --> 00:00:22,360
+ini lagi sesuai dengan muka saya.
+
+19
+00:00:22,380 --> 00:00:23,047
+Terima kasih!
+
+20
+00:00:23,710 --> 00:00:27,210
+Pernah bawa gambar artis ke barber?
+
+21
+00:00:27,230 --> 00:00:28,470
+Komen KOREA.
+

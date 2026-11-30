@@ -492,7 +492,7 @@
    "subseries": "Sains Rambut",
    "style": "2d-motion",
    "title": "Apa yang berlaku jika anda tidak mencuci rambut selama 7 hari?",
-   "status": "Script",
+   "status": "Review",
    "slug": "75-tak-cuci-7-hari",
    "needs_fact_check": true,
    "group": "edu",
@@ -513,6 +513,10 @@
     {
      "date": "2026-11-30",
      "status": "Script"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Review"
     }
    ]
   },
@@ -1606,7 +1610,7 @@
    "subseries": "Psikologi Di Sebalik Kerusi",
    "style": "2.5d-story",
    "title": "Kenapa sesetengah pelanggan tidak mengadu tetapi terus menghilang?",
-   "status": "Script",
+   "status": "Review",
    "slug": "77-pelanggan-menghilang",
    "needs_fact_check": true,
    "group": "psy",
@@ -1622,6 +1626,10 @@
     {
      "date": "2026-11-30",
      "status": "Script"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Review"
     }
    ],
    "priority": 6
@@ -1888,7 +1896,7 @@
    "subseries": "Barber Bersih, Pelanggan Selamat",
    "style": "2d-motion",
    "title": "Bolehkah jangkitan kulit merebak melalui peralatan barber?",
-   "status": "Script",
+   "status": "Review",
    "slug": "73-jangkitan-peralatan",
    "needs_fact_check": true,
    "group": "edu",
@@ -1914,6 +1922,10 @@
     {
      "date": "2026-11-30",
      "status": "Script"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Review"
     }
    ]
   },
@@ -2328,7 +2340,7 @@
    "subseries": "Bisnes Di Sebalik Gunting",
    "style": "stickman",
    "title": "Kenapa setiap kerusi barber yang kosong mempunyai kos?",
-   "status": "Script",
+   "status": "Review",
    "slug": "76-kerusi-kosong-ada-kos",
    "needs_fact_check": false,
    "group": "biz",
@@ -2338,6 +2350,10 @@
     {
      "date": "2026-11-30",
      "status": "Script"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Review"
     }
    ],
    "priority": 10
@@ -2514,7 +2530,7 @@
    "subseries": "Barber Digital",
    "style": "tech",
    "title": "Adakah robot akan menggantikan barber pada masa hadapan?",
-   "status": "Script",
+   "status": "Review",
    "slug": "78-robot-ganti-barber",
    "needs_fact_check": false,
    "group": "tech",
@@ -2524,6 +2540,10 @@
     {
      "date": "2026-11-30",
      "status": "Script"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Review"
     }
    ],
    "priority": 8
@@ -2816,7 +2836,7 @@
    "subseries": "Kisah Di Sebalik Gunting",
    "style": "2.5d-story",
    "title": "Pengorbanan yang tidak dilihat di sebalik sebuah perniagaan.",
-   "status": "Script",
+   "status": "Review",
    "slug": "74-pengorbanan-bisnes",
    "needs_fact_check": false,
    "group": "story",
@@ -2826,6 +2846,10 @@
     {
      "date": "2026-11-30",
      "status": "Script"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Review"
     }
    ],
    "priority": 14
@@ -2867,7 +2891,7 @@
    "subseries": "Drama Barbershop",
    "style": "stickman",
    "title": "Bila pelanggan tunjuk gambar rambut artis Korea.",
-   "status": "Script",
+   "status": "Review",
    "slug": "79-gambar-artis-korea",
    "needs_fact_check": false,
    "group": "fun",
@@ -2877,6 +2901,10 @@
     {
      "date": "2026-11-30",
      "status": "Script"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Review"
     }
    ]
   },
