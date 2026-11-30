@@ -33,3 +33,7 @@ All files are distributed under the [Pixabay Content License](https://pixabay.co
 - Redistribution as part of derivative works (such as videos rendered with HyperFrames)
 
 without any attribution requirement.
+
+## clipper.mp3
+
+Hair clipper buzz generated with ElevenLabs Sound Effects for Elas Barbershop (30 Nov 2026); plays while the razor swings into the logo.
