@@ -1,43 +1,98 @@
-# Kalendar kandungan 30 hari — Di Sebalik Kerusi Barber
+# Kalendar kandungan 90 hari — Di Sebalik Kerusi Barber
 
-Mula 2026-12-26, waktu Malaysia. Isnin/Rabu/Jumaat yang sudah dijadual (siri tips) dikekalkan; hari lain diisi daripada pangkalan 70 tajuk ikut tema hari.
+Mula 2027-02-01 (Asia/Kuala_Lumpur), 7 video seminggu. Hari yang sudah dijadual di Metricool dikekalkan; hari lain ialah **cadangan** (tiada apa dijadual tanpa kelulusan pemilik).
 
-| Tarikh | Hari | Kategori | # | Tajuk | Status |
-|---|---|---|---|---|---|
-| 2026-12-26 | Sabtu | F | 55 | Adakah pomade menyebabkan rambut gugur? | Idea |
-| 2026-12-27 | Ahad | G | 65 | Lima sikap yang membezakan barber biasa dengan barber profesional. | Idea |
-| 2026-12-28 | Isnin | B | 13 | Kenapa potongan rambut anda tidak sama seperti dalam gambar? | Scheduled |
-| 2026-12-29 | Selasa | D | 35 | Kenapa sesetengah barbershop tutup selepas setahun? | Idea |
-| 2026-12-30 | Rabu | C | 25 | Kenapa harga gunting rambut semakin meningkat? | Scheduled |
-| 2026-12-31 | Khamis | E | 46 | Kenapa potongan rambut tentera sangat pendek? | Idea |
-| 2027-01-01 | Jumaat | B | 15 | Gaya rambut terbaik untuk lelaki berambut nipis. | Scheduled |
-| 2027-01-02 | Sabtu | F | 56 | Apa perbezaan antara hair mousse dan hair gel? | Idea |
-| 2027-01-03 | Ahad | G | 66 | Kenapa barber perlu terus belajar walaupun sudah berpengalaman? | Idea |
-| 2027-01-04 | Isnin | B | 17 | Kenapa rambut nampak cantik di kedai tetapi tidak di rumah? | Scheduled |
-| 2027-01-05 | Selasa | D | 36 | Gaji tetap atau komisen untuk barber? | Idea |
-| 2027-01-06 | Rabu | C | 26 | Apa yang berlaku di barbershop sebelum pelanggan datang? | Scheduled |
-| 2027-01-07 | Khamis | E | 47 | Sejarah pisau cukur tradisional. | Idea |
-| 2027-01-08 | Jumaat | B | 20 | Bagaimana gaya rambut mempengaruhi keyakinan diri? | Scheduled |
-| 2027-01-09 | Sabtu | F | 57 | Kenapa produk rambut anda tidak bertahan lama? | Idea |
-| 2027-01-10 | Ahad | G | 67 | Sijil kemahiran atau pengalaman, mana lebih penting? | Idea |
-| 2027-01-11 | Isnin | C | 27 | Perbezaan antara barber berpengalaman dan barber baharu. | Scheduled |
-| 2027-01-12 | Selasa | D | 37 | Kenapa pekerja yang bagus meninggalkan majikan? | Idea |
-| 2027-01-13 | Rabu | A | 1 | Kenapa rambut lelaki semakin menipis? | Idea |
-| 2027-01-14 | Khamis | E | 48 | Bagaimana budaya rambut berbeza mengikut negara? | Idea |
-| 2027-01-15 | Jumaat | C | 28 | Cabaran menjadi barber selama 10 tahun. | Idea |
-| 2027-01-16 | Sabtu | F | 58 | Apa yang berlaku jika anda menggunakan terlalu banyak produk rambut? | Idea |
-| 2027-01-17 | Ahad | G | 68 | Kenapa golongan muda patut mempertimbangkan kerjaya barber? | Idea |
-| 2027-01-18 | Isnin | A | 2 | Kenapa rambut kita cepat beruban? | Idea |
-| 2027-01-19 | Selasa | D | 38 | Perang harga dalam industri barber. | Idea |
-| 2027-01-20 | Rabu | A | 3 | Apa sebenarnya yang menyebabkan kelemumur? | Idea |
-| 2027-01-21 | Khamis | E | 49 | Kenapa barbershop menjadi tempat lelaki bersosial? | Idea |
-| 2027-01-22 | Jumaat | C | 29 | Kenapa barber juga boleh mengalami burnout? | Idea |
-| 2027-01-23 | Sabtu | F | 59 | Apakah fungsi keratin pada rambut? | Idea |
-| 2027-01-24 | Ahad | G | 69 | Daripada memegang mesin gunting kepada menguruskan sebuah syarikat. | Idea |
-| 2027-01-25 | Isnin | A | 4 | Adakah memakai topi menyebabkan botak? | Idea |
-| 2027-01-26 | Selasa | D | 39 | Bagaimana menukar pelanggan baharu menjadi pelanggan tetap? | Idea |
-| 2027-01-27 | Rabu | A | 5 | Adakah mencukur kepala membuatkan rambut lebih tebal? | Idea |
-| 2027-01-28 | Khamis | E | 50 | Evolusi barbershop tradisional kepada barbershop moden. | Idea |
-| 2027-01-29 | Jumaat | C | 30 | Jangan pandang rendah pekerjaan seorang barber. | Idea |
-| 2027-01-30 | Sabtu | F | 60 | Cara memilih produk rambut mengikut jenis rambut anda. | Idea |
-| 2027-01-31 | Ahad | G | 70 | Masa depan industri barber dengan kecerdasan buatan (AI). | Idea |
+Nisbah strategi (sasaran → pelan): Pendidikan & fakta menarik 25% → 30.0%, Perniagaan & kewangan 20% → 12.2%, Psikologi & gaya hidup 15% → 20.0%, Komedi & hiburan 15% → 11.1%, Penceritaan & motivasi 10% → 15.6%, Teknologi & AI 10% → 11.1%, Promosi produk & perkhidmatan 5% → 0.0%
+
+| Tarikh | Hari | Kat. | Kumpulan | # | Tajuk | Status |
+|---|---|---|---|---|---|---|
+| 2027-02-01 | Isnin | A | Pendidikan & fakta menarik | 6 | Apa yang berlaku jika anda tidak mencuci rambut selama 7 hari? | Idea |
+| 2027-02-02 | Selasa | L | Perniagaan & kewangan | 111 | Jualan RM30,000 sebulan, tetapi berapa keuntungan sebenar? | Idea |
+| 2027-02-03 | Rabu | H | Psikologi & gaya hidup | 73 | Kenapa lelaki suka bercerita masalah hidup kepada barber? | Idea |
+| 2027-02-04 | Khamis | N | Penceritaan & motivasi | 131 | Tidak cemerlang dalam akademik, adakah masa depan sudah berakhir? | Idea |
+| 2027-02-05 | Jumaat | P | Komedi & hiburan | 151 | Bila pelanggan tunjuk gambar rambut artis Korea. | Idea |
+| 2027-02-06 | Sabtu | J | Pendidikan & fakta menarik | 91 | Apakah yang berlaku jika mesin gunting rambut tidak dibersihkan? | Idea |
+| 2027-02-07 | Ahad | O | Penceritaan & motivasi | 148 | Pengorbanan yang tidak dilihat di sebalik sebuah perniagaan. | Idea |
+| 2027-02-08 | Isnin | A | Pendidikan & fakta menarik | 7 | Kenapa rambut gugur ketika mandi? | Idea |
+| 2027-02-09 | Selasa | L | Perniagaan & kewangan | 112 | Buka cawangan kedua: Peluang atau perangkap? | Idea |
+| 2027-02-10 | Rabu | H | Psikologi & gaya hidup | 76 | Kenapa sesetengah pelanggan tidak mengadu tetapi terus menghilang? | Idea |
+| 2027-02-11 | Khamis | M | Teknologi & AI | 130 | Adakah robot akan menggantikan barber pada masa hadapan? | Idea |
+| 2027-02-12 | Jumaat | P | Komedi & hiburan | 152 | Bila pelanggan tertidur semasa gunting rambut. | Idea |
+| 2027-02-13 | Sabtu | J | Pendidikan & fakta menarik | 92 | Bolehkah jangkitan kulit merebak melalui peralatan barber? | Idea |
+| 2027-02-14 | Ahad | O | Penceritaan & motivasi | 141 | Gunting pertama yang mengubah kehidupan seorang pemuda. | Idea |
+| 2027-02-15 | Isnin | I | Pendidikan & fakta menarik | 81 | Bagaimana rambut tumbuh dari dalam kulit kepala? | Idea |
+| 2027-02-16 | Selasa | L | Perniagaan & kewangan | 118 | Kenapa setiap kerusi barber yang kosong mempunyai kos? | Idea |
+| 2027-02-17 | Rabu | Q | Psikologi & gaya hidup | 162 | Perbezaan antara nampak mahal dan berpakaian mahal. | Idea |
+| 2027-02-18 | Khamis | M | Teknologi & AI | 121 | Kenapa barbershop moden memerlukan sistem POS? | Idea |
+| 2027-02-19 | Jumaat | P | Komedi & hiburan | 153 | Bila pelanggan datang lima minit sebelum kedai tutup. | Idea |
+| 2027-02-20 | Sabtu | J | Pendidikan & fakta menarik | 93 | Perbezaan antara membersihkan, membasmi kuman dan mensterilkan peralatan. | Idea |
+| 2027-02-21 | Ahad | O | Penceritaan & motivasi | 142 | Seorang ayah yang membesarkan keluarganya dengan menggunting rambut. | Idea |
+| 2027-02-22 | Isnin | I | Pendidikan & fakta menarik | 82 | Adakah rambut manusia sebenarnya mempunyai tiga lapisan? | Idea |
+| 2027-02-23 | Selasa | D | Perniagaan & kewangan | 40 | Bagaimana seorang barber boleh menjadi usahawan berjaya? | Idea |
+| 2027-02-24 | Rabu | H | Psikologi & gaya hidup | 71 | Kenapa lelaki sanggup menunggu barber kegemaran mereka? | Idea |
+| 2027-02-25 | Khamis | M | Teknologi & AI | 122 | Bagaimana sistem POS membantu mengurangkan ketirisan wang? | Idea |
+| 2027-02-26 | Jumaat | P | Komedi & hiburan | 154 | Bila pelanggan minta diskaun selepas selesai gunting. | Idea |
+| 2027-02-27 | Sabtu | J | Pendidikan & fakta menarik | 94 | Kenapa barber perlu menukar pisau cukur bagi setiap pelanggan? | Idea |
+| 2027-02-28 | Ahad | O | Penceritaan & motivasi | 143 | Daripada pelajar tercicir kepada usahawan berjaya. | Idea |
+| 2027-03-01 | Isnin | I | Pendidikan & fakta menarik | 83 | Kenapa rambut menjadi kerinting atau lurus? | Idea |
+| 2027-03-02 | Selasa | L | Perniagaan & kewangan | 113 | Apakah yang berlaku apabila seorang pekerja membawa pergi pelanggannya? | Idea |
+| 2027-03-03 | Rabu | H | Psikologi & gaya hidup | 72 | Kenapa pelanggan takut mencuba barber baharu? | Idea |
+| 2027-03-04 | Khamis | M | Teknologi & AI | 123 | Tempahan dalam talian atau pelanggan walk-in? | Idea |
+| 2027-03-05 | Jumaat | P | Komedi & hiburan | 155 | Bila mak pelanggan suruh potong pendek, tetapi anak mahu simpan panjang. | Idea |
+| 2027-03-06 | Sabtu | J | Pendidikan & fakta menarik | 95 | Bagaimana bakteria boleh terkumpul pada sikat rambut? | Idea |
+| 2027-03-07 | Ahad | O | Penceritaan & motivasi | 144 | Kisah seorang pekerja yang terlalu cepat mahu menjadi bos. | Idea |
+| 2027-03-08 | Isnin | I | Pendidikan & fakta menarik | 84 | Kenapa rambut berubah tekstur apabila basah? | Idea |
+| 2027-03-09 | Selasa | L | Perniagaan & kewangan | 114 | Kenapa pemilik perniagaan tidak boleh menggunakan semua duit jualan? | Idea |
+| 2027-03-10 | Rabu | H | Psikologi & gaya hidup | 74 | Bagaimana pengalaman pertama menentukan kesetiaan pelanggan? | Idea |
+| 2027-03-11 | Khamis | M | Teknologi & AI | 124 | Bagaimana AI boleh membantu pemilik barbershop? | Idea |
+| 2027-03-12 | Jumaat | P | Komedi & hiburan | 156 | Bila pelanggan kata, “Barber saya sebelum ini buat lain.” | Idea |
+| 2027-03-13 | Sabtu | J | Pendidikan & fakta menarik | 96 | Kenapa penggunaan tuala bersih sangat penting? | Idea |
+| 2027-03-14 | Ahad | O | Penceritaan & motivasi | 145 | Barber yang kehilangan segalanya tetapi bangkit semula. | Idea |
+| 2027-03-15 | Isnin | I | Pendidikan & fakta menarik | 85 | Apakah yang berlaku kepada rambut apabila terkena haba berlebihan? | Idea |
+| 2027-03-16 | Selasa | L | Perniagaan & kewangan | 115 | Bagaimana menentukan harga servis gunting rambut? | Idea |
+| 2027-03-17 | Rabu | H | Psikologi & gaya hidup | 75 | Kenapa pelanggan sanggup membayar lebih untuk layanan yang baik? | Idea |
+| 2027-03-18 | Khamis | M | Teknologi & AI | 125 | Bagaimana sistem giliran digital berfungsi? | Idea |
+| 2027-03-19 | Jumaat | P | Komedi & hiburan | 157 | Bila barber baharu menerima pelanggan pertama. | Idea |
+| 2027-03-20 | Sabtu | J | Pendidikan & fakta menarik | 97 | Apakah fungsi kertas pelindung leher di barbershop? | Idea |
+| 2027-03-21 | Ahad | O | Penceritaan & motivasi | 146 | Seorang pelanggan yang mengubah pandangan hidup seorang barber. | Idea |
+| 2027-03-22 | Isnin | I | Pendidikan & fakta menarik | 86 | Kenapa rambut bercabang di bahagian hujung? | Idea |
+| 2027-03-23 | Selasa | L | Perniagaan & kewangan | 116 | Berapa orang pelanggan diperlukan untuk mencapai titik pulang modal? | Idea |
+| 2027-03-24 | Rabu | H | Psikologi & gaya hidup | 77 | Bagaimana muzik mempengaruhi pengalaman pelanggan di barbershop? | Idea |
+| 2027-03-25 | Khamis | M | Teknologi & AI | 126 | Kenapa rekod pelanggan merupakan aset perniagaan? | Idea |
+| 2027-03-26 | Jumaat | P | Komedi & hiburan | 158 | Bila pelanggan bergerak setiap kali barber mahu membuat garisan. | Idea |
+| 2027-03-27 | Sabtu | J | Pendidikan & fakta menarik | 98 | Kenapa kulit kepala terasa gatal selepas menggunting rambut? | Idea |
+| 2027-03-28 | Ahad | O | Penceritaan & motivasi | 147 | Apabila sahabat menjadi rakan kongsi perniagaan. | Idea |
+| 2027-03-29 | Isnin | I | Pendidikan & fakta menarik | 87 | Bagaimana genetik menentukan jenis rambut seseorang? | Idea |
+| 2027-03-30 | Selasa | L | Perniagaan & kewangan | 117 | Barbershop murah berbanding barbershop premium. | Idea |
+| 2027-03-31 | Rabu | H | Psikologi & gaya hidup | 78 | Adakah bau kedai mempengaruhi persepsi pelanggan? | Idea |
+| 2027-04-01 | Khamis | M | Teknologi & AI | 127 | Bagaimana pemilik menguruskan beberapa cawangan melalui telefon? | Idea |
+| 2027-04-02 | Jumaat | P | Komedi & hiburan | 159 | Bila pelanggan kata sedang dalam perjalanan tetapi belum keluar rumah. | Idea |
+| 2027-04-03 | Sabtu | J | Pendidikan & fakta menarik | 99 | Apakah tanda-tanda barbershop mengamalkan kebersihan yang baik? | Idea |
+| 2027-04-04 | Ahad | O | Penceritaan & motivasi | 149 | Kisah seorang anak yang meneruskan legasi kedai gunting ayahnya. | Idea |
+| 2027-04-05 | Isnin | I | Pendidikan & fakta menarik | 88 | Kenapa rambut menjadi mengembang selepas dikeringkan? | Idea |
+| 2027-04-06 | Selasa | L | Perniagaan & kewangan | 119 | Bagaimana meningkatkan jualan tanpa menaikkan harga gunting rambut? | Idea |
+| 2027-04-07 | Rabu | H | Psikologi & gaya hidup | 79 | Kenapa pelanggan lebih mempercayai cadangan rakan berbanding iklan? | Idea |
+| 2027-04-08 | Khamis | M | Teknologi & AI | 128 | Bagaimana sistem kesetiaan digital meningkatkan pelanggan berulang? | Idea |
+| 2027-04-09 | Jumaat | P | Komedi & hiburan | 160 | Bila pemilik barbershop cuba mengambil cuti sehari. | Idea |
+| 2027-04-10 | Sabtu | J | Pendidikan & fakta menarik | 100 | Apa yang perlu dilakukan jika kulit kepala terluka ketika menggunting rambut? | Idea |
+| 2027-04-11 | Ahad | O | Penceritaan & motivasi | 150 | Kejayaan yang mengambil masa sepuluh tahun untuk dibina. | Idea |
+| 2027-04-12 | Isnin | I | Pendidikan & fakta menarik | 89 | Apakah peranan melanin dalam menentukan warna rambut? | Idea |
+| 2027-04-13 | Selasa | L | Perniagaan & kewangan | 120 | Kenapa pemilik barbershop perlu mempunyai dana kecemasan? | Idea |
+| 2027-04-14 | Rabu | H | Psikologi & gaya hidup | 80 | Kenapa sesetengah lelaki pergi ke barbershop apabila mengalami tekanan? | Idea |
+| 2027-04-15 | Khamis | M | Teknologi & AI | 129 | Apa yang berlaku jika barbershop kehilangan semua rekod jualannya? | Idea |
+| 2027-04-16 | Jumaat | Q | Psikologi & gaya hidup | 161 | Kenapa lelaki perlu menjaga penampilan walaupun sudah berkahwin? | Idea |
+| 2027-04-17 | Sabtu | Q | Psikologi & gaya hidup | 163 | Bagaimana membina keyakinan tanpa menjadi sombong? | Idea |
+| 2027-04-18 | Ahad | Q | Psikologi & gaya hidup | 164 | Kenapa kebersihan diri mencerminkan disiplin seseorang? | Idea |
+| 2027-04-19 | Isnin | I | Pendidikan & fakta menarik | 90 | Kenapa rambut di bahagian kepala dan janggut mempunyai tekstur berbeza? | Idea |
+| 2027-04-20 | Selasa | Q | Psikologi & gaya hidup | 165 | Lima tabiat yang boleh meningkatkan imej profesional lelaki. | Idea |
+| 2027-04-21 | Rabu | Q | Psikologi & gaya hidup | 166 | Kenapa lelaki perlu belajar menguruskan emosi? | Idea |
+| 2027-04-22 | Khamis | K | Pendidikan & fakta menarik | 110 | Bagaimana juri profesional menilai hasil potongan rambut dalam pertandingan? | Idea |
+| 2027-04-23 | Jumaat | K | Pendidikan & fakta menarik | 101 | Apakah fungsi sebenar clipper lever? | Idea |
+| 2027-04-24 | Sabtu | N | Penceritaan & motivasi | 137 | Adakah seorang barber boleh melanjutkan pengajian ke peringkat sarjana? | Idea |
+| 2027-04-25 | Ahad | K | Pendidikan & fakta menarik | 102 | Perbezaan antara clipper, trimmer dan foil shaver. | Idea |
+| 2027-04-26 | Isnin | Q | Psikologi & gaya hidup | 167 | Perbezaan antara bekerja keras dan bekerja secara sistematik. | Idea |
+| 2027-04-27 | Selasa | N | Penceritaan & motivasi | 132 | Apakah itu pendidikan TVET? | Idea |
+| 2027-04-28 | Rabu | Q | Psikologi & gaya hidup | 168 | Kenapa kemahiran berkomunikasi penting untuk seorang lelaki? | Idea |
+| 2027-04-29 | Khamis | K | Pendidikan & fakta menarik | 103 | Bagaimana teknik Scissor Over Comb berfungsi? | Idea |
+| 2027-04-30 | Jumaat | K | Pendidikan & fakta menarik | 104 | Kenapa garisan fade sukar dihilangkan? | Idea |
+| 2027-05-01 | Sabtu | N | Penceritaan & motivasi | 133 | Apakah laluan pendidikan untuk menjadi barber profesional di Malaysia? | Idea |

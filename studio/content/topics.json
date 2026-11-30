@@ -5,55 +5,409 @@
   "A": {
    "name": "Pendidikan Rambut & Kulit Kepala",
    "subseries": "Sains Rambut",
-   "style": "2d-motion"
+   "style": "2d-motion",
+   "group": "edu",
+   "format": "B",
+   "duration": [
+    30,
+    60
+   ],
+   "voice": "pendidikan",
+   "renderer": "siri-style2",
+   "animation": "2D motion graphics, ikon & watak Elas",
+   "env": [
+    "minimalist-studio",
+    "science-lab"
+   ],
+   "chars": [
+    "scientist",
+    "customer"
+   ]
   },
   "B": {
    "name": "Gaya Rambut & Penampilan Lelaki",
    "subseries": "Gaya Lelaki",
-   "style": "2d-motion"
+   "style": "2d-motion",
+   "group": "psy",
+   "format": "F",
+   "duration": [
+    30,
+    60
+   ],
+   "voice": "pendidikan",
+   "renderer": "siri-style2",
+   "animation": "2D motion graphics, watak Elas (bentuk muka & gaya)",
+   "env": [
+    "premium-barbershop",
+    "minimalist-studio"
+   ],
+   "chars": [
+    "barber",
+    "customer"
+   ]
   },
   "C": {
    "name": "Realiti Kehidupan Seorang Barber",
    "subseries": "Barber Bercerita",
-   "style": "2.5d-story"
+   "style": "2.5d-story",
+   "group": "fun",
+   "format": "E",
+   "duration": [
+    30,
+    60
+   ],
+   "voice": "komedi",
+   "renderer": "siri-biz",
+   "animation": "2.5D storytelling, stickman premium",
+   "env": [
+    "neighbourhood-barbershop",
+    "premium-barbershop"
+   ],
+   "chars": [
+    "barber",
+    "customer"
+   ]
   },
   "D": {
    "name": "Perniagaan & Keusahawanan",
    "subseries": "Bisnes Di Sebalik Gunting",
-   "style": "stickman"
+   "style": "stickman",
+   "group": "biz",
+   "format": "C",
+   "duration": [
+    45,
+    90
+   ],
+   "voice": "perniagaan",
+   "renderer": "siri-biz",
+   "animation": "Stickman premium + carta kewangan",
+   "env": [
+    "financial-space",
+    "business-office"
+   ],
+   "chars": [
+    "owner",
+    "mentor"
+   ]
   },
   "E": {
    "name": "Sejarah & Fakta Menarik",
    "subseries": "Rahsia Dunia Barber",
-   "style": "documentary"
+   "style": "documentary",
+   "group": "edu",
+   "format": "H",
+   "duration": [
+    40,
+    90
+   ],
+   "voice": "dokumentari",
+   "renderer": "siri-style2",
+   "animation": "Dokumentari 2D, garis masa animasi",
+   "env": [
+    "historical-barbershop",
+    "traditional-barbershop"
+   ],
+   "chars": [
+    "narrator"
+   ]
   },
   "F": {
    "name": "Pengetahuan Produk Rambut",
    "subseries": "Seminit Ilmu Barber",
-   "style": "product"
+   "style": "product",
+   "group": "promo",
+   "format": "F",
+   "duration": [
+    30,
+    45
+   ],
+   "voice": "pendidikan",
+   "renderer": "siri-style2",
+   "animation": "Product motion graphics",
+   "env": [
+    "product-studio"
+   ],
+   "chars": [
+    "barber"
+   ]
   },
   "G": {
    "name": "Motivasi & Pembangunan Kerjaya",
    "subseries": "Barber Bukan Biasa",
-   "style": "2.5d-story"
+   "style": "2.5d-story",
+   "group": "story",
+   "format": "D",
+   "duration": [
+    45,
+    90
+   ],
+   "voice": "motivasi",
+   "renderer": "siri-style2",
+   "animation": "2.5D cinematic motivasi",
+   "env": [
+    "cinematic-space",
+    "training-academy"
+   ],
+   "chars": [
+    "junior",
+    "mentor"
+   ]
+  },
+  "H": {
+   "name": "Psikologi Pelanggan & Tingkah Laku Manusia",
+   "subseries": "Psikologi Di Sebalik Kerusi",
+   "style": "2.5d-story",
+   "group": "psy",
+   "format": "A",
+   "duration": [
+    40,
+    60
+   ],
+   "voice": "psikologi",
+   "renderer": "siri-style2",
+   "animation": "Premium 2D/2.5D, visual psikologi, animated storytelling",
+   "env": [
+    "premium-barbershop",
+    "neighbourhood-barbershop"
+   ],
+   "chars": [
+    "customer",
+    "barber"
+   ]
+  },
+  "I": {
+   "name": "Sains Rambut Yang Jarang Diketahui",
+   "subseries": "Sains Rambut",
+   "style": "2d-motion",
+   "group": "edu",
+   "format": "A",
+   "duration": [
+    30,
+    60
+   ],
+   "voice": "pendidikan",
+   "renderer": "siri-style2",
+   "animation": "Scientific animation, keratan rentas & diagram animasi",
+   "env": [
+    "science-lab",
+    "microscopic-hair"
+   ],
+   "chars": [
+    "scientist"
+   ]
+  },
+  "J": {
+   "name": "Kebersihan & Keselamatan Barbershop",
+   "subseries": "Barber Bersih, Pelanggan Selamat",
+   "style": "2d-motion",
+   "group": "edu",
+   "format": "G",
+   "duration": [
+    30,
+    60
+   ],
+   "voice": "pendidikan",
+   "renderer": "siri-style2",
+   "animation": "Scientific explainer, infografik & demonstrasi animasi",
+   "env": [
+    "premium-barbershop",
+    "science-lab"
+   ],
+   "chars": [
+    "scientist",
+    "barber"
+   ]
+  },
+  "K": {
+   "name": "Teknik & Ilmu Profesional Barber",
+   "subseries": "Akademi Barber",
+   "style": "2d-motion",
+   "group": "edu",
+   "format": "F",
+   "duration": [
+    45,
+    90
+   ],
+   "voice": "pendidikan",
+   "renderer": "siri-style2",
+   "animation": "Technical illustration, demonstrasi langkah demi langkah",
+   "env": [
+    "training-academy",
+    "competition-stage"
+   ],
+   "chars": [
+    "barber",
+    "junior"
+   ]
+  },
+  "L": {
+   "name": "Realiti Kewangan & Pengurusan Perniagaan",
+   "subseries": "Bisnes Di Sebalik Gunting",
+   "style": "stickman",
+   "group": "biz",
+   "format": "C",
+   "duration": [
+    45,
+    90
+   ],
+   "voice": "perniagaan",
+   "renderer": "siri-biz",
+   "animation": "Stickman premium, carta kewangan, simulasi perniagaan",
+   "env": [
+    "financial-space",
+    "business-office"
+   ],
+   "chars": [
+    "owner",
+    "mentor"
+   ]
+  },
+  "M": {
+   "name": "Teknologi, AI & Digitalisasi Barbershop",
+   "subseries": "Barber Digital",
+   "style": "tech",
+   "group": "tech",
+   "format": "J",
+   "duration": [
+    30,
+    90
+   ],
+   "voice": "teknologi",
+   "renderer": "siri-biz",
+   "animation": "Futuristic motion graphics, animasi UI & dashboard",
+   "env": [
+    "digital-barbershop",
+    "dashboard"
+   ],
+   "chars": [
+    "digital-expert",
+    "owner"
+   ]
+  },
+  "N": {
+   "name": "Pendidikan TVET & Masa Depan Kerjaya",
+   "subseries": "Dari Kemahiran Ke Kejayaan",
+   "style": "2.5d-story",
+   "group": "story",
+   "format": "H",
+   "duration": [
+    45,
+    90
+   ],
+   "voice": "motivasi",
+   "renderer": "siri-style2",
+   "animation": "Inspirational 2.5D, visual laluan kerjaya",
+   "env": [
+    "classroom",
+    "training-academy"
+   ],
+   "chars": [
+    "junior",
+    "mentor"
+   ]
+  },
+  "O": {
+   "name": "Kisah Kehidupan & Penceritaan Beremosi",
+   "subseries": "Kisah Di Sebalik Gunting",
+   "style": "2.5d-story",
+   "group": "story",
+   "format": "D",
+   "duration": [
+    60,
+    120
+   ],
+   "voice": "emosi",
+   "renderer": "siri-biz",
+   "animation": "Cinematic 2.5D, watak faceless, pencahayaan dramatik",
+   "env": [
+    "cinematic-space",
+    "family-home",
+    "neighbourhood-barbershop"
+   ],
+   "chars": [
+    "narrator",
+    "barber",
+    "owner"
+   ]
+  },
+  "P": {
+   "name": "Situasi Komedi & Sindiran Industri",
+   "subseries": "Drama Barbershop",
+   "style": "stickman",
+   "group": "fun",
+   "format": "E",
+   "duration": [
+    15,
+    30
+   ],
+   "voice": "komedi",
+   "renderer": "siri-biz",
+   "animation": "Cartoon comedy, stickman premium, timing komedi",
+   "env": [
+    "neighbourhood-barbershop",
+    "premium-barbershop"
+   ],
+   "chars": [
+    "barber",
+    "customer",
+    "owner"
+   ]
+  },
+  "Q": {
+   "name": "Gaya Hidup, Disiplin & Pembangunan Diri Lelaki",
+   "subseries": "Lelaki Berkualiti",
+   "style": "2d-motion",
+   "group": "psy",
+   "format": "I",
+   "duration": [
+    45,
+    90
+   ],
+   "voice": "motivasi",
+   "renderer": "siri-style2",
+   "animation": "Cinematic minimalist, lifestyle motion graphics",
+   "env": [
+    "minimalist-studio",
+    "urban-malaysia"
+   ],
+   "chars": [
+    "customer",
+    "mentor"
+   ]
   }
  },
- "mix": {
-  "A": 30,
-  "B": 20,
-  "C": 15,
-  "DG": 15,
-  "E": 10,
-  "F": 10
- },
  "weekday_plan": {
-  "Mon": "A",
-  "Tue": "D",
-  "Wed": "B",
-  "Thu": "E",
-  "Fri": "C",
-  "Sat": "F",
-  "Sun": "G"
+  "Mon": [
+   "A",
+   "I"
+  ],
+  "Tue": [
+   "D",
+   "L"
+  ],
+  "Wed": [
+   "H",
+   "Q",
+   "B"
+  ],
+  "Thu": [
+   "E",
+   "M",
+   "K",
+   "N"
+  ],
+  "Fri": [
+   "P",
+   "C"
+  ],
+  "Sat": [
+   "F",
+   "J"
+  ],
+  "Sun": [
+   "G",
+   "O"
+  ]
  },
  "topics": [
   {
@@ -65,7 +419,11 @@
    "title": "Kenapa rambut lelaki semakin menipis?",
    "status": "Scheduled",
    "slug": "49-rambut-menipis",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "B",
+   "sources": [],
+   "history": []
   },
   {
    "id": 2,
@@ -76,7 +434,11 @@
    "title": "Kenapa rambut kita cepat beruban?",
    "status": "Scheduled",
    "slug": "54-cepat-beruban",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "B",
+   "sources": [],
+   "history": []
   },
   {
    "id": 3,
@@ -87,7 +449,11 @@
    "title": "Apa sebenarnya yang menyebabkan kelemumur?",
    "status": "Scheduled",
    "slug": "56-punca-kelemumur",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "B",
+   "sources": [],
+   "history": []
   },
   {
    "id": 4,
@@ -98,7 +464,11 @@
    "title": "Adakah memakai topi menyebabkan botak?",
    "status": "Scheduled",
    "slug": "61-topi-botak",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "B",
+   "sources": [],
+   "history": []
   },
   {
    "id": 5,
@@ -109,7 +479,11 @@
    "title": "Adakah mencukur kepala membuatkan rambut lebih tebal?",
    "status": "Scheduled",
    "slug": "63-cukur-lebih-tebal",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "B",
+   "sources": [],
+   "history": []
   },
   {
    "id": 6,
@@ -120,7 +494,11 @@
    "title": "Apa yang berlaku jika anda tidak mencuci rambut selama 7 hari?",
    "status": "Idea",
    "slug": null,
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "G",
+   "sources": [],
+   "history": []
   },
   {
    "id": 7,
@@ -131,7 +509,11 @@
    "title": "Kenapa rambut gugur ketika mandi?",
    "status": "Idea",
    "slug": null,
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "B",
+   "sources": [],
+   "history": []
   },
   {
    "id": 8,
@@ -143,7 +525,11 @@
    "status": "Scheduled",
    "slug": "01-air-panas-sejuk",
    "needs_fact_check": true,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 9,
@@ -155,7 +541,11 @@
    "status": "Scheduled",
    "slug": "02-kulit-kepala-berminyak",
    "needs_fact_check": true,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "edu",
+   "format": "B",
+   "sources": [],
+   "history": []
   },
   {
    "id": 10,
@@ -167,7 +557,11 @@
    "status": "Scheduled",
    "slug": "03-stres-rambut-gugur",
    "needs_fact_check": true,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "edu",
+   "format": "B",
+   "sources": [],
+   "history": []
   },
   {
    "id": 11,
@@ -179,7 +573,11 @@
    "status": "Scheduled",
    "slug": "04-gaya-ikut-bentuk-muka",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 12,
@@ -191,7 +589,11 @@
    "status": "Scheduled",
    "slug": "05-gaya-nampak-muda",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 13,
@@ -203,7 +605,12 @@
    "status": "Scheduled",
    "slug": "06-kenapa-tak-sama-gambar",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": [],
+   "priority": 11
   },
   {
    "id": 14,
@@ -215,7 +622,11 @@
    "status": "Scheduled",
    "slug": "07-low-mid-high-fade",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 15,
@@ -227,7 +638,11 @@
    "status": "Scheduled",
    "slug": "08-gaya-rambut-nipis",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 16,
@@ -239,7 +654,11 @@
    "status": "Scheduled",
    "slug": "09-lima-kesilapan-lelaki",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 17,
@@ -251,7 +670,11 @@
    "status": "Scheduled",
    "slug": "10-cantik-di-kedai",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 18,
@@ -263,7 +686,11 @@
    "status": "Scheduled",
    "slug": "11-berapa-kerap-potong",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 19,
@@ -275,7 +702,11 @@
    "status": "Scheduled",
    "slug": "12-janggut-ikut-muka",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 20,
@@ -287,7 +718,11 @@
    "status": "Scheduled",
    "slug": "13-rambut-dan-keyakinan",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 21,
@@ -299,7 +734,11 @@
    "status": "Scheduled",
    "slug": "14-apa-barber-nak-anda-tahu",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
   },
   {
    "id": 22,
@@ -311,7 +750,11 @@
    "status": "Scheduled",
    "slug": "15-potong-sikit-sahaja",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
   },
   {
    "id": 23,
@@ -323,7 +766,11 @@
    "status": "Scheduled",
    "slug": "16-kenapa-potong-lama",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
   },
   {
    "id": 24,
@@ -335,7 +782,11 @@
    "status": "Scheduled",
    "slug": "17-lima-jenis-pelanggan",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
   },
   {
    "id": 25,
@@ -347,7 +798,11 @@
    "status": "Scheduled",
    "slug": "18-kenapa-harga-naik",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
   },
   {
    "id": 26,
@@ -359,7 +814,11 @@
    "status": "Scheduled",
    "slug": "19-sebelum-pelanggan-datang",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "fun",
+   "format": "G",
+   "sources": [],
+   "history": []
   },
   {
    "id": 27,
@@ -371,7 +830,11 @@
    "status": "Scheduled",
    "slug": "20-barber-lama-vs-baru",
    "needs_fact_check": false,
-   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum"
+   "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
+   "group": "fun",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 28,
@@ -382,7 +845,11 @@
    "title": "Cabaran menjadi barber selama 10 tahun.",
    "status": "Scheduled",
    "slug": "51-cabaran-10-tahun",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
   },
   {
    "id": 29,
@@ -393,7 +860,11 @@
    "title": "Kenapa barber juga boleh mengalami burnout?",
    "status": "Scheduled",
    "slug": "58-barber-burnout",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
   },
   {
    "id": 30,
@@ -404,7 +875,11 @@
    "title": "Jangan pandang rendah pekerjaan seorang barber.",
    "status": "Scheduled",
    "slug": "65-jangan-pandang-rendah",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
   },
   {
    "id": 31,
@@ -415,7 +890,11 @@
    "title": "Kedai gunting penuh pelanggan, tetapi kenapa masih rugi?",
    "status": "Scheduled",
    "slug": "21-kedai-penuh-tapi-rugi",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
   },
   {
    "id": 32,
@@ -426,7 +905,11 @@
    "title": "Berapa sebenarnya keuntungan daripada satu potongan rambut?",
    "status": "Scheduled",
    "slug": "28-untung-satu-potongan",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
   },
   {
    "id": 33,
@@ -437,7 +920,11 @@
    "title": "Modal yang diperlukan untuk membuka barbershop.",
    "status": "Scheduled",
    "slug": "32-modal-buka-kedai",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
   },
   {
    "id": 34,
@@ -448,7 +935,11 @@
    "title": "Lima kesilapan pemilik barbershop baharu.",
    "status": "Scheduled",
    "slug": "36-kesilapan-pemilik",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
   },
   {
    "id": 35,
@@ -459,7 +950,11 @@
    "title": "Kenapa sesetengah barbershop tutup selepas setahun?",
    "status": "Scheduled",
    "slug": "40-kedai-tutup-setahun",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
   },
   {
    "id": 36,
@@ -470,7 +965,11 @@
    "title": "Gaji tetap atau komisen untuk barber?",
    "status": "Scheduled",
    "slug": "44-gaji-vs-komisen",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 37,
@@ -481,7 +980,12 @@
    "title": "Kenapa pekerja yang bagus meninggalkan majikan?",
    "status": "Scheduled",
    "slug": "48-pekerja-bagus-pergi",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": [],
+   "priority": 4
   },
   {
    "id": 38,
@@ -492,7 +996,11 @@
    "title": "Perang harga dalam industri barber.",
    "status": "Scheduled",
    "slug": "55-perang-harga",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
   },
   {
    "id": 39,
@@ -503,7 +1011,11 @@
    "title": "Bagaimana menukar pelanggan baharu menjadi pelanggan tetap?",
    "status": "Scheduled",
    "slug": "62-pelanggan-tetap",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
   },
   {
    "id": 40,
@@ -514,7 +1026,11 @@
    "title": "Bagaimana seorang barber boleh menjadi usahawan berjaya?",
    "status": "Idea",
    "slug": null,
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
   },
   {
    "id": 41,
@@ -525,7 +1041,12 @@
    "title": "Kenapa tiang barber berwarna merah, putih dan biru?",
    "status": "Scheduled",
    "slug": "22-tiang-barber",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "H",
+   "sources": [],
+   "history": [],
+   "priority": 9
   },
   {
    "id": 42,
@@ -536,7 +1057,11 @@
    "title": "Tahukah anda barber dahulu turut menjalankan prosedur pembedahan?",
    "status": "Scheduled",
    "slug": "25-barber-pembedahan",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "H",
+   "sources": [],
+   "history": []
   },
   {
    "id": 43,
@@ -547,7 +1072,11 @@
    "title": "Sejarah pekerjaan barber di dunia.",
    "status": "Scheduled",
    "slug": "29-sejarah-barber",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "H",
+   "sources": [],
+   "history": []
   },
   {
    "id": 44,
@@ -558,7 +1087,11 @@
    "title": "Siapakah yang mencipta mesin gunting rambut elektrik?",
    "status": "Scheduled",
    "slug": "33-pencipta-clipper",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "H",
+   "sources": [],
+   "history": []
   },
   {
    "id": 45,
@@ -569,7 +1102,11 @@
    "title": "Bagaimana gaya rambut lelaki berubah dalam tempoh 100 tahun?",
    "status": "Scheduled",
    "slug": "37-gaya-100-tahun",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "H",
+   "sources": [],
+   "history": []
   },
   {
    "id": 46,
@@ -580,7 +1117,11 @@
    "title": "Kenapa potongan rambut tentera sangat pendek?",
    "status": "Scheduled",
    "slug": "41-rambut-tentera",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "H",
+   "sources": [],
+   "history": []
   },
   {
    "id": 47,
@@ -591,7 +1132,11 @@
    "title": "Sejarah pisau cukur tradisional.",
    "status": "Scheduled",
    "slug": "45-pisau-cukur",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "H",
+   "sources": [],
+   "history": []
   },
   {
    "id": 48,
@@ -602,7 +1147,11 @@
    "title": "Bagaimana budaya rambut berbeza mengikut negara?",
    "status": "Scheduled",
    "slug": "50-budaya-rambut",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "H",
+   "sources": [],
+   "history": []
   },
   {
    "id": 49,
@@ -613,7 +1162,11 @@
    "title": "Kenapa barbershop menjadi tempat lelaki bersosial?",
    "status": "Scheduled",
    "slug": "57-barbershop-sosial",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "H",
+   "sources": [],
+   "history": []
   },
   {
    "id": 50,
@@ -624,7 +1177,11 @@
    "title": "Evolusi barbershop tradisional kepada barbershop moden.",
    "status": "Scheduled",
    "slug": "64-evolusi-barbershop",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "H",
+   "sources": [],
+   "history": []
   },
   {
    "id": 51,
@@ -635,7 +1192,11 @@
    "title": "Pomade vs Wax: Mana lebih sesuai untuk anda?",
    "status": "Scheduled",
    "slug": "23-pomade-vs-wax",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "promo",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 52,
@@ -646,7 +1207,11 @@
    "title": "Apa sebenarnya fungsi Hair Styling Powder?",
    "status": "Scheduled",
    "slug": "26-styling-powder",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "promo",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 53,
@@ -657,7 +1222,11 @@
    "title": "Kenapa rambut menjadi keras selepas menggunakan hair spray?",
    "status": "Scheduled",
    "slug": "30-hair-spray-keras",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "promo",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 54,
@@ -668,7 +1237,11 @@
    "title": "Cara menggunakan hair serum dengan betul.",
    "status": "Scheduled",
    "slug": "34-cara-guna-serum",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "promo",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 55,
@@ -679,7 +1252,11 @@
    "title": "Adakah pomade menyebabkan rambut gugur?",
    "status": "Scheduled",
    "slug": "38-pomade-gugur",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "promo",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 56,
@@ -690,7 +1267,11 @@
    "title": "Apa perbezaan antara hair mousse dan hair gel?",
    "status": "Scheduled",
    "slug": "42-mousse-vs-gel",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "promo",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 57,
@@ -701,7 +1282,11 @@
    "title": "Kenapa produk rambut anda tidak bertahan lama?",
    "status": "Scheduled",
    "slug": "46-produk-tak-tahan",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "promo",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 58,
@@ -712,7 +1297,11 @@
    "title": "Apa yang berlaku jika anda menggunakan terlalu banyak produk rambut?",
    "status": "Scheduled",
    "slug": "52-terlalu-banyak-produk",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "promo",
+   "format": "G",
+   "sources": [],
+   "history": []
   },
   {
    "id": 59,
@@ -723,7 +1312,11 @@
    "title": "Apakah fungsi keratin pada rambut?",
    "status": "Scheduled",
    "slug": "59-fungsi-keratin",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "promo",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 60,
@@ -734,7 +1327,11 @@
    "title": "Cara memilih produk rambut mengikut jenis rambut anda.",
    "status": "Scheduled",
    "slug": "66-produk-ikut-rambut",
-   "needs_fact_check": true
+   "needs_fact_check": true,
+   "group": "promo",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 61,
@@ -745,7 +1342,11 @@
    "title": "Barber bukan sekadar tukang gunting rambut.",
    "status": "Scheduled",
    "slug": "24-barber-bukan-sekadar",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
   },
   {
    "id": 62,
@@ -756,7 +1357,11 @@
    "title": "Bolehkah seorang barber menjadi jutawan?",
    "status": "Scheduled",
    "slug": "27-barber-jutawan",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
   },
   {
    "id": 63,
@@ -767,7 +1372,11 @@
    "title": "Kenapa kemahiran lebih penting daripada ego?",
    "status": "Scheduled",
    "slug": "31-kemahiran-vs-ego",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
   },
   {
    "id": 64,
@@ -778,7 +1387,11 @@
    "title": "Perjalanan daripada pembantu barber kepada pemilik barbershop.",
    "status": "Scheduled",
    "slug": "35-pembantu-ke-pemilik",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
   },
   {
    "id": 65,
@@ -789,7 +1402,11 @@
    "title": "Lima sikap yang membezakan barber biasa dengan barber profesional.",
    "status": "Scheduled",
    "slug": "39-sikap-barber-pro",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
   },
   {
    "id": 66,
@@ -800,7 +1417,11 @@
    "title": "Kenapa barber perlu terus belajar walaupun sudah berpengalaman?",
    "status": "Scheduled",
    "slug": "43-terus-belajar",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
   },
   {
    "id": 67,
@@ -811,7 +1432,11 @@
    "title": "Sijil kemahiran atau pengalaman, mana lebih penting?",
    "status": "Scheduled",
    "slug": "47-sijil-vs-pengalaman",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "F",
+   "sources": [],
+   "history": []
   },
   {
    "id": 68,
@@ -822,7 +1447,11 @@
    "title": "Kenapa golongan muda patut mempertimbangkan kerjaya barber?",
    "status": "Scheduled",
    "slug": "53-kerjaya-anak-muda",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
   },
   {
    "id": 69,
@@ -833,7 +1462,11 @@
    "title": "Daripada memegang mesin gunting kepada menguruskan sebuah syarikat.",
    "status": "Scheduled",
    "slug": "60-gunting-ke-syarikat",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
   },
   {
    "id": 70,
@@ -844,7 +1477,1580 @@
    "title": "Masa depan industri barber dengan kecerdasan buatan (AI).",
    "status": "Scheduled",
    "slug": "67-ai-dan-barber",
-   "needs_fact_check": false
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 71,
+   "category": "H",
+   "category_name": "Psikologi Pelanggan & Tingkah Laku Manusia",
+   "subseries": "Psikologi Di Sebalik Kerusi",
+   "style": "2.5d-story",
+   "title": "Kenapa lelaki sanggup menunggu barber kegemaran mereka?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "psy",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 72,
+   "category": "H",
+   "category_name": "Psikologi Pelanggan & Tingkah Laku Manusia",
+   "subseries": "Psikologi Di Sebalik Kerusi",
+   "style": "2.5d-story",
+   "title": "Kenapa pelanggan takut mencuba barber baharu?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "psy",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 73,
+   "category": "H",
+   "category_name": "Psikologi Pelanggan & Tingkah Laku Manusia",
+   "subseries": "Psikologi Di Sebalik Kerusi",
+   "style": "2.5d-story",
+   "title": "Kenapa lelaki suka bercerita masalah hidup kepada barber?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "psy",
+   "format": "A",
+   "sources": [],
+   "history": [],
+   "priority": 1
+  },
+  {
+   "id": 74,
+   "category": "H",
+   "category_name": "Psikologi Pelanggan & Tingkah Laku Manusia",
+   "subseries": "Psikologi Di Sebalik Kerusi",
+   "style": "2.5d-story",
+   "title": "Bagaimana pengalaman pertama menentukan kesetiaan pelanggan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "psy",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 75,
+   "category": "H",
+   "category_name": "Psikologi Pelanggan & Tingkah Laku Manusia",
+   "subseries": "Psikologi Di Sebalik Kerusi",
+   "style": "2.5d-story",
+   "title": "Kenapa pelanggan sanggup membayar lebih untuk layanan yang baik?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "psy",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 76,
+   "category": "H",
+   "category_name": "Psikologi Pelanggan & Tingkah Laku Manusia",
+   "subseries": "Psikologi Di Sebalik Kerusi",
+   "style": "2.5d-story",
+   "title": "Kenapa sesetengah pelanggan tidak mengadu tetapi terus menghilang?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "psy",
+   "format": "A",
+   "sources": [],
+   "history": [],
+   "priority": 6
+  },
+  {
+   "id": 77,
+   "category": "H",
+   "category_name": "Psikologi Pelanggan & Tingkah Laku Manusia",
+   "subseries": "Psikologi Di Sebalik Kerusi",
+   "style": "2.5d-story",
+   "title": "Bagaimana muzik mempengaruhi pengalaman pelanggan di barbershop?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "psy",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 78,
+   "category": "H",
+   "category_name": "Psikologi Pelanggan & Tingkah Laku Manusia",
+   "subseries": "Psikologi Di Sebalik Kerusi",
+   "style": "2.5d-story",
+   "title": "Adakah bau kedai mempengaruhi persepsi pelanggan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "psy",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 79,
+   "category": "H",
+   "category_name": "Psikologi Pelanggan & Tingkah Laku Manusia",
+   "subseries": "Psikologi Di Sebalik Kerusi",
+   "style": "2.5d-story",
+   "title": "Kenapa pelanggan lebih mempercayai cadangan rakan berbanding iklan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "psy",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 80,
+   "category": "H",
+   "category_name": "Psikologi Pelanggan & Tingkah Laku Manusia",
+   "subseries": "Psikologi Di Sebalik Kerusi",
+   "style": "2.5d-story",
+   "title": "Kenapa sesetengah lelaki pergi ke barbershop apabila mengalami tekanan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "psy",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 81,
+   "category": "I",
+   "category_name": "Sains Rambut Yang Jarang Diketahui",
+   "subseries": "Sains Rambut",
+   "style": "2d-motion",
+   "title": "Bagaimana rambut tumbuh dari dalam kulit kepala?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 82,
+   "category": "I",
+   "category_name": "Sains Rambut Yang Jarang Diketahui",
+   "subseries": "Sains Rambut",
+   "style": "2d-motion",
+   "title": "Adakah rambut manusia sebenarnya mempunyai tiga lapisan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 83,
+   "category": "I",
+   "category_name": "Sains Rambut Yang Jarang Diketahui",
+   "subseries": "Sains Rambut",
+   "style": "2d-motion",
+   "title": "Kenapa rambut menjadi kerinting atau lurus?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 84,
+   "category": "I",
+   "category_name": "Sains Rambut Yang Jarang Diketahui",
+   "subseries": "Sains Rambut",
+   "style": "2d-motion",
+   "title": "Kenapa rambut berubah tekstur apabila basah?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 85,
+   "category": "I",
+   "category_name": "Sains Rambut Yang Jarang Diketahui",
+   "subseries": "Sains Rambut",
+   "style": "2d-motion",
+   "title": "Apakah yang berlaku kepada rambut apabila terkena haba berlebihan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "G",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 86,
+   "category": "I",
+   "category_name": "Sains Rambut Yang Jarang Diketahui",
+   "subseries": "Sains Rambut",
+   "style": "2d-motion",
+   "title": "Kenapa rambut bercabang di bahagian hujung?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 87,
+   "category": "I",
+   "category_name": "Sains Rambut Yang Jarang Diketahui",
+   "subseries": "Sains Rambut",
+   "style": "2d-motion",
+   "title": "Bagaimana genetik menentukan jenis rambut seseorang?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 88,
+   "category": "I",
+   "category_name": "Sains Rambut Yang Jarang Diketahui",
+   "subseries": "Sains Rambut",
+   "style": "2d-motion",
+   "title": "Kenapa rambut menjadi mengembang selepas dikeringkan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 89,
+   "category": "I",
+   "category_name": "Sains Rambut Yang Jarang Diketahui",
+   "subseries": "Sains Rambut",
+   "style": "2d-motion",
+   "title": "Apakah peranan melanin dalam menentukan warna rambut?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 90,
+   "category": "I",
+   "category_name": "Sains Rambut Yang Jarang Diketahui",
+   "subseries": "Sains Rambut",
+   "style": "2d-motion",
+   "title": "Kenapa rambut di bahagian kepala dan janggut mempunyai tekstur berbeza?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "A",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 91,
+   "category": "J",
+   "category_name": "Kebersihan & Keselamatan Barbershop",
+   "subseries": "Barber Bersih, Pelanggan Selamat",
+   "style": "2d-motion",
+   "title": "Apakah yang berlaku jika mesin gunting rambut tidak dibersihkan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "G",
+   "sources": [],
+   "history": [],
+   "priority": 2
+  },
+  {
+   "id": 92,
+   "category": "J",
+   "category_name": "Kebersihan & Keselamatan Barbershop",
+   "subseries": "Barber Bersih, Pelanggan Selamat",
+   "style": "2d-motion",
+   "title": "Bolehkah jangkitan kulit merebak melalui peralatan barber?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "G",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 93,
+   "category": "J",
+   "category_name": "Kebersihan & Keselamatan Barbershop",
+   "subseries": "Barber Bersih, Pelanggan Selamat",
+   "style": "2d-motion",
+   "title": "Perbezaan antara membersihkan, membasmi kuman dan mensterilkan peralatan.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 94,
+   "category": "J",
+   "category_name": "Kebersihan & Keselamatan Barbershop",
+   "subseries": "Barber Bersih, Pelanggan Selamat",
+   "style": "2d-motion",
+   "title": "Kenapa barber perlu menukar pisau cukur bagi setiap pelanggan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "G",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 95,
+   "category": "J",
+   "category_name": "Kebersihan & Keselamatan Barbershop",
+   "subseries": "Barber Bersih, Pelanggan Selamat",
+   "style": "2d-motion",
+   "title": "Bagaimana bakteria boleh terkumpul pada sikat rambut?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "G",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 96,
+   "category": "J",
+   "category_name": "Kebersihan & Keselamatan Barbershop",
+   "subseries": "Barber Bersih, Pelanggan Selamat",
+   "style": "2d-motion",
+   "title": "Kenapa penggunaan tuala bersih sangat penting?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "G",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 97,
+   "category": "J",
+   "category_name": "Kebersihan & Keselamatan Barbershop",
+   "subseries": "Barber Bersih, Pelanggan Selamat",
+   "style": "2d-motion",
+   "title": "Apakah fungsi kertas pelindung leher di barbershop?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "G",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 98,
+   "category": "J",
+   "category_name": "Kebersihan & Keselamatan Barbershop",
+   "subseries": "Barber Bersih, Pelanggan Selamat",
+   "style": "2d-motion",
+   "title": "Kenapa kulit kepala terasa gatal selepas menggunting rambut?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "G",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 99,
+   "category": "J",
+   "category_name": "Kebersihan & Keselamatan Barbershop",
+   "subseries": "Barber Bersih, Pelanggan Selamat",
+   "style": "2d-motion",
+   "title": "Apakah tanda-tanda barbershop mengamalkan kebersihan yang baik?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "G",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 100,
+   "category": "J",
+   "category_name": "Kebersihan & Keselamatan Barbershop",
+   "subseries": "Barber Bersih, Pelanggan Selamat",
+   "style": "2d-motion",
+   "title": "Apa yang perlu dilakukan jika kulit kepala terluka ketika menggunting rambut?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "G",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 101,
+   "category": "K",
+   "category_name": "Teknik & Ilmu Profesional Barber",
+   "subseries": "Akademi Barber",
+   "style": "2d-motion",
+   "title": "Apakah fungsi sebenar clipper lever?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 102,
+   "category": "K",
+   "category_name": "Teknik & Ilmu Profesional Barber",
+   "subseries": "Akademi Barber",
+   "style": "2d-motion",
+   "title": "Perbezaan antara clipper, trimmer dan foil shaver.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 103,
+   "category": "K",
+   "category_name": "Teknik & Ilmu Profesional Barber",
+   "subseries": "Akademi Barber",
+   "style": "2d-motion",
+   "title": "Bagaimana teknik Scissor Over Comb berfungsi?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 104,
+   "category": "K",
+   "category_name": "Teknik & Ilmu Profesional Barber",
+   "subseries": "Akademi Barber",
+   "style": "2d-motion",
+   "title": "Kenapa garisan fade sukar dihilangkan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 105,
+   "category": "K",
+   "category_name": "Teknik & Ilmu Profesional Barber",
+   "subseries": "Akademi Barber",
+   "style": "2d-motion",
+   "title": "Apakah perbezaan antara Taper dan Fade?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 106,
+   "category": "K",
+   "category_name": "Teknik & Ilmu Profesional Barber",
+   "subseries": "Akademi Barber",
+   "style": "2d-motion",
+   "title": "Bagaimana arah pertumbuhan rambut mempengaruhi potongan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 107,
+   "category": "K",
+   "category_name": "Teknik & Ilmu Profesional Barber",
+   "subseries": "Akademi Barber",
+   "style": "2d-motion",
+   "title": "Apakah fungsi guard pada mesin gunting rambut?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 108,
+   "category": "K",
+   "category_name": "Teknik & Ilmu Profesional Barber",
+   "subseries": "Akademi Barber",
+   "style": "2d-motion",
+   "title": "Kenapa konsultasi rambut penting sebelum memulakan potongan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 109,
+   "category": "K",
+   "category_name": "Teknik & Ilmu Profesional Barber",
+   "subseries": "Akademi Barber",
+   "style": "2d-motion",
+   "title": "Apakah perbezaan antara tekstur, panjang dan volume rambut?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 110,
+   "category": "K",
+   "category_name": "Teknik & Ilmu Profesional Barber",
+   "subseries": "Akademi Barber",
+   "style": "2d-motion",
+   "title": "Bagaimana juri profesional menilai hasil potongan rambut dalam pertandingan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "edu",
+   "format": "F",
+   "sources": [],
+   "history": [],
+   "priority": 15
+  },
+  {
+   "id": 111,
+   "category": "L",
+   "category_name": "Realiti Kewangan & Pengurusan Perniagaan",
+   "subseries": "Bisnes Di Sebalik Gunting",
+   "style": "stickman",
+   "title": "Jualan RM30,000 sebulan, tetapi berapa keuntungan sebenar?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": [],
+   "priority": 3
+  },
+  {
+   "id": 112,
+   "category": "L",
+   "category_name": "Realiti Kewangan & Pengurusan Perniagaan",
+   "subseries": "Bisnes Di Sebalik Gunting",
+   "style": "stickman",
+   "title": "Buka cawangan kedua: Peluang atau perangkap?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "F",
+   "sources": [],
+   "history": [],
+   "priority": 7
+  },
+  {
+   "id": 113,
+   "category": "L",
+   "category_name": "Realiti Kewangan & Pengurusan Perniagaan",
+   "subseries": "Bisnes Di Sebalik Gunting",
+   "style": "stickman",
+   "title": "Apakah yang berlaku apabila seorang pekerja membawa pergi pelanggannya?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "G",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 114,
+   "category": "L",
+   "category_name": "Realiti Kewangan & Pengurusan Perniagaan",
+   "subseries": "Bisnes Di Sebalik Gunting",
+   "style": "stickman",
+   "title": "Kenapa pemilik perniagaan tidak boleh menggunakan semua duit jualan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 115,
+   "category": "L",
+   "category_name": "Realiti Kewangan & Pengurusan Perniagaan",
+   "subseries": "Bisnes Di Sebalik Gunting",
+   "style": "stickman",
+   "title": "Bagaimana menentukan harga servis gunting rambut?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 116,
+   "category": "L",
+   "category_name": "Realiti Kewangan & Pengurusan Perniagaan",
+   "subseries": "Bisnes Di Sebalik Gunting",
+   "style": "stickman",
+   "title": "Berapa orang pelanggan diperlukan untuk mencapai titik pulang modal?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 117,
+   "category": "L",
+   "category_name": "Realiti Kewangan & Pengurusan Perniagaan",
+   "subseries": "Bisnes Di Sebalik Gunting",
+   "style": "stickman",
+   "title": "Barbershop murah berbanding barbershop premium.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 118,
+   "category": "L",
+   "category_name": "Realiti Kewangan & Pengurusan Perniagaan",
+   "subseries": "Bisnes Di Sebalik Gunting",
+   "style": "stickman",
+   "title": "Kenapa setiap kerusi barber yang kosong mempunyai kos?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": [],
+   "priority": 10
+  },
+  {
+   "id": 119,
+   "category": "L",
+   "category_name": "Realiti Kewangan & Pengurusan Perniagaan",
+   "subseries": "Bisnes Di Sebalik Gunting",
+   "style": "stickman",
+   "title": "Bagaimana meningkatkan jualan tanpa menaikkan harga gunting rambut?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 120,
+   "category": "L",
+   "category_name": "Realiti Kewangan & Pengurusan Perniagaan",
+   "subseries": "Bisnes Di Sebalik Gunting",
+   "style": "stickman",
+   "title": "Kenapa pemilik barbershop perlu mempunyai dana kecemasan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "biz",
+   "format": "C",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 121,
+   "category": "M",
+   "category_name": "Teknologi, AI & Digitalisasi Barbershop",
+   "subseries": "Barber Digital",
+   "style": "tech",
+   "title": "Kenapa barbershop moden memerlukan sistem POS?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "tech",
+   "format": "J",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 122,
+   "category": "M",
+   "category_name": "Teknologi, AI & Digitalisasi Barbershop",
+   "subseries": "Barber Digital",
+   "style": "tech",
+   "title": "Bagaimana sistem POS membantu mengurangkan ketirisan wang?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "tech",
+   "format": "J",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 123,
+   "category": "M",
+   "category_name": "Teknologi, AI & Digitalisasi Barbershop",
+   "subseries": "Barber Digital",
+   "style": "tech",
+   "title": "Tempahan dalam talian atau pelanggan walk-in?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "tech",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 124,
+   "category": "M",
+   "category_name": "Teknologi, AI & Digitalisasi Barbershop",
+   "subseries": "Barber Digital",
+   "style": "tech",
+   "title": "Bagaimana AI boleh membantu pemilik barbershop?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "tech",
+   "format": "J",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 125,
+   "category": "M",
+   "category_name": "Teknologi, AI & Digitalisasi Barbershop",
+   "subseries": "Barber Digital",
+   "style": "tech",
+   "title": "Bagaimana sistem giliran digital berfungsi?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "tech",
+   "format": "J",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 126,
+   "category": "M",
+   "category_name": "Teknologi, AI & Digitalisasi Barbershop",
+   "subseries": "Barber Digital",
+   "style": "tech",
+   "title": "Kenapa rekod pelanggan merupakan aset perniagaan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "tech",
+   "format": "J",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 127,
+   "category": "M",
+   "category_name": "Teknologi, AI & Digitalisasi Barbershop",
+   "subseries": "Barber Digital",
+   "style": "tech",
+   "title": "Bagaimana pemilik menguruskan beberapa cawangan melalui telefon?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "tech",
+   "format": "J",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 128,
+   "category": "M",
+   "category_name": "Teknologi, AI & Digitalisasi Barbershop",
+   "subseries": "Barber Digital",
+   "style": "tech",
+   "title": "Bagaimana sistem kesetiaan digital meningkatkan pelanggan berulang?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "tech",
+   "format": "J",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 129,
+   "category": "M",
+   "category_name": "Teknologi, AI & Digitalisasi Barbershop",
+   "subseries": "Barber Digital",
+   "style": "tech",
+   "title": "Apa yang berlaku jika barbershop kehilangan semua rekod jualannya?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "tech",
+   "format": "G",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 130,
+   "category": "M",
+   "category_name": "Teknologi, AI & Digitalisasi Barbershop",
+   "subseries": "Barber Digital",
+   "style": "tech",
+   "title": "Adakah robot akan menggantikan barber pada masa hadapan?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "tech",
+   "format": "G",
+   "sources": [],
+   "history": [],
+   "priority": 8
+  },
+  {
+   "id": 131,
+   "category": "N",
+   "category_name": "Pendidikan TVET & Masa Depan Kerjaya",
+   "subseries": "Dari Kemahiran Ke Kejayaan",
+   "style": "2.5d-story",
+   "title": "Tidak cemerlang dalam akademik, adakah masa depan sudah berakhir?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "story",
+   "format": "H",
+   "sources": [],
+   "history": [],
+   "priority": 5
+  },
+  {
+   "id": 132,
+   "category": "N",
+   "category_name": "Pendidikan TVET & Masa Depan Kerjaya",
+   "subseries": "Dari Kemahiran Ke Kejayaan",
+   "style": "2.5d-story",
+   "title": "Apakah itu pendidikan TVET?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "story",
+   "format": "H",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 133,
+   "category": "N",
+   "category_name": "Pendidikan TVET & Masa Depan Kerjaya",
+   "subseries": "Dari Kemahiran Ke Kejayaan",
+   "style": "2.5d-story",
+   "title": "Apakah laluan pendidikan untuk menjadi barber profesional di Malaysia?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "story",
+   "format": "H",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 134,
+   "category": "N",
+   "category_name": "Pendidikan TVET & Masa Depan Kerjaya",
+   "subseries": "Dari Kemahiran Ke Kejayaan",
+   "style": "2.5d-story",
+   "title": "Apakah perbezaan antara SKM, DKM dan DLKM?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "story",
+   "format": "H",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 135,
+   "category": "N",
+   "category_name": "Pendidikan TVET & Masa Depan Kerjaya",
+   "subseries": "Dari Kemahiran Ke Kejayaan",
+   "style": "2.5d-story",
+   "title": "Bagaimana kemahiran boleh mengubah kehidupan seseorang?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "story",
+   "format": "H",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 136,
+   "category": "N",
+   "category_name": "Pendidikan TVET & Masa Depan Kerjaya",
+   "subseries": "Dari Kemahiran Ke Kejayaan",
+   "style": "2.5d-story",
+   "title": "Kenapa ibu bapa tidak sepatutnya memandang rendah pendidikan kemahiran?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "story",
+   "format": "H",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 137,
+   "category": "N",
+   "category_name": "Pendidikan TVET & Masa Depan Kerjaya",
+   "subseries": "Dari Kemahiran Ke Kejayaan",
+   "style": "2.5d-story",
+   "title": "Adakah seorang barber boleh melanjutkan pengajian ke peringkat sarjana?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "story",
+   "format": "H",
+   "sources": [],
+   "history": [],
+   "priority": 13
+  },
+  {
+   "id": 138,
+   "category": "N",
+   "category_name": "Pendidikan TVET & Masa Depan Kerjaya",
+   "subseries": "Dari Kemahiran Ke Kejayaan",
+   "style": "2.5d-story",
+   "title": "Bagaimana seorang barber boleh menjadi tenaga pengajar?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "story",
+   "format": "H",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 139,
+   "category": "N",
+   "category_name": "Pendidikan TVET & Masa Depan Kerjaya",
+   "subseries": "Dari Kemahiran Ke Kejayaan",
+   "style": "2.5d-story",
+   "title": "Apakah peluang kerjaya dalam industri rambut selain menggunting?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "story",
+   "format": "H",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 140,
+   "category": "N",
+   "category_name": "Pendidikan TVET & Masa Depan Kerjaya",
+   "subseries": "Dari Kemahiran Ke Kejayaan",
+   "style": "2.5d-story",
+   "title": "Bagaimana membina kerjaya barber bertaraf antarabangsa?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": true,
+   "group": "story",
+   "format": "H",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 141,
+   "category": "O",
+   "category_name": "Kisah Kehidupan & Penceritaan Beremosi",
+   "subseries": "Kisah Di Sebalik Gunting",
+   "style": "2.5d-story",
+   "title": "Gunting pertama yang mengubah kehidupan seorang pemuda.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 142,
+   "category": "O",
+   "category_name": "Kisah Kehidupan & Penceritaan Beremosi",
+   "subseries": "Kisah Di Sebalik Gunting",
+   "style": "2.5d-story",
+   "title": "Seorang ayah yang membesarkan keluarganya dengan menggunting rambut.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 143,
+   "category": "O",
+   "category_name": "Kisah Kehidupan & Penceritaan Beremosi",
+   "subseries": "Kisah Di Sebalik Gunting",
+   "style": "2.5d-story",
+   "title": "Daripada pelajar tercicir kepada usahawan berjaya.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 144,
+   "category": "O",
+   "category_name": "Kisah Kehidupan & Penceritaan Beremosi",
+   "subseries": "Kisah Di Sebalik Gunting",
+   "style": "2.5d-story",
+   "title": "Kisah seorang pekerja yang terlalu cepat mahu menjadi bos.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 145,
+   "category": "O",
+   "category_name": "Kisah Kehidupan & Penceritaan Beremosi",
+   "subseries": "Kisah Di Sebalik Gunting",
+   "style": "2.5d-story",
+   "title": "Barber yang kehilangan segalanya tetapi bangkit semula.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 146,
+   "category": "O",
+   "category_name": "Kisah Kehidupan & Penceritaan Beremosi",
+   "subseries": "Kisah Di Sebalik Gunting",
+   "style": "2.5d-story",
+   "title": "Seorang pelanggan yang mengubah pandangan hidup seorang barber.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 147,
+   "category": "O",
+   "category_name": "Kisah Kehidupan & Penceritaan Beremosi",
+   "subseries": "Kisah Di Sebalik Gunting",
+   "style": "2.5d-story",
+   "title": "Apabila sahabat menjadi rakan kongsi perniagaan.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 148,
+   "category": "O",
+   "category_name": "Kisah Kehidupan & Penceritaan Beremosi",
+   "subseries": "Kisah Di Sebalik Gunting",
+   "style": "2.5d-story",
+   "title": "Pengorbanan yang tidak dilihat di sebalik sebuah perniagaan.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": [],
+   "priority": 14
+  },
+  {
+   "id": 149,
+   "category": "O",
+   "category_name": "Kisah Kehidupan & Penceritaan Beremosi",
+   "subseries": "Kisah Di Sebalik Gunting",
+   "style": "2.5d-story",
+   "title": "Kisah seorang anak yang meneruskan legasi kedai gunting ayahnya.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 150,
+   "category": "O",
+   "category_name": "Kisah Kehidupan & Penceritaan Beremosi",
+   "subseries": "Kisah Di Sebalik Gunting",
+   "style": "2.5d-story",
+   "title": "Kejayaan yang mengambil masa sepuluh tahun untuk dibina.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "story",
+   "format": "D",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 151,
+   "category": "P",
+   "category_name": "Situasi Komedi & Sindiran Industri",
+   "subseries": "Drama Barbershop",
+   "style": "stickman",
+   "title": "Bila pelanggan tunjuk gambar rambut artis Korea.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 152,
+   "category": "P",
+   "category_name": "Situasi Komedi & Sindiran Industri",
+   "subseries": "Drama Barbershop",
+   "style": "stickman",
+   "title": "Bila pelanggan tertidur semasa gunting rambut.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 153,
+   "category": "P",
+   "category_name": "Situasi Komedi & Sindiran Industri",
+   "subseries": "Drama Barbershop",
+   "style": "stickman",
+   "title": "Bila pelanggan datang lima minit sebelum kedai tutup.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 154,
+   "category": "P",
+   "category_name": "Situasi Komedi & Sindiran Industri",
+   "subseries": "Drama Barbershop",
+   "style": "stickman",
+   "title": "Bila pelanggan minta diskaun selepas selesai gunting.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 155,
+   "category": "P",
+   "category_name": "Situasi Komedi & Sindiran Industri",
+   "subseries": "Drama Barbershop",
+   "style": "stickman",
+   "title": "Bila mak pelanggan suruh potong pendek, tetapi anak mahu simpan panjang.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 156,
+   "category": "P",
+   "category_name": "Situasi Komedi & Sindiran Industri",
+   "subseries": "Drama Barbershop",
+   "style": "stickman",
+   "title": "Bila pelanggan kata, “Barber saya sebelum ini buat lain.”",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 157,
+   "category": "P",
+   "category_name": "Situasi Komedi & Sindiran Industri",
+   "subseries": "Drama Barbershop",
+   "style": "stickman",
+   "title": "Bila barber baharu menerima pelanggan pertama.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 158,
+   "category": "P",
+   "category_name": "Situasi Komedi & Sindiran Industri",
+   "subseries": "Drama Barbershop",
+   "style": "stickman",
+   "title": "Bila pelanggan bergerak setiap kali barber mahu membuat garisan.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 159,
+   "category": "P",
+   "category_name": "Situasi Komedi & Sindiran Industri",
+   "subseries": "Drama Barbershop",
+   "style": "stickman",
+   "title": "Bila pelanggan kata sedang dalam perjalanan tetapi belum keluar rumah.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 160,
+   "category": "P",
+   "category_name": "Situasi Komedi & Sindiran Industri",
+   "subseries": "Drama Barbershop",
+   "style": "stickman",
+   "title": "Bila pemilik barbershop cuba mengambil cuti sehari.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "fun",
+   "format": "E",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 161,
+   "category": "Q",
+   "category_name": "Gaya Hidup, Disiplin & Pembangunan Diri Lelaki",
+   "subseries": "Lelaki Berkualiti",
+   "style": "2d-motion",
+   "title": "Kenapa lelaki perlu menjaga penampilan walaupun sudah berkahwin?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "psy",
+   "format": "J",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 162,
+   "category": "Q",
+   "category_name": "Gaya Hidup, Disiplin & Pembangunan Diri Lelaki",
+   "subseries": "Lelaki Berkualiti",
+   "style": "2d-motion",
+   "title": "Perbezaan antara nampak mahal dan berpakaian mahal.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": [],
+   "priority": 12
+  },
+  {
+   "id": 163,
+   "category": "Q",
+   "category_name": "Gaya Hidup, Disiplin & Pembangunan Diri Lelaki",
+   "subseries": "Lelaki Berkualiti",
+   "style": "2d-motion",
+   "title": "Bagaimana membina keyakinan tanpa menjadi sombong?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "psy",
+   "format": "I",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 164,
+   "category": "Q",
+   "category_name": "Gaya Hidup, Disiplin & Pembangunan Diri Lelaki",
+   "subseries": "Lelaki Berkualiti",
+   "style": "2d-motion",
+   "title": "Kenapa kebersihan diri mencerminkan disiplin seseorang?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "psy",
+   "format": "I",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 165,
+   "category": "Q",
+   "category_name": "Gaya Hidup, Disiplin & Pembangunan Diri Lelaki",
+   "subseries": "Lelaki Berkualiti",
+   "style": "2d-motion",
+   "title": "Lima tabiat yang boleh meningkatkan imej profesional lelaki.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "psy",
+   "format": "I",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 166,
+   "category": "Q",
+   "category_name": "Gaya Hidup, Disiplin & Pembangunan Diri Lelaki",
+   "subseries": "Lelaki Berkualiti",
+   "style": "2d-motion",
+   "title": "Kenapa lelaki perlu belajar menguruskan emosi?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "psy",
+   "format": "I",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 167,
+   "category": "Q",
+   "category_name": "Gaya Hidup, Disiplin & Pembangunan Diri Lelaki",
+   "subseries": "Lelaki Berkualiti",
+   "style": "2d-motion",
+   "title": "Perbezaan antara bekerja keras dan bekerja secara sistematik.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "psy",
+   "format": "F",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 168,
+   "category": "Q",
+   "category_name": "Gaya Hidup, Disiplin & Pembangunan Diri Lelaki",
+   "subseries": "Lelaki Berkualiti",
+   "style": "2d-motion",
+   "title": "Kenapa kemahiran berkomunikasi penting untuk seorang lelaki?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "psy",
+   "format": "I",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 169,
+   "category": "Q",
+   "category_name": "Gaya Hidup, Disiplin & Pembangunan Diri Lelaki",
+   "subseries": "Lelaki Berkualiti",
+   "style": "2d-motion",
+   "title": "Bagaimana disiplin kecil boleh mengubah masa depan seseorang?",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "psy",
+   "format": "J",
+   "sources": [],
+   "history": []
+  },
+  {
+   "id": 170,
+   "category": "Q",
+   "category_name": "Gaya Hidup, Disiplin & Pembangunan Diri Lelaki",
+   "subseries": "Lelaki Berkualiti",
+   "style": "2d-motion",
+   "title": "Berhenti membandingkan perjalanan hidup anda dengan orang lain.",
+   "status": "Idea",
+   "slug": null,
+   "needs_fact_check": false,
+   "group": "psy",
+   "format": "I",
+   "sources": [],
+   "history": []
   }
- ]
+ ],
+ "version": "2.0",
+ "groups": {
+  "edu": {
+   "name": "Pendidikan & fakta menarik",
+   "share": 25
+  },
+  "biz": {
+   "name": "Perniagaan & kewangan",
+   "share": 20
+  },
+  "psy": {
+   "name": "Psikologi & gaya hidup",
+   "share": 15
+  },
+  "fun": {
+   "name": "Komedi & hiburan",
+   "share": 15
+  },
+  "story": {
+   "name": "Penceritaan & motivasi",
+   "share": 10
+  },
+  "tech": {
+   "name": "Teknologi & AI",
+   "share": 10
+  },
+  "promo": {
+   "name": "Promosi produk & perkhidmatan",
+   "share": 5
+  }
+ },
+ "mix_v1": {
+  "A": 30,
+  "B": 20,
+  "C": 15,
+  "DG": 15,
+  "E": 10,
+  "F": 10
+ },
+ "mix": {
+  "edu": 25,
+  "biz": 20,
+  "psy": 15,
+  "fun": 15,
+  "story": 10,
+  "tech": 10,
+  "promo": 5
+ },
+ "weekday_plan_v1": {
+  "Mon": "A",
+  "Tue": "D",
+  "Wed": "B",
+  "Thu": "E",
+  "Fri": "C",
+  "Sat": "F",
+  "Sun": "G"
+ }
 }
