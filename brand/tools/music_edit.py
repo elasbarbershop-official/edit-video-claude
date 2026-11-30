@@ -16,12 +16,13 @@ BEAT = 0.6  # default: elas-trap-100 (100 BPM, downbeat at 0); an edit may set i
 # shot: clip, media start, beats, focus y (portrait), landscape focus y, transition, speed
 # transitions: punch (zoom slam), flash (white flash), shake (whip + tilt), drift (plain cut, slow push)
 EDITS = {
-    # Cinematic style after the owner's reference reels (Drive "reference"): moody teal/orange grade, B&W/colour
+    # Cinematic style after the owner's reference reels (Drive "reference"), in the Elas logo colours: navy/gold grade, B&W/colour
     # flicker title card, RGB-glitch and sepia flash frames on cuts, 60 fps slow-mo on the result, 3x3 result grid.
     "haircut-3011": dict(
         title="Transformasi: panjang ke fade bertekstur (cinematic)", music="elas-hiphop-90", bpm=90, offset=0.028,
-        grade="eq=contrast=1.18:saturation=0.72:gamma=0.9:brightness=-0.035,"
-              "colorbalance=rs=-0.06:bs=0.08:rh=0.08:gh=0.02:bh=-0.07,vignette=angle=PI/4,noise=alls=5:allf=t",
+        # Elas logo palette: navy shadows, gold (#FFBA00) highlights; navy vignette and yellow flashes are in the page
+        grade="eq=contrast=1.15:saturation=0.75:gamma=0.92:brightness=-0.03,"
+              "colorbalance=rs=-0.08:gs=-0.04:bs=0.12:rm=0.03:gm=0.01:bm=-0.04:rh=0.09:gh=0.05:bh=-0.10,noise=alls=5:allf=t",
         titlecard=("ELA'S", "BARBERSHOP", "TRANSFORMASI"),
         grid=[("c02", 4.0, 0.42), ("c03", 2.0, 0.42), ("c05", 3.0, 0.40), ("c03", 7.0, 0.42), ("c05", 10.0, 0.40),
               ("c02", 11.0, 0.42), ("c05", 15.0, 0.40), ("c02", 18.0, 0.42), ("c03", 11.0, 0.42)],
@@ -65,12 +66,13 @@ def plan(edit):
 
 
 FX = {
-    # B&W with two warm colour flickers on the beats, colour from beat 3, fade up from black
+    # B&W with two gold flickers on the beats, colour from beat 3, fade up from black
     "bwpulse": lambda b: (f"hue=s=0:enable='lt(t,{3*b:.3f})*not(between(t,{b:.3f},{b+0.12:.3f}))*not(between(t,{2*b:.3f},{2*b+0.12:.3f}))',"
-                          f"colorchannelmixer=rr=1.25:gg=0.72:bb=0.5:enable='between(t,{b:.3f},{b+0.12:.3f})+between(t,{2*b:.3f},{2*b+0.12:.3f})',"
-                          "fade=t=in:d=0.35"),
+                          f"colorchannelmixer=rr=1.2:gg=0.95:bb=0.35:enable='between(t,{b:.3f},{b+0.12:.3f})+between(t,{2*b:.3f},{2*b+0.12:.3f})',"
+                          "fade=t=in:d=0.35:color=0x091936"),
     "glitch": lambda b: "rgbashift=rh=-22:bh=22:gv=6:enable='lt(t,0.13)'",
-    "sepia": lambda b: f"colorchannelmixer=.393:.769:.189:0:.349:.686:.168:0:.272:.534:.131:enable='gt(t,{2*b-0.15:.3f})'",
+    # gold duotone flash on the last frames of the shot (logo yellow over navy)
+    "sepia": lambda b: f"hue=s=0,colorchannelmixer=rr=1.0:gg=0.73:bb=0.0:bg=0.14:enable='gt(t,{2*b-0.15:.3f})'",
 }
 
 
@@ -100,11 +102,11 @@ def make_grid(edit, footage, grade, d, out_p, out_l):
         for k, (c, ms, fy) in enumerate(edit["grid"]):
             ins += ["-ss", f2(ms), "-t", f2(d), "-i", f"{footage}/{c}.mp4"]
             if cw < ch:
-                crop = "scale=360:640"
+                crop = "scale=354:634"
             else:  # 16:9 window from the portrait frame, centred on the hair
                 y = int(max(0, min(1920 - 607, fy * 1920 - 300)))
-                crop = f"crop=1080:607:0:{y},scale=640:360"
-            fc.append(f"[{k}:v]{crop},{grade + ',' if grade else ''}fade=t=in:st={k*0.06:.2f}:d=0.12,setpts=PTS-STARTPTS[g{k}]")
+                crop = f"crop=1080:607:0:{y},scale=634:354"
+            fc.append(f"[{k}:v]{crop},{grade + ',' if grade else ''}fade=t=in:st={k*0.06:.2f}:d=0.12:color=0x091936,pad={cw}:{ch}:3:3:color=0xFFBA00,setpts=PTS-STARTPTS[g{k}]")
         lay = "|".join(f"{(k%3)*cw}_{(k//3)*ch}" for k in range(9))
         fc.append("".join(f"[g{k}]" for k in range(9)) + f"xstack=inputs=9:layout={lay},fps=30,format=yuv420p[v]")
         sh("ffmpeg", "-nostdin", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fc), "-map", "[v]", "-an", "-t", f2(d),
@@ -207,7 +209,9 @@ def html(edit, shots, outro, land):
       html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: {NAVY}; }}
       #root {{ position: relative; width: 100%; height: 100%; font-family: "Montserrat", sans-serif; overflow: hidden; }}
       .shot {{ position: absolute; left: 0; top: 0; width: {W}px; height: {shotH}px; object-fit: cover; z-index: 1; }}
-      #flash {{ position: absolute; inset: 0; background: #ffffff; opacity: 0; z-index: 8; }}
+      #flash {{ position: absolute; inset: 0; background: {YEL}; opacity: 0; z-index: 8; }}
+      #vignette {{ position: absolute; inset: 0; z-index: 7; pointer-events: none;
+        background: radial-gradient(ellipse at 50% 45%, rgba(9,25,54,0) 55%, rgba(9,25,54,0.55) 85%, rgba(9,25,54,0.8) 100%); }}
       .grp {{ position: absolute; inset: 0; z-index: 10; opacity: 0; }}
       .band {{ position: absolute; }}
       {band_css}
@@ -225,6 +229,7 @@ def html(edit, shots, outro, land):
     <div id="root" data-composition-id="main" data-start="0" data-duration="{f2(total)}" data-width="{W}" data-height="{H}">
       <!-- FOOTAGE: one client, one barber (Google Drive "HAIRCUT 30-11-2026"), cut on the beat -->
       {nl.join(vids)}
+      <div id="vignette"></div>
       <div id="flash"></div>
       <!-- LABELS -->
       {nl.join(groups)}
