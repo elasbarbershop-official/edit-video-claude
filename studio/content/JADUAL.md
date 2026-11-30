@@ -100,3 +100,6 @@ Slot puncak utama hari ini sudah dipakai oleh video siri "air panas atau sejuk",
 | 19:00 | Facebook Reel | haircut-3011.mp4 |
 | 20:00 | YouTube video 16:9 | haircut-3011-16x9.mp4 |
 | 21:00 | Threads | haircut-3011.mp4 |
+
+Kemas kini 1 Dis 2026 (00:50): ketujuh-tujuh siaran haircut-3011 pada 4 Dis ditukar ke versi akhir (gaya cinematic ikut reel
+rujukan, gred jelas dengan bayang kebiruan, kredit Barber Yoiey, bunyi clipper pada logo outro). Masa siaran tidak berubah.
