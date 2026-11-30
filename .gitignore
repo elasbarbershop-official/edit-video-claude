@@ -23,3 +23,5 @@ siri/*.log
 */landscape/render.log
 */raw.mp4
 */landscape/raw.mp4
+*/.raw.hf-transaction-*/
+*/landscape/.raw.hf-transaction-*/
