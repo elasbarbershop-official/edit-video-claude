@@ -44,15 +44,21 @@ Elas Barbershop social reels (1080×1920, Malay).
      the left over a navy gradient, before/after side by side, same VO, music and finished audio mix.
    - YouTube gets the 16:9 version as a normal video (not a Short).
 9. **Content studio (`studio/`)** for the series "DI SEBALIK KERUSI BARBER — BY ELA'S" (tagline "Lebih
-   daripada sekadar gunting rambut."). 70 topics are in `studio/content/topics.json` and the 30-day plan
-   is `studio/tools/studio.py calendar`. Weekday themes: Mon hair myths, Tue business, Wed style,
-   Thu history, Fri barber life, Sat products, Sun motivation. A new video is an entry in `siri/specs.py`
-   with `topic_id`. Business and story topics use the scene types `shop/chart/split/morph/follow`
-   (`siri/tools/style_biz.py`, stickman). Build it with `studio.py make <id> --render` (both sizes).
-   Rules: never invent the founder's experience, testimonials, customer stories, prices or product
-   claims; label every money figure as "contoh ilustrasi"; health topics need reliable sources, no
-   diagnosis or cure claims, and should suggest seeing a professional; nothing is scheduled without the
-   owner's approval. Set the topic's status as you go (Idea → … → Published).
+   daripada sekadar gunting rambut."). **v2.0: 170 topics in 17 categories** (`studio/content/topics.json`), seven
+   strategy groups with the target mix, 10 storytelling formats, hook bank, characters, environments and voice styles
+   in `studio/content/library.json` (see `studio/README.md`). Choose the next topic with `studio.py pick` (owner
+   priority first; skips Approved/Scheduled/Published and fact-check topics without sources), make its folder with
+   `studio.py package <id>`, write the scene spec in `siri/specs.py` with `topic_id` and `voice=` from the package,
+   build/render with `studio.py make <id> --render`, then `siri/tools/srt.py`, `siri/tools/gbp_cut.py` and a `QC.md`.
+   The 90-day plan is `studio.py calendar --days 90` (days already in Metricool are kept). Weekday themes: Mon hair
+   science/myths, Tue business & finance, Wed psychology & lifestyle, Thu history/tech/technique/TVET, Fri comedy &
+   barber life, Sat products & hygiene, Sun motivation & stories. Business and story topics use the scene types
+   `shop/chart/split/morph/follow` (`siri/tools/style_biz.py`, stickman). Rules: never invent the founder's
+   experience, testimonials, customer stories, prices or product claims; label every money figure as "contoh
+   ilustrasi"; label fiction as "kisah rekaan"; health topics need reliable sources, no diagnosis or cure claims, and
+   should suggest seeing a professional; humour never mocks customers, workers, race, religion or any group; nothing is
+   scheduled without the owner's approval; never change the strategy mix automatically (suggest it, record the
+   reason). Set the topic's status as you go (Idea → … → Published).
 10. **Posting pattern (Metricool, auto-publish, Asia/Kuala_Lumpur), one set per video:** Instagram Reel 10:00 ·
     Google Business Profile 11:00 (type "photo" = video to the gallery, no text; Google takes videos of 30 s
     or less, so post `siri/renders/gbp/<slug>-30s.mp4` made by `python3 siri/tools/gbp_cut.py <slug>`) ·

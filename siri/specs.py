@@ -825,3 +825,74 @@ VIDEOS += [
    follow("Ikuti kami untuk lebih banyak cerita di sebalik kerusi barber.", ["Ikuti kami untuk", "cerita di sebalik", "kerusi barber"], "Lebih daripada sekadar gunting rambut"),
  ], handle="@elasbarbershop.official", tagline="Lebih daripada sekadar gunting rambut."),
 ]
+
+# ---------------------------------------------------------------- Studio v2 demo (topic 111, format C: business simulation)
+VIDEOS += [
+ V("68-untung-sebenar-rm30k", D_, 111, ["#bisnesbarber", "#usahawanmalaysia", "#tipsbisnes", "#barbershopmalaysia", "#pengurusankewangan"], [
+   dict(t="shop", vo="Jualan tinggi belum tentu untung besar. Bayangkan kedai gunting anda buat jualan tiga puluh ribu ringgit sebulan. Berapa sebenarnya yang tinggal?",
+        lines=["RM30,000 SEBULAN.", "BERAPA UNTUNG?"], hl=[1],
+        tts="Jualan tinggi, belum tentu untung besar. <break time=\"0.5s\" /> Bayangkan kedai gunting anda buat jualan tiga puluh ribu ringgit sebulan. Berapa sebenarnya yang tinggal?"),
+   dict(t="chart", vo="Jualan ialah semua wang yang masuk ke kaunter. Keuntungan ialah baki selepas semua kos dibayar. Dua perkara ini sangat berbeza.",
+        title=["JUALAN", "≠ UNTUNG"]),
+   dict(t="split", vo="Ini contoh ilustrasi. Gaji dan komisen barber, dua belas ribu. Sewa kedai, empat ribu lima ratus. Produk, dua ribu empat ratus. Utiliti, seribu lima ratus. Peralatan, sembilan ratus. Lain-lain, seribu dua ratus. Baki keuntungan operasi, tujuh ribu lima ratus ringgit.",
+        title=["KE MANA PERGI", "RM30,000?"], base=30000, lead_text="Contoh ilustrasi: daripada RM30,000 jualan sebulan, baki:",
+        costs=[["Gaji barber", 12000], ["Sewa kedai", 4500], ["Produk", 2400], ["Utiliti", 1500], ["Peralatan", 900], ["Lain-lain", 1200]]),
+   dict(t="rows", vo="Untung pun ada tiga jenis. Untung kasar ialah jualan tolak kos langsung servis. Untung bersih ialah baki selepas semua kos, cukai dan bayaran pinjaman. Aliran tunai pula ialah wang sebenar yang ada dalam akaun.",
+        head="Untung pun ada tiga jenis", items=[
+            dict(icon="coin", label="UNTUNG KASAR", desc="Jualan tolak kos langsung servis.", cue="kasar"),
+            dict(icon="tag", label="UNTUNG BERSIH", desc="Selepas semua kos, cukai & pinjaman.", cue="bersih"),
+            dict(icon="calendar", label="ALIRAN TUNAI", desc="Wang sebenar dalam akaun.", cue="aliran")]),
+   tts(tip("Penyelesaiannya, asingkan duit kedai daripada duit peribadi. Bayar gaji diri sendiri, dan simpan dana kecemasan setiap bulan.",
+           ["ASINGKAN", "DUIT KEDAI"], "Gaji diri sendiri + dana kecemasan", "coin", "asingkan"),
+       "Penyelesaiannya, <break time=\"0.4s\" /> asingkan duit kedai daripada duit peribadi. Bayar gaji diri sendiri, dan simpan dana kecemasan setiap bulan."),
+   cta("Ada soalan pasal bisnes barber? Komen UNTUNG, kami jawab.", ["Ada soalan", "bisnes barber?"], "UNTUNG", "Kami jawab!"),
+ ], caption="""# Caption — 68-untung-sebenar-rm30k (Bisnes Di Sebalik Gunting · Studio v2 #111)
+
+## TikTok
+
+Jualan RM30,000 sebulan… tapi berapa untung sebenar? 🤔
+Tengok sampai habis 👇
+Ada soalan bisnes barber? Komen "UNTUNG" ✂️
+
+#BisnesBarber #UsahawanMalaysia #ElasBarbershop #DiSebalikKerusiBarber #fyp #barbershopmalaysia
+
+## Instagram
+
+Jualan RM30,000 sebulan, tapi berapa yang sebenarnya tinggal? 👇
+
+✂️ Jualan = semua wang masuk. Untung = baki selepas semua kos.
+✨ Contoh ilustrasi: gaji & komisen, sewa, produk, bil, peralatan… baki operasi RM7,500
+⏳ Untung kasar ≠ untung bersih ≠ aliran tunai
+💡 Asingkan duit kedai & duit peribadi, bayar gaji sendiri, simpan dana kecemasan
+
+Save untuk rujukan & share pada kawan yang nak buka kedai. Ada soalan? Komen "UNTUNG" atau DM kami 📩
+
+*Angka dalam video ialah contoh ilustrasi, bukan angka sebenar Ela's Barbershop.
+
+#BisnesBarber #UsahawanMalaysia #DiSebalikKerusiBarber #ElasBarbershop #barbershopmalaysia #barbermalaysia #tipsbisnes #pengurusankewangan #bisneskecil #usahawanmuda #reelsmalaysia
+
+## Facebook
+
+Ramai yang tengok kedai gunting penuh pelanggan dan terus fikir, "Untungnya kedai ni!" Tapi jualan dan keuntungan dua perkara berbeza.
+
+Dalam video ini kami buat simulasi mudah: kedai dengan jualan RM30,000 sebulan. Selepas gaji & komisen barber, sewa, produk, bil utiliti, peralatan dan kos lain, baki keuntungan operasi cuma sekitar RM7,500, sebelum cukai dan bayaran pinjaman. (Contoh ilustrasi sahaja, bukan angka sebenar Ela's Barbershop.)
+
+Kalau anda pemilik kedai, berapa peratus jualan yang betul-betul tinggal untuk anda? Jom kongsi pengalaman di ruangan komen 👇
+
+#BisnesBarber #UsahawanMalaysia #ElasBarbershop
+
+## YouTube Shorts
+
+Tajuk: Jualan RM30,000 Sebulan, Berapa Untung Sebenar? | Bisnes Barber
+Penerangan: Simulasi kewangan ringkas untuk pemilik barbershop: beza jualan, untung kasar, untung bersih dan aliran tunai. Angka ialah contoh ilustrasi. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: bisnes barber, untung kedai gunting, usahawan Malaysia, aliran tunai, barbershop Malaysia
+
+## Threads
+
+Jualan RM30,000 sebulan… tapi berapa untung sebenar? 🤔
+Tengok sampai habis 👇
+Ada soalan bisnes barber? Komen "UNTUNG" ✂️
+
+#BisnesBarber #UsahawanMalaysia #ElasBarbershop #DiSebalikKerusiBarber
+"""),
+]

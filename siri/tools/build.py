@@ -51,14 +51,27 @@ def tts_text(s):
 
 
 # ---------------------------------------------------------------- voice + cues
-def make_vo(proj, i, text):
+DEFAULT_VS = {"stability": 0.5, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True}
+
+
+def voice_settings(v):
+    """Per-category delivery (studio/content/library.json voice_styles), used when a spec sets voice="<style>"."""
+    if not v.get("voice"):
+        return DEFAULT_VS
+    st = json.load(open(f"{ROOT}/studio/content/library.json"))["voice_styles"][v["voice"]]
+    return dict(DEFAULT_VS, stability=st["stability"], style=st["style"])
+
+
+def make_vo(proj, i, text, vs=None):
     out = f"{proj}/assets/vo/vo{i}"
-    h = hashlib.sha1(text.encode()).hexdigest()[:12]
+    vs = vs or DEFAULT_VS
+    key = text if vs == DEFAULT_VS else text + json.dumps(vs, sort_keys=True)  # old caches stay valid
+    h = hashlib.sha1(key.encode()).hexdigest()[:12]
     meta = f"{out}.json"
     if os.path.exists(meta) and json.load(open(meta)).get("hash") == h and os.path.exists(out + ".wav"):
         return json.load(open(meta))
     body = json.dumps({"text": text, "model_id": "eleven_multilingual_v2",
-                       "voice_settings": {"stability": 0.5, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True}}).encode()
+                       "voice_settings": vs}).encode()
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_128", data=body,
                                  headers={"xi-api-key": "proxy-injected", "Content-Type": "application/json"})
     try:
@@ -316,7 +329,7 @@ def build(v):
         text = tts_text(sc.get("tts", sc["vo"]))
         if sc["t"] in ("cta", "follow"):
             text += ' <break time="1.0s" /> Elas Barbershop.'
-        vos.append(make_vo(proj, i + 1, text))
+        vos.append(make_vo(proj, i + 1, text, voice_settings(v)))
     npts = sum(1 for s in scenes if s["t"] == "point")
     t = 0.0; hosts = []; sfx_abs = []; prev_theme = None; k = 0; z = 1; vo_tags = []; outro_start = None
     alt = "cream"

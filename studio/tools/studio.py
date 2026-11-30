@@ -236,9 +236,9 @@ def cmd_package(a):
     os.makedirs(folder, exist_ok=True)
     fmt = L["formats"][t["format"]]
     recent = [x.get("hook") for x in db["topics"] if x.get("hook")][-7:]
-    hooks = [h for h in L["hooks"] if t["format"] in h["formats"] and h["id"] not in recent]
-    hooks = (hooks + [h for h in L["hooks"] if h not in hooks])
-    hooks = [hooks[(t["id"] + k) % len(hooks)] for k in range(3)]
+    fit_ = [h for h in L["hooks"] if t["format"] in h["formats"] and h["id"] not in recent]
+    fit_ = fit_[t["id"] % len(fit_):] + fit_[:t["id"] % len(fit_)] if fit_ else []  # rotate so topics vary
+    hooks = (fit_ + [h for h in L["hooks"] if h not in fit_])[:3]
     tags = L["hashtags"]["core"] + L["hashtags"].get(t["group"], [])
     pkg = dict(content_id=t["id"], category=f'{t["category"]} — {t["category_name"]}', subseries=t["subseries"],
                title=t["title"], group=db["groups"][t["group"]]["name"], format=f'{t["format"]} — {fmt["name"]}',
@@ -249,7 +249,7 @@ def cmd_package(a):
                needs_fact_check=t.get("needs_fact_check"), sources=t.get("sources", []), status=t["status"],
                accuracy_rules=[v for k, v in L["accuracy"].items() if k in {"edu": ["science_health"], "biz": ["finance"], "psy": ["psychology"],
                                 "fun": ["story"], "story": ["story", "tvet"], "tech": ["technology"], "promo": ["science_health"]}[t["group"]]],
-               spec=f"siri/specs.py (topic_id={t['id']})", outputs=dict(portrait=f"siri/renders/{slug}.mp4", landscape=f"siri/renders/landscape/{slug}-16x9.mp4",
+               spec=f"siri/specs.py (topic_id={t['id']}, voice=\"{c['voice']}\")", outputs=dict(portrait=f"siri/renders/{slug}.mp4", landscape=f"siri/renders/landscape/{slug}-16x9.mp4",
                gbp=f"siri/renders/gbp/{slug}-30s.mp4", srt=f"{folder}/{slug}.srt", caption=f"siri/{slug}/CAPTION.md"))
     json.dump(pkg, open(f"{folder}/package.json", "w"), ensure_ascii=False, indent=1)
     md = os.path.join(folder, "PACKAGE.md")
