@@ -103,3 +103,16 @@ Slot puncak utama hari ini sudah dipakai oleh video siri "air panas atau sejuk",
 
 Kemas kini 1 Dis 2026 (00:50): ketujuh-tujuh siaran haircut-3011 pada 4 Dis ditukar ke versi akhir (gaya cinematic ikut reel
 rujukan, gred jelas dengan bayang kebiruan, kredit Barber Yoiey, bunyi clipper pada logo outro). Masa siaran tidak berubah.
+
+## Studio v2: 1–5 Feb 2027 (dijadual 1 Dis 2026 dengan kelulusan pemilik)
+
+Waktu biasa: IG 10:00 · Google 11:00 (potongan ≤30 s) · FB 12:00 · YT 16:9 14:00 · YT Short 16:00 · TikTok 18:00 · Threads 20:00.
+Animasi: ditanda AI di IG/YT/TikTok. Semua 35 siaran PENDING di Metricool.
+
+| Tarikh | # | Video | 9:16 | 16:9 |
+|---|---|---|---|---|
+| Isn 2027-02-01 | 91 | 70-mesin-tak-dibersihkan | ✓ | ✓ |
+| Sel 2027-02-02 | 111 | 68-untung-sebenar-rm30k | ✓ | ✓ |
+| Rab 2027-02-03 | 73 | 69-cerita-pada-barber | ✓ | ✓ |
+| Kha 2027-02-04 | 131 | 71-tak-cemerlang-akademik | ✓ | ✓ |
+| Jum 2027-02-05 | 112 | 72-cawangan-kedua | ✓ | ✓ |

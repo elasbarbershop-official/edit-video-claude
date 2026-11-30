@@ -1520,7 +1520,7 @@
    "subseries": "Psikologi Di Sebalik Kerusi",
    "style": "2.5d-story",
    "title": "Kenapa lelaki suka bercerita masalah hidup kepada barber?",
-   "status": "Review",
+   "status": "Scheduled",
    "slug": "69-cerita-pada-barber",
    "needs_fact_check": true,
    "group": "psy",
@@ -1545,6 +1545,10 @@
     {
      "date": "2026-11-30",
      "status": "Review"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Scheduled"
     }
    ],
    "priority": 1
@@ -1812,7 +1816,7 @@
    "subseries": "Barber Bersih, Pelanggan Selamat",
    "style": "2d-motion",
    "title": "Apakah yang berlaku jika mesin gunting rambut tidak dibersihkan?",
-   "status": "Review",
+   "status": "Scheduled",
    "slug": "70-mesin-tak-dibersihkan",
    "needs_fact_check": true,
    "group": "edu",
@@ -1842,6 +1846,10 @@
     {
      "date": "2026-11-30",
      "status": "Review"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Scheduled"
     }
    ],
    "priority": 2
@@ -2139,7 +2147,7 @@
    "subseries": "Bisnes Di Sebalik Gunting",
    "style": "stickman",
    "title": "Jualan RM30,000 sebulan, tetapi berapa keuntungan sebenar?",
-   "status": "Review",
+   "status": "Scheduled",
    "slug": "68-untung-sebenar-rm30k",
    "needs_fact_check": false,
    "group": "biz",
@@ -2153,6 +2161,10 @@
     {
      "date": "2026-11-30",
      "status": "Review"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Scheduled"
     }
    ],
    "priority": 3
@@ -2164,7 +2176,7 @@
    "subseries": "Bisnes Di Sebalik Gunting",
    "style": "stickman",
    "title": "Buka cawangan kedua: Peluang atau perangkap?",
-   "status": "Review",
+   "status": "Scheduled",
    "slug": "72-cawangan-kedua",
    "needs_fact_check": false,
    "group": "biz",
@@ -2178,6 +2190,10 @@
     {
      "date": "2026-11-30",
      "status": "Review"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Scheduled"
     }
    ],
    "priority": 7
@@ -2461,7 +2477,7 @@
    "subseries": "Dari Kemahiran Ke Kejayaan",
    "style": "2.5d-story",
    "title": "Tidak cemerlang dalam akademik, adakah masa depan sudah berakhir?",
-   "status": "Review",
+   "status": "Scheduled",
    "slug": "71-tak-cemerlang-akademik",
    "needs_fact_check": true,
    "group": "story",
@@ -2486,6 +2502,10 @@
     {
      "date": "2026-11-30",
      "status": "Review"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "Scheduled"
     }
    ],
    "priority": 5
