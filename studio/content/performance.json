@@ -1,0 +1,31 @@
+{
+ "entries": [
+  {
+   "topic_id": 41,
+   "recorded": "2026-11-30",
+   "platform": "instagram",
+   "views": 1339.0,
+   "reach": 1199.0,
+   "likes": 65.0,
+   "saves": 7.0,
+   "avg_view_s": 14.1
+  },
+  {
+   "topic_id": 41,
+   "recorded": "2026-11-30",
+   "platform": "tiktok",
+   "views": 195.0,
+   "likes": 14.0,
+   "shares": 1.0,
+   "avg_view_s": 8.0
+  },
+  {
+   "topic_id": 41,
+   "recorded": "2026-11-30",
+   "platform": "facebook",
+   "views": 89.0,
+   "likes": 2.0,
+   "avg_view_s": 9.0
+  }
+ ]
+}
