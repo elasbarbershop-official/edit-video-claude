@@ -896,3 +896,270 @@ Ada soalan bisnes barber? Komen "UNTUNG" ✂️
 #BisnesBarber #UsahawanMalaysia #ElasBarbershop #DiSebalikKerusiBarber
 """),
 ]
+
+# ---------------------------------------------------------------- Studio v2 priority batch 1 (topics 73, 91, 131, 112)
+H_, J_, N_ = "PSIKOLOGI DI SEBALIK KERUSI", "BARBER BERSIH, PELANGGAN SELAMAT", "DARI KEMAHIRAN KE KEJAYAAN"
+VIDEOS += [
+ V("69-cerita-pada-barber", H_, 73, ["#psikologi", "#kesihatanmental", "#barberlife", "#lelakimalaysia", "#DiSebalikKerusiBarber"], [
+   hook("Pernah tak anda terfikir, kenapa ramai lelaki rasa selesa bercerita masalah hidup kepada barber?",
+        ["KENAPA LELAKI", "BERCERITA", "PADA BARBER?"], [2], "talk", "Ini sebabnya"),
+   point("Pertama, kerusi barber ialah ruang yang santai. Bagi sesetengah orang, bercakap tanpa perlu bertentang mata terasa lebih mudah.",
+         ["RUANG", "SANTAI"], "Tak perlu bertentang mata", "mirror", "santai"),
+   point("Kedua, kepercayaan dibina perlahan-lahan. Ramai pelanggan berjumpa barber yang sama setiap bulan, selama bertahun-tahun.",
+         ["KEPERCAYAAN", "BERTAHUN"], "Barber yang sama setiap bulan", "thumb", "kepercayaan"),
+   point("Satu kajian di United Kingdom mendapati ramai barber perasan perubahan kesihatan mental pelanggan mereka. Barbershop juga dilihat sesuai untuk menggalakkan kesihatan mental yang baik.",
+         ["KAJIAN", "DI UK"], "Barbershop: ruang sokongan", "book", "kajian"),
+   tts(tip("Barber bukan kaunselor, tetapi boleh menjadi pendengar yang baik. Jika masalah terasa berat, dapatkan bantuan profesional.",
+           ["PENDENGAR", "YANG BAIK"], "Masalah berat? Jumpa profesional", "chat", "pendengar"),
+       "Barber bukan kaunselor, <break time=\"0.4s\" /> tetapi boleh menjadi pendengar yang baik. Jika masalah terasa berat, dapatkan bantuan profesional."),
+   cta("Pernah bercerita dengan barber anda? Komen PERNAH.", ["Pernah bercerita", "dengan barber?"], "PERNAH", "Kongsi pengalaman!"),
+ ], voice="psikologi", caption="""# Caption — 69-cerita-pada-barber (Psikologi Di Sebalik Kerusi · #73)
+
+## TikTok
+
+Kenapa ramai lelaki selesa bercerita masalah hidup pada barber? 💈
+Tengok sampai habis 👇
+Pernah bercerita dengan barber anda? Komen "PERNAH" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #kesihatanmental #lelakimalaysia #fyp #barbermalaysia
+
+## Instagram
+
+Kenapa ramai lelaki selesa bercerita masalah hidup pada barber? 👇
+
+✂️ Ruang santai: bagi sesetengah orang, tak perlu bertentang mata buat lebih mudah bercakap
+✨ Kepercayaan dibina bertahun-tahun dengan barber yang sama
+⏳ Kajian di UK: ramai barber perasan perubahan kesihatan mental pelanggan, dan barbershop dilihat sesuai untuk menggalakkan kesihatan mental yang baik
+
+Barber bukan kaunselor, tetapi boleh jadi pendengar yang baik. Kalau masalah terasa berat, dapatkan bantuan profesional 🤝
+
+Save & share pada kawan. Pernah bercerita dengan barber anda? Komen "PERNAH" 📩
+
+Sumber: Ogborn et al. (2022), BJPsych Open.
+
+#DiSebalikKerusiBarber #ElasBarbershop #kesihatanmental #mentalhealthmalaysia #lelakimalaysia #barbermalaysia #barbershopmalaysia #psikologi #DuniaBarber #reelsmalaysia
+
+## Facebook
+
+Ada pelanggan yang datang potong rambut, dan dalam 30 minit di kerusi, dia bercerita tentang kerja, keluarga dan tekanan hidup. Kenapa ramai lelaki lebih selesa bercerita dengan barber?
+
+Ruang yang santai, tak perlu bertentang mata, dan kepercayaan yang dibina bertahun-tahun. Satu kajian di UK (Ogborn et al., 2022) juga mendapati ramai barber perasan perubahan kesihatan mental pelanggan mereka.
+
+Barber bukan kaunselor, tetapi boleh jadi pendengar yang baik. Kalau anda atau rakan anda rasa terbeban, dapatkan bantuan profesional.
+
+Pernah bercerita dengan barber anda? Kongsi di komen 👇
+
+#DiSebalikKerusiBarber #ElasBarbershop #kesihatanmental
+
+## YouTube Shorts
+
+Tajuk: Kenapa Lelaki Bercerita Masalah Hidup Kepada Barber? | Psikologi Barbershop
+Penerangan: Kerusi barber, kepercayaan dan kesihatan mental lelaki. Barber bukan kaunselor, tetapi boleh jadi pendengar yang baik. Sumber: Ogborn et al. (2022), BJPsych Open. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: psikologi barbershop, kesihatan mental lelaki, barber Malaysia, Di Sebalik Kerusi Barber
+
+## Threads
+
+Kenapa ramai lelaki selesa bercerita masalah hidup pada barber? 💈
+Tengok sampai habis 👇
+Pernah bercerita dengan barber anda? Komen "PERNAH" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #kesihatanmental #lelakimalaysia
+"""),
+ V("70-mesin-tak-dibersihkan", J_, 91, ["#kebersihan", "#barbershop", "#kesihatankulit", "#tipsrambut", "#DiSebalikKerusiBarber"], [
+   hook("Apa yang sebenarnya berlaku jika mesin gunting rambut tidak dibersihkan?",
+        ["MESIN GUNTING", "TAK", "DIBERSIHKAN?"], [2], "clipper", "Ini risikonya"),
+   rows("Selepas setiap potongan, sisa rambut dan kulit mati boleh tertinggal pada bilah. Begitu juga minyak dan peluh dari kulit kepala. Kajian pada peralatan barber pernah menemui kuman seperti bakteria Staphylococcus, dan kulat penyebab kurap.",
+        "Apa yang terkumpul pada mesin?", [
+            dict(icon="hair-texture", label="SISA RAMBUT", desc="Serpihan rambut & kulit mati.", cue="sisa"),
+            dict(icon="drop", label="MINYAK & PELUH", desc="Dari kulit kepala pelanggan.", cue="minyak"),
+            dict(icon="dna", label="KUMAN & KULAT", desc="Bakteria & kulat kurap.", cue="kuman")]),
+   point("Di Jerman, satu kajian mengaitkan jangkitan kurap pada kulit kepala dan janggut beberapa pelanggan dengan sebuah barbershop yang sama.",
+         ["KES", "DI JERMAN"], "Kurap dikaitkan dengan barbershop", "flag", "jerman"),
+   point("Sebab itu, peralatan perlu dibersihkan dan dibasmi kuman selepas setiap pelanggan, bukan sekali sehari sahaja.",
+         ["SETIAP", "PELANGGAN"], "Bersihkan + basmi kuman", "spray", "setiap"),
+   tts(tip("Sebagai pelanggan, perhatikan sama ada barber membersihkan peralatan sebelum mula. Kalau ragu, tanya sahaja. Jika kulit kepala gatal dan bersisik selepas potong rambut, jumpa doktor.",
+           ["PERHATIKAN", "& TANYA"], "Gatal & bersisik? Jumpa doktor", "check", "perhatikan"),
+       "Sebagai pelanggan, <break time=\"0.3s\" /> perhatikan sama ada barber membersihkan peralatan sebelum mula. Kalau ragu, tanya sahaja. Jika kulit kepala gatal dan bersisik selepas potong rambut, jumpa doktor."),
+   cta("Barbershop anda bersih? Komen BERSIH.", ["Barbershop anda", "bersih?"], "BERSIH", "Kongsi pengalaman!"),
+ ], voice="pendidikan", caption="""# Caption — 70-mesin-tak-dibersihkan (Barber Bersih, Pelanggan Selamat · #91)
+
+## TikTok
+
+Apa jadi kalau mesin gunting rambut tak dibersihkan? 😬
+Tengok sampai habis 👇
+Barbershop anda bersih? Komen "BERSIH" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan #IlmuBarber #fyp #barbershopmalaysia
+
+## Instagram
+
+Apa sebenarnya terkumpul pada mesin gunting yang tak dibersihkan? 👇
+
+✂️ Sisa rambut, kulit mati, minyak & peluh tertinggal pada bilah
+✨ Kajian pada peralatan barber pernah menemui bakteria Staphylococcus & kulat penyebab kurap
+⏳ Di Jerman, satu kajian mengaitkan jangkitan kurap kulit kepala & janggut dengan sebuah barbershop
+💡 Peralatan perlu dibersihkan & dibasmi kuman selepas SETIAP pelanggan
+
+Sebagai pelanggan, perhatikan & tanya. Kulit kepala gatal dan bersisik selepas potong rambut? Jumpa doktor.
+
+Save & share. Barbershop anda bersih? Komen "BERSIH" 📩
+
+Sumber: ulasan jangkitan di barbershop (PMC11836655); kajian kes Jerman 2021 (Trichophyton tonsurans).
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan #IlmuBarber #PenjagaanRambut #kesihatankulit #barbershopmalaysia #barbermalaysia #tipsrambut #reelsmalaysia
+
+## Facebook
+
+Pernah tengok barber terus guna mesin yang sama dari pelanggan sebelum tanpa dibersihkan? Selepas setiap potongan, sisa rambut, kulit mati, minyak dan peluh boleh tertinggal pada bilah.
+
+Kajian pada peralatan barber pernah menemui bakteria dan kulat penyebab kurap, dan di Jerman satu kajian mengaitkan jangkitan kurap beberapa pelanggan dengan barbershop yang sama. Sebab itu peralatan perlu dibersihkan dan dibasmi kuman selepas setiap pelanggan.
+
+Sebagai pelanggan, anda berhak bertanya. Dan jika kulit kepala gatal dan bersisik selepas potong rambut, jumpa doktor.
+
+Apa yang anda perhatikan bila masuk barbershop? Kongsi di komen 👇
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan
+
+## YouTube Shorts
+
+Tajuk: Apa Jadi Kalau Mesin Gunting Tak Dibersihkan? | Kebersihan Barbershop
+Penerangan: Sisa rambut, minyak, bakteria dan kulat pada peralatan barber, dan kenapa peralatan perlu dibersihkan selepas setiap pelanggan. Bukan nasihat perubatan: jumpa doktor jika ada masalah kulit kepala. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: kebersihan barbershop, mesin gunting rambut, kurap kulit kepala, barber Malaysia
+
+## Threads
+
+Apa jadi kalau mesin gunting rambut tak dibersihkan? 😬
+Tengok sampai habis 👇
+Barbershop anda bersih? Komen "BERSIH" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan #IlmuBarber
+"""),
+ V("71-tak-cemerlang-akademik", N_, 131, ["#TVETMalaysia", "#kemahiran", "#kerjaya", "#motivasi", "#DiSebalikKerusiBarber"], [
+   hook("Tidak cemerlang dalam akademik. Adakah masa depan sudah berakhir?",
+        ["TAK CEMERLANG", "AKADEMIK,", "MASA DEPAN TAMAT?"], [2], "book", "Jawapannya: tidak"),
+   tts(point("Akademik hanyalah satu jalan. Di Malaysia, ada laluan pendidikan kemahiran yang dipanggil TVET.",
+             ["ADA JALAN", "LAIN: TVET"], "Pendidikan teknikal & vokasional", "flag", "akademik"),
+       "Akademik hanyalah satu jalan. <break time=\"0.4s\" /> Di Malaysia, ada laluan pendidikan kemahiran yang dipanggil, tivet."),
+   rows("Persijilan dikeluarkan oleh Jabatan Pembangunan Kemahiran. Sijil Kemahiran Malaysia tahap satu hingga tiga, Diploma Kemahiran Malaysia tahap empat, dan Diploma Lanjutan Kemahiran Malaysia tahap lima.",
+        "Tahap persijilan kemahiran", [
+            dict(icon="book", label="SKM 1–3", desc="Sijil Kemahiran Malaysia", cue="sijil"),
+            dict(icon="trophy", label="DKM · TAHAP 4", desc="Diploma Kemahiran Malaysia", cue="diploma"),
+            dict(icon="star", label="DLKM · TAHAP 5", desc="Diploma Lanjutan Kemahiran", cue="lanjutan")]),
+   point("Bidang dandanan rambut juga mempunyai standard kemahiran kebangsaan, di bawah jabatan yang sama.",
+         ["DANDANAN", "RAMBUT"], "Ada standard kemahiran kebangsaan", "scissors", "dandanan"),
+   tip("Yang penting bukan di mana anda bermula, tetapi kesungguhan untuk terus belajar dan mengasah kemahiran.",
+       ["TERUS", "BELAJAR"], "Kemahiran membuka peluang", "sprout", "kesungguhan"),
+   follow("Ikuti kami untuk lebih banyak cerita di sebalik kerusi barber.", ["Ikuti kami untuk", "cerita di sebalik", "kerusi barber"], "Lebih daripada sekadar gunting rambut"),
+ ], voice="motivasi", handle="@elasbarbershop.official", tagline="Lebih daripada sekadar gunting rambut.", caption="""# Caption — 71-tak-cemerlang-akademik (Dari Kemahiran Ke Kejayaan · #131)
+
+## TikTok
+
+Tak cemerlang dalam akademik… masa depan dah tamat? Jawapannya: TIDAK 💪
+Tengok sampai habis 👇
+Tag kawan yang perlu dengar ni ✂️
+
+#TVETMalaysia #DiSebalikKerusiBarber #ElasBarbershop #kerjaya #fyp #motivasi
+
+## Instagram
+
+Tak cemerlang dalam akademik, adakah masa depan sudah berakhir? 👇
+
+✂️ Akademik hanyalah satu jalan. Ada laluan kemahiran: TVET
+✨ Persijilan Jabatan Pembangunan Kemahiran (JPK): SKM tahap 1–3, DKM tahap 4, DLKM tahap 5
+⏳ Bidang dandanan rambut juga ada standard kemahiran kebangsaan (NOSS)
+
+Yang penting bukan di mana anda bermula, tetapi kesungguhan untuk terus belajar 🌱
+
+Save & share pada adik, anak atau kawan yang sedang mencari arah.
+
+Sumber: Jabatan Pembangunan Kemahiran (dsd.gov.my).
+
+#TVETMalaysia #DiSebalikKerusiBarber #ElasBarbershop #kemahiran #SKM #kerjaya #motivasi #BarberMalaysia #pendidikan #reelsmalaysia
+
+## Facebook
+
+Ramai anak muda rasa masa depan mereka gelap hanya kerana keputusan peperiksaan tidak cemerlang. Hakikatnya, akademik hanyalah satu jalan.
+
+Di Malaysia ada laluan pendidikan kemahiran (TVET). Jabatan Pembangunan Kemahiran mengeluarkan Sijil Kemahiran Malaysia (SKM) tahap 1 hingga 3, Diploma Kemahiran Malaysia (DKM) tahap 4 dan Diploma Lanjutan Kemahiran Malaysia (DLKM) tahap 5. Bidang dandanan rambut pun ada standard kemahiran kebangsaan.
+
+Yang penting bukan di mana kita bermula, tetapi kesungguhan untuk terus belajar. Kongsi kisah anda atau orang yang anda kenal di komen 👇
+
+#TVETMalaysia #DiSebalikKerusiBarber #ElasBarbershop
+
+## YouTube Shorts
+
+Tajuk: Tak Cemerlang Akademik, Masa Depan Tamat? Laluan TVET di Malaysia
+Penerangan: Laluan pendidikan kemahiran (TVET) di Malaysia: SKM tahap 1–3, DKM tahap 4 dan DLKM tahap 5 oleh Jabatan Pembangunan Kemahiran. Sumber: dsd.gov.my. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: TVET Malaysia, SKM, DKM, DLKM, kerjaya kemahiran, barber
+
+## Threads
+
+Tak cemerlang dalam akademik… masa depan dah tamat? Jawapannya: TIDAK 💪
+Tengok sampai habis 👇
+Tag kawan yang perlu dengar ni ✂️
+
+#TVETMalaysia #DiSebalikKerusiBarber #ElasBarbershop #kerjaya
+"""),
+ V("72-cawangan-kedua", D_, 112, ["#bisnesbarber", "#usahawanmalaysia", "#tipsbisnes", "#barbershopmalaysia", "#DiSebalikKerusiBarber"], [
+   dict(t="shop", vo="Buka cawangan kedua. Peluang untuk berkembang, atau perangkap yang membebankan?",
+        lines=["CAWANGAN KEDUA:", "PELUANG ATAU", "PERANGKAP?"], hl=[2]),
+   compare("Sebagai peluang, cawangan kedua boleh mengembangkan jualan dan jenama, serta memberi ruang barber senior naik pangkat. Sebagai perangkap, kos sewa, gaji dan peralatan berganda sebelum cawangan baharu mula untung, dan kualiti servis lebih sukar dikawal.",
+           dict(label="PELUANG", icon="trophy", items=[["+", "Jualan & jenama berkembang"], ["+", "Barber senior naik pangkat"]], cue="peluang"),
+           dict(label="PERANGKAP", icon="stress", items=[["-", "Kos berganda dulu"], ["-", "Kualiti sukar dikawal"]], cue="perangkap")),
+   rows("Sebelum buka, semak tiga perkara. Kedai pertama sudah stabil dan untung secara konsisten. Ada pasukan yang boleh dipercayai untuk urus apabila anda tiada. Dan cukup modal, termasuk dana kecemasan untuk beberapa bulan pertama.",
+        "Semak sebelum buka", [
+            dict(icon="check", label="KEDAI PERTAMA STABIL", desc="Untung konsisten, bukan sebulan dua.", cue="stabil"),
+            dict(icon="person", label="PASUKAN DIPERCAYAI", desc="Ada orang urus bila anda tiada.", cue="pasukan"),
+            dict(icon="coin", label="MODAL & DANA KECEMASAN", desc="Cukup untuk bulan-bulan awal.", cue="modal")]),
+   tts(tip("Kesimpulannya, kembangkan sistem dahulu, baru kembangkan kedai. Prosedur kerja, sistem jualan dan laporan kewangan yang jelas memudahkan anda mengurus dua lokasi.",
+           ["SISTEM DULU,", "BARU CAWANGAN"], "SOP, sistem jualan & laporan", "check", "sistem"),
+       "Kesimpulannya, <break time=\"0.4s\" /> kembangkan sistem dahulu, baru kembangkan kedai. Prosedur kerja, sistem jualan dan laporan kewangan yang jelas memudahkan anda mengurus dua lokasi."),
+   cta("Anda rancang buka cawangan? Komen CAWANGAN, kami jawab.", ["Rancang buka", "cawangan?"], "CAWANGAN", "Kami jawab!"),
+ ], voice="perniagaan", caption="""# Caption — 72-cawangan-kedua (Bisnes Di Sebalik Gunting · #112)
+
+## TikTok
+
+Buka cawangan kedua: peluang atau perangkap? 🤔
+Tengok sampai habis 👇
+Rancang buka cawangan? Komen "CAWANGAN" ✂️
+
+#BisnesBarber #UsahawanMalaysia #DiSebalikKerusiBarber #ElasBarbershop #fyp #barbershopmalaysia
+
+## Instagram
+
+Buka cawangan kedua: peluang atau perangkap? 👇
+
+✂️ Peluang: jualan & jenama berkembang, barber senior boleh naik pangkat
+✨ Perangkap: kos sewa, gaji & peralatan berganda sebelum cawangan baharu untung; kualiti lebih sukar dikawal
+⏳ Semak dulu: kedai pertama stabil, pasukan boleh dipercayai, modal + dana kecemasan
+💡 Kembangkan sistem dahulu, baru kembangkan kedai
+
+Save untuk rujukan & share pada rakan usahawan. Komen "CAWANGAN" atau DM kami 📩
+
+#BisnesBarber #UsahawanMalaysia #DiSebalikKerusiBarber #ElasBarbershop #barbershopmalaysia #barbermalaysia #tipsbisnes #bisneskecil #usahawanmuda #reelsmalaysia
+
+## Facebook
+
+Bila kedai pertama mula ramai pelanggan, ramai pemilik terus terfikir: "Dah masa buka cawangan kedua." Tapi cawangan kedua boleh jadi peluang, dan boleh juga jadi perangkap.
+
+Ia boleh kembangkan jualan dan jenama, tetapi kos sewa, gaji dan peralatan berganda dulu sebelum cawangan baharu mula untung, dan kualiti lebih sukar dikawal. Sebelum buka, pastikan kedai pertama stabil, ada pasukan yang boleh dipercayai, dan cukup modal termasuk dana kecemasan.
+
+Pada pendapat anda, bila masa yang sesuai untuk buka cawangan? Kongsi di komen 👇
+
+#BisnesBarber #UsahawanMalaysia #ElasBarbershop
+
+## YouTube Shorts
+
+Tajuk: Buka Cawangan Kedua: Peluang atau Perangkap? | Bisnes Barber
+Penerangan: Kelebihan dan risiko membuka cawangan kedua barbershop, dan tiga perkara untuk disemak dahulu. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: bisnes barber, cawangan kedua, usahawan Malaysia, pengurusan barbershop
+
+## Threads
+
+Buka cawangan kedua: peluang atau perangkap? 🤔
+Tengok sampai habis 👇
+Rancang buka cawangan? Komen "CAWANGAN" ✂️
+
+#BisnesBarber #UsahawanMalaysia #DiSebalikKerusiBarber #ElasBarbershop
+"""),
+]

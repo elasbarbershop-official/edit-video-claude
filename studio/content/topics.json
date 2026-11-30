@@ -1520,13 +1520,29 @@
    "subseries": "Psikologi Di Sebalik Kerusi",
    "style": "2.5d-story",
    "title": "Kenapa lelaki suka bercerita masalah hidup kepada barber?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "69-cerita-pada-barber",
    "needs_fact_check": true,
    "group": "psy",
    "format": "A",
-   "sources": [],
-   "history": [],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9237491",
+     "note": "Ogborn et al. 2022, BJPsych Open: barbershop sebagai ruang sokongan kesihatan mental lelaki (UK, 30 barber)",
+     "added": "2026-11-30"
+    },
+    {
+     "url": "https://research.hud.ac.uk/media/assets/document/research/ceada/BarberTalks-LeedsMind.pdf",
+     "note": "Leeds Mind Barbers Talk",
+     "added": "2026-11-30"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "Script"
+    }
+   ],
    "priority": 1
   },
   {
@@ -1792,13 +1808,34 @@
    "subseries": "Barber Bersih, Pelanggan Selamat",
    "style": "2d-motion",
    "title": "Apakah yang berlaku jika mesin gunting rambut tidak dibersihkan?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "70-mesin-tak-dibersihkan",
    "needs_fact_check": true,
    "group": "edu",
    "format": "G",
-   "sources": [],
-   "history": [],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11836655",
+     "note": "Ulasan jangkitan di barbershop: S. aureus, Trichophyton, kutu pada peralatan",
+     "added": "2026-11-30"
+    },
+    {
+     "url": "https://www.qxmd.com/r/33341968",
+     "note": "Jerman 2021: 18 kes tinea capitis/barbae dikaitkan dengan satu barbershop, T. tonsurans",
+     "added": "2026-11-30"
+    },
+    {
+     "url": "https://ldh.la.gov/assets/oph/Center-PHCH/Center-CH/infectious-epi/EpiManual/BarberInfectionControl.pdf",
+     "note": "Panduan kawalan jangkitan barber (Louisiana Dept of Health)",
+     "added": "2026-11-30"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "Script"
+    }
+   ],
    "priority": 2
   },
   {
@@ -2119,13 +2156,18 @@
    "subseries": "Bisnes Di Sebalik Gunting",
    "style": "stickman",
    "title": "Buka cawangan kedua: Peluang atau perangkap?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "72-cawangan-kedua",
    "needs_fact_check": false,
    "group": "biz",
    "format": "F",
    "sources": [],
-   "history": [],
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "Script"
+    }
+   ],
    "priority": 7
   },
   {
@@ -2407,13 +2449,29 @@
    "subseries": "Dari Kemahiran Ke Kejayaan",
    "style": "2.5d-story",
    "title": "Tidak cemerlang dalam akademik, adakah masa depan sudah berakhir?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "71-tak-cemerlang-akademik",
    "needs_fact_check": true,
    "group": "story",
    "format": "H",
-   "sources": [],
-   "history": [],
+   "sources": [
+    {
+     "url": "https://www.dsd.gov.my/en/service/malaysian-skills-certificate-skm",
+     "note": "JPK: SKM tahap 1-3, DKM tahap 4, DLKM tahap 5",
+     "added": "2026-11-30"
+    },
+    {
+     "url": "https://www.dsd.gov.my/images/03-perkhidmatan/noss/SENARAI_OF_NOSS_WIM_DAN_SOALAN_BAGI_PEMBANGUNAN_TAHUN_2025.pdf",
+     "note": "Senarai NOSS 2025: Dandanan Rambut S960-008",
+     "added": "2026-11-30"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "Script"
+    }
+   ],
    "priority": 5
   },
   {

@@ -1,0 +1,99 @@
+{
+ "content_id": 91,
+ "category": "J — Kebersihan & Keselamatan Barbershop",
+ "subseries": "Barber Bersih, Pelanggan Selamat",
+ "title": "Apakah yang berlaku jika mesin gunting rambut tidak dibersihkan?",
+ "group": "Pendidikan & fakta menarik",
+ "format": "G — What If",
+ "structure": [
+  "Apa akan berlaku jika...",
+  "Simulasi situasi",
+  "Kesan berperingkat",
+  "Risiko atau manfaat",
+  "Kesimpulan"
+ ],
+ "scene_plan": [
+  "hook",
+  "rows",
+  "point",
+  "tip",
+  "cta"
+ ],
+ "duration_s": [
+  30,
+  60
+ ],
+ "voice": {
+  "desc": "Jelas dan informatif",
+  "stability": 0.5,
+  "style": 0.3
+ },
+ "animation": "Scientific explainer, infografik & demonstrasi animasi",
+ "renderer": "siri-style2",
+ "environments": {
+  "premium-barbershop": {
+   "render": "shop scene (siri/tools/style_biz.s_shop)"
+  },
+  "science-lab": {
+   "render": "theme background + science icons (dna, scalp, dropper)"
+  }
+ },
+ "characters": {
+  "scientist": {
+   "name": "The Scientist",
+   "role": "Sains rambut, kulit kepala, kebersihan",
+   "render": "character(hair='sidepart', shirt='#faf8f2') + ikon dna/scalp/dropper",
+   "outfit": "kot makmal putih"
+  },
+  "barber": {
+   "name": "The Barber",
+   "role": "Barber profesional berpengalaman, berdisiplin",
+   "render": "stickman(ink=navy, acc=yellow, prop='clipper') / character(hair='crop', shirt='#1c2d55')",
+   "outfit": "apron kuning, baju navy"
+  }
+ },
+ "hook_options": [
+  "Bayangkan anda mempunyai sebuah kedai gunting rambut…",
+  "Pernah tak anda terfikir…",
+  "Kalau anda seorang barber, anda perlu tahu perkara ini."
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#IlmuBarber",
+  "#PenjagaanRambut",
+  "#SainsRambut",
+  "#DuniaBarber"
+ ],
+ "music": "elas-lofi-90",
+ "needs_fact_check": true,
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11836655",
+   "note": "Ulasan jangkitan di barbershop: S. aureus, Trichophyton, kutu pada peralatan",
+   "added": "2026-11-30"
+  },
+  {
+   "url": "https://www.qxmd.com/r/33341968",
+   "note": "Jerman 2021: 18 kes tinea capitis/barbae dikaitkan dengan satu barbershop, T. tonsurans",
+   "added": "2026-11-30"
+  },
+  {
+   "url": "https://ldh.la.gov/assets/oph/Center-PHCH/Center-CH/infectious-epi/EpiManual/BarberInfectionControl.pdf",
+   "note": "Panduan kawalan jangkitan barber (Louisiana Dept of Health)",
+   "added": "2026-11-30"
+  }
+ ],
+ "status": "Script",
+ "accuracy_rules": [
+  "Sumber dermatologi/kajian; tiada diagnosis atau dakwaan penyembuhan; cadangkan jumpa profesional."
+ ],
+ "spec": "siri/specs.py (topic_id=91, voice=\"pendidikan\")",
+ "outputs": {
+  "portrait": "siri/renders/70-mesin-tak-dibersihkan.mp4",
+  "landscape": "siri/renders/landscape/70-mesin-tak-dibersihkan-16x9.mp4",
+  "gbp": "siri/renders/gbp/70-mesin-tak-dibersihkan-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/091-apakah-yang-berlaku-jika-mesin-gunting/70-mesin-tak-dibersihkan.srt",
+  "caption": "siri/70-mesin-tak-dibersihkan/CAPTION.md"
+ }
+}

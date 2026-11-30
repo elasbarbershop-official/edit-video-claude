@@ -1,0 +1,118 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #faf8f2; color: #091936; font-family: "Montserrat", sans-serif; overflow: hidden; --ink:#091936;--acc:#ffba00;--paper:#ffffff; }
+    .ttl { position: absolute; left: 130px; font-weight: 900; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; transform-origin: 0% 50%; }
+    .hero { position: absolute; transform-origin: 50% 100%; }
+    .hero svg, .ic svg { width: 100%; height: 100%; display: block; }
+    .chip { position: absolute; left: 130px; top: 110px; padding: 9px 16px; font-weight: 900; font-size: 30px; letter-spacing: 0.08em; line-height: 1; }
+    .cap { position: absolute; left: 130px; top: 905px; width: 880px; text-align: left; font-weight: 900; font-size: 56px; line-height: 1.25;
+      letter-spacing: 0.01em; color: #091936; transform-origin: 0% 50%; }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1920" data-height="1080">
+    <div id="s2-head" style="position:absolute;left:130px;top:110px;font-weight:800;font-size:44px;line-height:1;color:#091936;">Apa yang terkumpul pada mesin?</div>
+    <div id="s2-m0" style="position:absolute;left:130px;top:308px;width:207px;height:20px;border-radius:8px;background:#091936;opacity:0.18;transform-origin:50% 100%;"></div><div style="position:absolute;left:130px;top:338px;width:207px;text-align:center;font-weight:800;font-size:28px;color:#091936;">SISA</div><div id="s2-m1" style="position:absolute;left:351px;top:294px;width:207px;height:34px;border-radius:8px;background:#091936;opacity:0.18;transform-origin:50% 100%;"></div><div style="position:absolute;left:351px;top:338px;width:207px;text-align:center;font-weight:800;font-size:28px;color:#091936;">MINYAK</div><div id="s2-m2" style="position:absolute;left:572px;top:280px;width:207px;height:48px;border-radius:8px;background:#091936;opacity:0.18;transform-origin:50% 100%;"></div><div style="position:absolute;left:572px;top:338px;width:207px;text-align:center;font-weight:800;font-size:28px;color:#091936;">KUMAN</div>
+    <div id="s2-L0" style="position:absolute;left:130px;top:170px;font-weight:900;font-size:59px;line-height:1;white-space:nowrap;background:#ffba00;color:#091936;padding:0 14px;margin-left:-14px;color:#091936;opacity:0;">SISA RAMBUT</div>
+    <div id="s2-h0" class="hero ic" style="left:1134px;top:278px;width:613px;height:613px;"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" overflow="visible"><path d="M50 30 L50 170" fill="none" stroke="var(--ink)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 30 Q120 58 100 86 Q80 114 100 142 Q116 160 100 172" fill="none" stroke="var(--ink)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 30 q-16 10 0 20 q16 10 0 20 q-16 10 0 20 q16 10 0 20 q-16 10 0 20 q16 10 0 20 q-16 10 0 20" fill="none" stroke="var(--ink)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="100" cy="186" r="0"/></svg></div>
+    <div style="position:absolute;left:130px;top:418px;max-width:860px;width:max-content;"><div id="s2-bd0" style="display:flex;align-items:center;gap:14px;padding:12px 26px 12px 14px;border-radius:40px;background:#ffba00;color:#091936;font-weight:900;font-size:34px;line-height:1.15;box-shadow:0 6px 0 rgba(9,25,54,0.25);"><svg width="46" height="46" viewBox="0 0 46 46" style="flex:none"><circle cx="23" cy="23" r="21" fill="#091936"/><path d="M12 24 L20 32 L34 15" fill="none" stroke="#ffba00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>SERPIHAN RAMBUT &amp; KULIT MATI.</span></div></div>
+    <div id="s2-L1" style="position:absolute;left:130px;top:170px;font-weight:900;font-size:46px;line-height:1;white-space:nowrap;background:#ffba00;color:#091936;padding:0 14px;margin-left:-14px;color:#091936;opacity:0;">MINYAK &amp; PELUH</div>
+    <div id="s2-h1" class="hero ic" style="left:1134px;top:278px;width:613px;height:613px;"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" overflow="visible"><path d="M100 176 C62 176 44 150 44 124 C44 90 100 24 100 24 C100 24 156 90 156 124 C156 150 138 176 100 176 Z" fill="var(--acc)" stroke="var(--ink)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M76 128 Q78 148 96 154" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="round"/></svg></div>
+    <div style="position:absolute;left:130px;top:418px;max-width:860px;width:max-content;"><div id="s2-bd1" style="display:flex;align-items:center;gap:14px;padding:12px 26px 12px 14px;border-radius:40px;background:#ffba00;color:#091936;font-weight:900;font-size:34px;line-height:1.15;box-shadow:0 6px 0 rgba(9,25,54,0.25);"><svg width="46" height="46" viewBox="0 0 46 46" style="flex:none"><circle cx="23" cy="23" r="21" fill="#091936"/><path d="M12 24 L20 32 L34 15" fill="none" stroke="#ffba00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>DARI KULIT KEPALA PELANGGAN.</span></div></div>
+    <div id="s2-L2" style="position:absolute;left:130px;top:170px;font-weight:900;font-size:50px;line-height:1;white-space:nowrap;background:#ffba00;color:#091936;padding:0 14px;margin-left:-14px;color:#091936;opacity:0;">KUMAN &amp; KULAT</div>
+    <div id="s2-h2" class="hero ic" style="left:1134px;top:278px;width:613px;height:613px;"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" overflow="visible"><path d="M70 20 C150 60 50 140 130 180" fill="none" stroke="var(--ink)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M130 20 C50 60 150 140 70 180" fill="none" stroke="var(--ink)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M86 50 L114 50" stroke="var(--acc)" stroke-width="8" stroke-linecap="round"/><path d="M82 75 L118 75" stroke="var(--acc)" stroke-width="8" stroke-linecap="round"/><path d="M78 100 L122 100" stroke="var(--acc)" stroke-width="8" stroke-linecap="round"/><path d="M82 125 L118 125" stroke="var(--acc)" stroke-width="8" stroke-linecap="round"/><path d="M86 150 L114 150" stroke="var(--acc)" stroke-width="8" stroke-linecap="round"/></svg></div>
+    <div style="position:absolute;left:130px;top:418px;max-width:860px;width:max-content;"><div id="s2-bd2" style="display:flex;align-items:center;gap:14px;padding:12px 26px 12px 14px;border-radius:40px;background:#ffba00;color:#091936;font-weight:900;font-size:34px;line-height:1.15;box-shadow:0 6px 0 rgba(9,25,54,0.25);"><svg width="46" height="46" viewBox="0 0 46 46" style="flex:none"><circle cx="23" cy="23" r="21" fill="#091936"/><path d="M12 24 L20 32 L34 15" fill="none" stroke="#ffba00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>BAKTERIA &amp; KULAT KURAP.</span></div></div>
+    <div id="s2-c0" class="cap" style="opacity:0;"><span id="s2-w0_0" style="padding:2px 10px;border-radius:8px;">SELEPAS</span> <span id="s2-w0_1" style="padding:2px 10px;border-radius:8px;">SETIAP</span></div>
+    <div id="s2-c1" class="cap" style="opacity:0;"><span id="s2-w1_0" style="padding:2px 10px;border-radius:8px;">POTONGAN</span></div>
+    <div id="s2-c2" class="cap" style="opacity:0;"><span id="s2-w2_0" style="padding:2px 10px;border-radius:8px;">SISA</span> <span id="s2-w2_1" style="padding:2px 10px;border-radius:8px;">RAMBUT</span> <span id="s2-w2_2" style="padding:2px 10px;border-radius:8px;">DAN</span></div>
+    <div id="s2-c3" class="cap" style="opacity:0;"><span id="s2-w3_0" style="padding:2px 10px;border-radius:8px;">KULIT</span> <span id="s2-w3_1" style="padding:2px 10px;border-radius:8px;">MATI</span> <span id="s2-w3_2" style="padding:2px 10px;border-radius:8px;">BOLEH</span></div>
+    <div id="s2-c4" class="cap" style="opacity:0;"><span id="s2-w4_0" style="padding:2px 10px;border-radius:8px;">TERTINGGAL</span> <span id="s2-w4_1" style="padding:2px 10px;border-radius:8px;">PADA</span></div>
+    <div id="s2-c5" class="cap" style="opacity:0;"><span id="s2-w5_0" style="padding:2px 10px;border-radius:8px;">BILAH</span></div>
+    <div id="s2-c6" class="cap" style="opacity:0;"><span id="s2-w6_0" style="padding:2px 10px;border-radius:8px;">BEGITU</span> <span id="s2-w6_1" style="padding:2px 10px;border-radius:8px;">JUGA</span></div>
+    <div id="s2-c7" class="cap" style="opacity:0;"><span id="s2-w7_0" style="padding:2px 10px;border-radius:8px;">MINYAK</span> <span id="s2-w7_1" style="padding:2px 10px;border-radius:8px;">DAN</span> <span id="s2-w7_2" style="padding:2px 10px;border-radius:8px;">PELUH</span></div>
+    <div id="s2-c8" class="cap" style="opacity:0;"><span id="s2-w8_0" style="padding:2px 10px;border-radius:8px;">DARI</span> <span id="s2-w8_1" style="padding:2px 10px;border-radius:8px;">KULIT</span> <span id="s2-w8_2" style="padding:2px 10px;border-radius:8px;">KEPALA</span></div>
+    <div id="s2-c9" class="cap" style="opacity:0;"><span id="s2-w9_0" style="padding:2px 10px;border-radius:8px;">KAJIAN</span> <span id="s2-w9_1" style="padding:2px 10px;border-radius:8px;">PADA</span></div>
+    <div id="s2-c10" class="cap" style="opacity:0;"><span id="s2-w10_0" style="padding:2px 10px;border-radius:8px;">PERALATAN</span> <span id="s2-w10_1" style="padding:2px 10px;border-radius:8px;">BARBER</span></div>
+    <div id="s2-c11" class="cap" style="opacity:0;"><span id="s2-w11_0" style="padding:2px 10px;border-radius:8px;">PERNAH</span> <span id="s2-w11_1" style="padding:2px 10px;border-radius:8px;">MENEMUI</span></div>
+    <div id="s2-c12" class="cap" style="opacity:0;"><span id="s2-w12_0" style="padding:2px 10px;border-radius:8px;">KUMAN</span> <span id="s2-w12_1" style="padding:2px 10px;border-radius:8px;">SEPERTI</span></div>
+    <div id="s2-c13" class="cap" style="opacity:0;"><span id="s2-w13_0" style="padding:2px 10px;border-radius:8px;">BAKTERIA</span></div>
+    <div id="s2-c14" class="cap" style="opacity:0;"><span id="s2-w14_0" style="padding:2px 10px;border-radius:8px;">STAPHYLOCOCCUS</span></div>
+    <div id="s2-c15" class="cap" style="opacity:0;"><span id="s2-w15_0" style="padding:2px 10px;border-radius:8px;">DAN</span> <span id="s2-w15_1" style="padding:2px 10px;border-radius:8px;">KULAT</span></div>
+    <div id="s2-c16" class="cap" style="opacity:0;"><span id="s2-w16_0" style="padding:2px 10px;border-radius:8px;">PENYEBAB</span> <span id="s2-w16_1" style="padding:2px 10px;border-radius:8px;">KURAP</span></div>
+    <div style="position:absolute;left:-660px;top:-1200px;width:3600px;height:3600px;transform:rotate(22deg);pointer-events:none;z-index:9;"><div id="s2-sa" style="position:absolute;left:-200px;top:0;width:170px;height:3600px;background:#ffba00;"></div><div id="s2-sb" style="position:absolute;left:-400px;top:0;width:120px;height:3600px;background:#091936;"></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#root", { clipPath: "polygon(0% 0%, -30% 0%, -70% 100%, 0% 100%)" }, { clipPath: "polygon(0% 0%, 150% 0%, 110% 100%, 0% 100%)", duration: 0.5, ease: "power2.inOut" }, 0);
+    tl.fromTo("#s2-sa", { x: 0 }, { x: 3900, duration: 0.5, ease: "power2.inOut" }, 0);
+    tl.fromTo("#s2-sb", { x: 0 }, { x: 3900, duration: 0.55, ease: "power2.inOut" }, 0);
+    tl.set("#s2-h0", { opacity: 0 }, 0); tl.set("#s2-bd0", { opacity: 0 }, 0); tl.set("#s2-h1", { opacity: 0 }, 0); tl.set("#s2-bd1", { opacity: 0 }, 0); tl.set("#s2-h2", { opacity: 0 }, 0); tl.set("#s2-bd2", { opacity: 0 }, 0); 
+    tl.fromTo("#s2-head", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.35, ease: "power3.inOut" }, 0.15);
+    tl.fromTo("#s2-L0", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25, ease: "power3.out" }, 1.86);
+    tl.fromTo("#s2-h0", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 1.86);
+    tl.fromTo("#s2-m0", { opacity: 0.18, backgroundColor: "#091936" }, { opacity: 1, backgroundColor: "#ffba00", duration: 0.2, ease: "none" }, 1.86);
+    tl.fromTo("#s2-bd0", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 2.46);
+    tl.to(["#s2-L0", "#s2-bd0"], { opacity: 0, duration: 0.15, ease: "none" }, 6.39);
+    tl.to("#s2-h0", { opacity: 0, duration: 0.3, ease: "none" }, 6.44);
+    tl.fromTo("#s2-L1", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25, ease: "power3.out" }, 6.44);
+    tl.fromTo("#s2-h1", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 6.44);
+    tl.fromTo("#s2-m1", { opacity: 0.18, backgroundColor: "#091936" }, { opacity: 1, backgroundColor: "#ffba00", duration: 0.2, ease: "none" }, 6.44);
+    tl.fromTo("#s2-bd1", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 7.04);
+    tl.to(["#s2-L1", "#s2-bd1"], { opacity: 0, duration: 0.15, ease: "none" }, 11.43);
+    tl.to("#s2-h1", { opacity: 0, duration: 0.3, ease: "none" }, 11.48);
+    tl.fromTo("#s2-L2", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25, ease: "power3.out" }, 11.48);
+    tl.fromTo("#s2-h2", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 11.48);
+    tl.fromTo("#s2-m2", { opacity: 0.18, backgroundColor: "#091936" }, { opacity: 1, backgroundColor: "#ffba00", duration: 0.2, ease: "none" }, 11.48);
+    tl.fromTo("#s2-bd2", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 12.08);
+    tl.set("#s2-c0", { opacity: 1 }, 0.30); tl.fromTo("#s2-c0", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 0.30); tl.set("#s2-c0", { opacity: 0 }, 1.28);
+    tl.set("#s2-w0_0", { backgroundColor: "#ffba00", color: "#091936" }, 0.30); tl.set("#s2-w0_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 0.80);
+    tl.set("#s2-w0_1", { backgroundColor: "#ffba00", color: "#091936" }, 0.80); tl.set("#s2-w0_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 1.28);
+    tl.set("#s2-c1", { opacity: 1 }, 1.28); tl.fromTo("#s2-c1", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 1.28); tl.set("#s2-c1", { opacity: 0 }, 2.34);
+    tl.set("#s2-w1_0", { backgroundColor: "#ffba00", color: "#091936" }, 1.28); tl.set("#s2-w1_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 2.34);
+    tl.set("#s2-c2", { opacity: 1 }, 2.34); tl.fromTo("#s2-c2", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 2.34); tl.set("#s2-c2", { opacity: 0 }, 3.22);
+    tl.set("#s2-w2_0", { backgroundColor: "#ffba00", color: "#091936" }, 2.34); tl.set("#s2-w2_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 2.66);
+    tl.set("#s2-w2_1", { backgroundColor: "#ffba00", color: "#091936" }, 2.66); tl.set("#s2-w2_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 3.08);
+    tl.set("#s2-w2_2", { backgroundColor: "#ffba00", color: "#091936" }, 3.08); tl.set("#s2-w2_2", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 3.22);
+    tl.set("#s2-c3", { opacity: 1 }, 3.22); tl.fromTo("#s2-c3", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 3.22); tl.set("#s2-c3", { opacity: 0 }, 4.18);
+    tl.set("#s2-w3_0", { backgroundColor: "#ffba00", color: "#091936" }, 3.22); tl.set("#s2-w3_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 3.44);
+    tl.set("#s2-w3_1", { backgroundColor: "#ffba00", color: "#091936" }, 3.44); tl.set("#s2-w3_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 3.88);
+    tl.set("#s2-w3_2", { backgroundColor: "#ffba00", color: "#091936" }, 3.88); tl.set("#s2-w3_2", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 4.18);
+    tl.set("#s2-c4", { opacity: 1 }, 4.18); tl.fromTo("#s2-c4", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 4.18); tl.set("#s2-c4", { opacity: 0 }, 5.02);
+    tl.set("#s2-w4_0", { backgroundColor: "#ffba00", color: "#091936" }, 4.18); tl.set("#s2-w4_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 4.82);
+    tl.set("#s2-w4_1", { backgroundColor: "#ffba00", color: "#091936" }, 4.82); tl.set("#s2-w4_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 5.02);
+    tl.set("#s2-c5", { opacity: 1 }, 5.02); tl.fromTo("#s2-c5", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 5.02); tl.set("#s2-c5", { opacity: 0 }, 5.88);
+    tl.set("#s2-w5_0", { backgroundColor: "#ffba00", color: "#091936" }, 5.02); tl.set("#s2-w5_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 5.88);
+    tl.set("#s2-c6", { opacity: 1 }, 5.88); tl.fromTo("#s2-c6", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 5.88); tl.set("#s2-c6", { opacity: 0 }, 6.44);
+    tl.set("#s2-w6_0", { backgroundColor: "#ffba00", color: "#091936" }, 5.88); tl.set("#s2-w6_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 6.24);
+    tl.set("#s2-w6_1", { backgroundColor: "#ffba00", color: "#091936" }, 6.24); tl.set("#s2-w6_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 6.44);
+    tl.set("#s2-c7", { opacity: 1 }, 6.44); tl.fromTo("#s2-c7", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 6.44); tl.set("#s2-c7", { opacity: 0 }, 7.28);
+    tl.set("#s2-w7_0", { backgroundColor: "#ffba00", color: "#091936" }, 6.44); tl.set("#s2-w7_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 6.82);
+    tl.set("#s2-w7_1", { backgroundColor: "#ffba00", color: "#091936" }, 6.82); tl.set("#s2-w7_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 6.96);
+    tl.set("#s2-w7_2", { backgroundColor: "#ffba00", color: "#091936" }, 6.96); tl.set("#s2-w7_2", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 7.28);
+    tl.set("#s2-c8", { opacity: 1 }, 7.28); tl.fromTo("#s2-c8", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 7.28); tl.set("#s2-c8", { opacity: 0 }, 8.82);
+    tl.set("#s2-w8_0", { backgroundColor: "#ffba00", color: "#091936" }, 7.28); tl.set("#s2-w8_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 7.54);
+    tl.set("#s2-w8_1", { backgroundColor: "#ffba00", color: "#091936" }, 7.54); tl.set("#s2-w8_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 7.82);
+    tl.set("#s2-w8_2", { backgroundColor: "#ffba00", color: "#091936" }, 7.82); tl.set("#s2-w8_2", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 8.82);
+    tl.set("#s2-c9", { opacity: 1 }, 8.82); tl.fromTo("#s2-c9", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 8.82); tl.set("#s2-c9", { opacity: 0 }, 9.48);
+    tl.set("#s2-w9_0", { backgroundColor: "#ffba00", color: "#091936" }, 8.82); tl.set("#s2-w9_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 9.26);
+    tl.set("#s2-w9_1", { backgroundColor: "#ffba00", color: "#091936" }, 9.26); tl.set("#s2-w9_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 9.48);
+    tl.set("#s2-c10", { opacity: 1 }, 9.48); tl.fromTo("#s2-c10", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 9.48); tl.set("#s2-c10", { opacity: 0 }, 10.52);
+    tl.set("#s2-w10_0", { backgroundColor: "#ffba00", color: "#091936" }, 9.48); tl.set("#s2-w10_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 10.10);
+    tl.set("#s2-w10_1", { backgroundColor: "#ffba00", color: "#091936" }, 10.10); tl.set("#s2-w10_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 10.52);
+    tl.set("#s2-c11", { opacity: 1 }, 10.52); tl.fromTo("#s2-c11", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 10.52); tl.set("#s2-c11", { opacity: 0 }, 11.48);
+    tl.set("#s2-w11_0", { backgroundColor: "#ffba00", color: "#091936" }, 10.52); tl.set("#s2-w11_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 11.00);
+    tl.set("#s2-w11_1", { backgroundColor: "#ffba00", color: "#091936" }, 11.00); tl.set("#s2-w11_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 11.48);
+    tl.set("#s2-c12", { opacity: 1 }, 11.48); tl.fromTo("#s2-c12", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 11.48); tl.set("#s2-c12", { opacity: 0 }, 12.16);
+    tl.set("#s2-w12_0", { backgroundColor: "#ffba00", color: "#091936" }, 11.48); tl.set("#s2-w12_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 11.90);
+    tl.set("#s2-w12_1", { backgroundColor: "#ffba00", color: "#091936" }, 11.90); tl.set("#s2-w12_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 12.16);
+    tl.set("#s2-c13", { opacity: 1 }, 12.16); tl.fromTo("#s2-c13", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 12.16); tl.set("#s2-c13", { opacity: 0 }, 13.32);
+    tl.set("#s2-w13_0", { backgroundColor: "#ffba00", color: "#091936" }, 12.16); tl.set("#s2-w13_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 13.32);
+    tl.set("#s2-c14", { opacity: 1 }, 13.32); tl.fromTo("#s2-c14", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 13.32); tl.set("#s2-c14", { opacity: 0 }, 14.86);
+    tl.set("#s2-w14_0", { backgroundColor: "#ffba00", color: "#091936" }, 13.32); tl.set("#s2-w14_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 14.86);
+    tl.set("#s2-c15", { opacity: 1 }, 14.86); tl.fromTo("#s2-c15", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 14.86); tl.set("#s2-c15", { opacity: 0 }, 15.22);
+    tl.set("#s2-w15_0", { backgroundColor: "#ffba00", color: "#091936" }, 14.86); tl.set("#s2-w15_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 14.91);
+    tl.set("#s2-w15_1", { backgroundColor: "#ffba00", color: "#091936" }, 14.91); tl.set("#s2-w15_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 15.22);
+    tl.set("#s2-c16", { opacity: 1 }, 15.22); tl.fromTo("#s2-c16", { scale: 0.9 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 15.22); tl.set("#s2-c16", { opacity: 0 }, 16.29);
+    tl.set("#s2-w16_0", { backgroundColor: "#ffba00", color: "#091936" }, 15.22); tl.set("#s2-w16_0", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 15.58);
+    tl.set("#s2-w16_1", { backgroundColor: "#ffba00", color: "#091936" }, 15.58); tl.set("#s2-w16_1", { backgroundColor: "rgba(0,0,0,0)", color: "#091936" }, 16.29);
+    window.__timelines["s2"] = tl;
+  </script>
+</template>

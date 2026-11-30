@@ -1,0 +1,81 @@
+{
+ "content_id": 112,
+ "category": "L — Realiti Kewangan & Pengurusan Perniagaan",
+ "subseries": "Bisnes Di Sebalik Gunting",
+ "title": "Buka cawangan kedua: Peluang atau perangkap?",
+ "group": "Perniagaan & kewangan",
+ "format": "F — Comparison",
+ "structure": [
+  "Dua pilihan",
+  "Perbandingan visual",
+  "Kelebihan & kekurangan",
+  "Situasi penggunaan",
+  "Cadangan ikut keperluan"
+ ],
+ "scene_plan": [
+  "hook",
+  "compare",
+  "rows",
+  "tip",
+  "cta"
+ ],
+ "duration_s": [
+  45,
+  90
+ ],
+ "voice": {
+  "desc": "Yakin dan profesional",
+  "stability": 0.55,
+  "style": 0.25
+ },
+ "animation": "Stickman premium, carta kewangan, simulasi perniagaan",
+ "renderer": "siri-biz",
+ "environments": {
+  "financial-space": {
+   "render": "chart & split scenes (style_biz)"
+  },
+  "business-office": {
+   "render": "morph scene (dashboard + stickman)"
+  }
+ },
+ "characters": {
+  "owner": {
+   "name": "The Business Owner",
+   "role": "Pemilik barbershop: pengurusan, pekerja, kewangan",
+   "render": "stickman(ink=navy, acc=yellow, tie=True)",
+   "outfit": "kemeja + tali leher kuning"
+  },
+  "mentor": {
+   "name": "The Business Mentor",
+   "role": "Strategi perniagaan, kewangan, kerjaya",
+   "render": "stickman(pose='point', ink=navy, acc=cream, tie=True)",
+   "outfit": "blazer navy"
+  }
+ },
+ "hook_options": [
+  "Kalau anda seorang barber, anda perlu tahu perkara ini.",
+  "Dua kedai yang sama, tetapi hasilnya sangat berbeza.",
+  "Nampak mudah, tetapi sebenarnya…"
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#BisnesBarber",
+  "#UsahawanMalaysia"
+ ],
+ "music": "elas-lofi-90",
+ "needs_fact_check": false,
+ "sources": [],
+ "status": "Script",
+ "accuracy_rules": [
+  "Ringgit Malaysia; bezakan jualan, untung kasar, untung bersih, aliran tunai; label 'contoh ilustrasi'; tiada angka sebenar Ela's; tiada janji keuntungan."
+ ],
+ "spec": "siri/specs.py (topic_id=112, voice=\"perniagaan\")",
+ "outputs": {
+  "portrait": "siri/renders/72-cawangan-kedua.mp4",
+  "landscape": "siri/renders/landscape/72-cawangan-kedua-16x9.mp4",
+  "gbp": "siri/renders/gbp/72-cawangan-kedua-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/112-buka-cawangan-kedua-peluang-atau-perangkap/72-cawangan-kedua.srt",
+  "caption": "siri/72-cawangan-kedua/CAPTION.md"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "content_id": 73,
+ "category": "H — Psikologi Pelanggan & Tingkah Laku Manusia",
+ "subseries": "Psikologi Di Sebalik Kerusi",
+ "title": "Kenapa lelaki suka bercerita masalah hidup kepada barber?",
+ "group": "Psikologi & gaya hidup",
+ "format": "A — Curiosity",
+ "structure": [
+  "Soalan menarik",
+  "Penerangan masalah",
+  "Fakta atau sebab sebenar",
+  "Visual demonstration",
+  "Kesimpulan",
+  "CTA"
+ ],
+ "scene_plan": [
+  "hook",
+  "point",
+  "point",
+  "tip",
+  "cta"
+ ],
+ "duration_s": [
+  40,
+  60
+ ],
+ "voice": {
+  "desc": "Tenang dan menarik",
+  "stability": 0.6,
+  "style": 0.3
+ },
+ "animation": "Premium 2D/2.5D, visual psikologi, animated storytelling",
+ "renderer": "siri-style2",
+ "environments": {
+  "premium-barbershop": {
+   "render": "shop scene (siri/tools/style_biz.s_shop)"
+  },
+  "neighbourhood-barbershop": {
+   "render": "shop scene (siri/tools/style_biz.s_shop)"
+  }
+ },
+ "characters": {
+  "customer": {
+   "name": "The Customer",
+   "role": "Pelanggan biasa, pelbagai situasi",
+   "render": "stickman(pose='sit', cape=True) / character(face=...)",
+   "outfit": "kain cape bergaris"
+  },
+  "barber": {
+   "name": "The Barber",
+   "role": "Barber profesional berpengalaman, berdisiplin",
+   "render": "stickman(ink=navy, acc=yellow, prop='clipper') / character(hair='crop', shirt='#1c2d55')",
+   "outfit": "apron kuning, baju navy"
+  }
+ },
+ "hook_options": [
+  "Nampak mudah, tetapi sebenarnya…",
+  "Apa yang sebenarnya berlaku apabila…",
+  "Ada satu perkara yang jarang dibincangkan dalam industri barber."
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#GayaLelaki",
+  "#DuniaBarber"
+ ],
+ "music": "elas-lofi-90",
+ "needs_fact_check": true,
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9237491",
+   "note": "Ogborn et al. 2022, BJPsych Open: barbershop sebagai ruang sokongan kesihatan mental lelaki (UK, 30 barber)",
+   "added": "2026-11-30"
+  },
+  {
+   "url": "https://research.hud.ac.uk/media/assets/document/research/ceada/BarberTalks-LeedsMind.pdf",
+   "note": "Leeds Mind Barbers Talk",
+   "added": "2026-11-30"
+  }
+ ],
+ "status": "Script",
+ "accuracy_rules": [
+  "Tiada generalisasi terhadap semua lelaki; bezakan pemerhatian umum dengan kajian."
+ ],
+ "spec": "siri/specs.py (topic_id=73, voice=\"psikologi\")",
+ "outputs": {
+  "portrait": "siri/renders/69-cerita-pada-barber.mp4",
+  "landscape": "siri/renders/landscape/69-cerita-pada-barber-16x9.mp4",
+  "gbp": "siri/renders/gbp/69-cerita-pada-barber-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/073-kenapa-lelaki-suka-bercerita-masalah-hidup/69-cerita-pada-barber.srt",
+  "caption": "siri/69-cerita-pada-barber/CAPTION.md"
+ }
+}
