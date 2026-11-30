@@ -20,8 +20,9 @@ EDITS = {
     # flicker title card, RGB-glitch and sepia flash frames on cuts, 60 fps slow-mo on the result, 3x3 result grid.
     "haircut-3011": dict(
         title="Transformasi: panjang ke fade bertekstur (cinematic)", music="elas-hiphop-90", bpm=90, offset=0.028,
-        # Clean, bright grade (owner: no gold tint, keep it clear): a touch of contrast, saturation and sharpening
-        grade="eq=contrast=1.08:saturation=1.08:gamma=1.03:brightness=0.01,unsharp=5:5:0.5",
+        # Clear grade with cool blue shadows (owner: keep the blue, no gold, thin vignette)
+        grade="eq=contrast=1.1:saturation=1.0,colorbalance=rs=-0.05:gs=-0.01:bs=0.1:rm=-0.02:bm=0.04,unsharp=5:5:0.5",
+        credit=(9, 12, "BARBER", "YOIEY"),  # lower third while the barber is on screen (owner-supplied name)
         titlecard=("ELA'S", "BARBERSHOP", "TRANSFORMASI"),
         grid=[("c02", 4.0, 0.42), ("c03", 2.0, 0.42), ("c05", 3.0, 0.40), ("c03", 7.0, 0.42), ("c05", 10.0, 0.40),
               ("c02", 11.0, 0.42), ("c05", 15.0, 0.40), ("c02", 18.0, 0.42), ("c03", 11.0, 0.42)],
@@ -163,6 +164,15 @@ def html(edit, shots, outro, land):
         js.append(f'tl.fromTo("#tc-small",{{opacity:0,y:30}},{{opacity:1,y:0,duration:0.3,ease:"power3.out"}},0.1);')
         js.append(f'tl.fromTo("#tc-top",{{opacity:0}},{{opacity:1,duration:0.25}},0.2);')
         js.append(f'tl.to("#tc",{{opacity:0,scale:1.08,duration:0.2,ease:"power2.in"}},{f2(d0-0.2)});')
+    if edit.get("credit"):
+        a, b, chip, name = edit["credit"]
+        st, en = shots[a]["start"], shots[b]["start"] + shots[b]["dur"]
+        x, y = (110, 840) if land else (130, 300)
+        groups.append(f'<div id="cr" class="grp"><div class="cr" style="left:{x}px;top:{y}px">'
+                      f'<span class="cr-chip">{escape(chip)}</span><span id="cr-name" class="cr-name">{escape(name)}</span></div></div>')
+        js.append(f'tl.set("#cr",{{opacity:1}},{f2(st)});tl.set("#cr",{{opacity:0}},{f2(en)});')
+        js.append(f'tl.fromTo("#cr .cr",{{x:-80,opacity:0}},{{x:0,opacity:1,duration:0.3,ease:"power3.out"}},{f2(st+0.1)});')
+        sfx.append(("pop.mp3", st + 0.1, 0.7, 1.0, 0))
     for k, (a, b, chip, title) in enumerate(edit["labels"]):
         st, en = shots[a]["start"], shots[b]["start"] + shots[b]["dur"]
         if land:
@@ -209,7 +219,7 @@ def html(edit, shots, outro, land):
       .shot {{ position: absolute; left: 0; top: 0; width: {W}px; height: {shotH}px; object-fit: cover; z-index: 1; }}
       #flash {{ position: absolute; inset: 0; background: {YEL}; opacity: 0; z-index: 8; }}
       #vignette {{ position: absolute; inset: 0; z-index: 7; pointer-events: none;
-        background: radial-gradient(ellipse at 50% 45%, rgba(9,25,54,0) 65%, rgba(9,25,54,0.22) 88%, rgba(9,25,54,0.4) 100%); }}
+        background: radial-gradient(ellipse at 50% 45%, rgba(9,25,54,0) 75%, rgba(9,25,54,0.12) 90%, rgba(9,25,54,0.25) 100%); }}
       .grp {{ position: absolute; inset: 0; z-index: 10; opacity: 0; }}
       .band {{ position: absolute; }}
       {band_css}
@@ -217,7 +227,11 @@ def html(edit, shots, outro, land):
         letter-spacing: -0.01em; transform-origin: 0% 50%; white-space: nowrap; }}
       .tc-band {{ position: absolute; left: 0; right: 0; top: {'230px' if land else '560px'}; height: {'620px' if land else '760px'};
         background: linear-gradient(180deg, rgba(9,25,54,0) 0%, rgba(9,25,54,0.6) 30%, rgba(9,25,54,0.6) 70%, rgba(9,25,54,0) 100%); }}
-      .tc-wrap {{ position: absolute; left: 0; right: 0; top: {'330px' if land else '700px'}; text-align: center; }}
+      .cr {{ position: absolute; display: flex; align-items: stretch; font-weight: 900; line-height: 1; white-space: nowrap;
+        box-shadow: 0 10px 30px rgba(9,25,54,0.45); }}
+      .cr-chip {{ background: {YEL}; color: {NAVY}; font-size: {44 if land else 46}px; padding: 14px 22px 16px; letter-spacing: 0.08em; }}
+      .cr-name {{ background: {NAVY}; color: {CREAM}; font-size: {44 if land else 46}px; padding: 14px 26px 16px; letter-spacing: 0.04em; }}
+      .tc-wrap {{ position: absolute; left: 0; right: {'0' if land else '130px'}; top: {'330px' if land else '700px'}; text-align: center; }}
       .tc-top {{ color: {CREAM}; font-weight: 800; font-size: {44 if land else 40}px; letter-spacing: 0.45em; margin-bottom: 18px; padding-left: 0.45em; }}
       .tc-big {{ color: {CREAM}; font-weight: 900; line-height: 0.95; text-shadow: 0 10px 40px rgba(0,0,0,0.55); }}
       .tc-small {{ color: {YEL}; font-weight: 800; letter-spacing: 0.32em; margin-top: 14px; padding-left: 0.32em; text-shadow: 0 6px 24px rgba(0,0,0,0.6); }}
