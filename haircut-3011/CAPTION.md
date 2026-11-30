@@ -1,22 +1,21 @@
-# Caption — 2 Pelanggan, 2 Gaya (pelanggan sebenar, HAIRCUT 30-11-2026)
+# Caption — Transformasi: rambut panjang ke fade bertekstur (pelanggan sebenar, HAIRCUT 30-11-2026)
 
 ## TikTok
 
-Dua pelanggan, dua gaya baru: yang mana pilihan korang? 🔥
-Tengok sampai habis, ada sebelum vs selepas 👇
-Komen "1" atau "2" ✂️
+Rambut panjang disepit… tengok jadi apa 🔥
+Tengok sampai habis 👇
+Nak gaya macam ni? Komen "FADE" ✂️
 
-#fadehaircut #fringehaircut #gayarambutlelaki #elasbarbershop #fyp #haircutmalaysia
+#fadehaircut #transformasirambut #gayarambutlelaki #elasbarbershop #fyp #haircutmalaysia
 
 ## Instagram
 
-Dua pelanggan, dua gaya baru: yang mana pilihan anda? 👇
+Dari rambut panjang yang disepit, ke fade bertekstur yang kemas 👇
 
-✂️ Gaya 1: rambut atas panjang disepit, tepi & belakang di-fade, kemudian dibentukkan
-✨ Hasil: fringe kemas, tepi licin
-✂️ Gaya 2: bahagian atas digayakan supaya bertekstur, dibentuk sampai seimbang
-⏳ Hasil: fade licin, atas penuh tekstur
+✂️ Sebelum: rambut atas panjang, disepit dulu
+✨ Proses: tepi & belakang di-fade, atas dipotong, kemudian digayakan
+⏳ Hasil akhir: fade licin, atas penuh tekstur
 
-Kemas dari setiap sudut. Komen 1 atau 2, atau DM kami untuk tempah slot 📩
+Transformasi penuh di kerusi barber kami. Nak gaya macam ni? Komen FADE atau DM kami untuk tempah slot 📩
 
-#fadehaircut #fringehaircut #texturedhair #sebelumselepas #transformasirambut #gayarambutlelaki #rambutlelaki #menshairstyle #haircutmalaysia #barbermalaysia #barbershopmalaysia #potongrambut #reelsmalaysia #elasbarbershop
+#fadehaircut #texturedhair #transformasirambut #sebelumselepas #gayarambutlelaki #rambutlelaki #menshairstyle #haircutmalaysia #barbermalaysia #barbershopmalaysia #potongrambut #reelsmalaysia #elasbarbershop
