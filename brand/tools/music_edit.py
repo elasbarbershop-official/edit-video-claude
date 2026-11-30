@@ -16,32 +16,37 @@ BEAT = 0.6  # default: elas-trap-100 (100 BPM, downbeat at 0); an edit may set i
 # shot: clip, media start, beats, focus y (portrait), landscape focus y, transition, speed
 # transitions: punch (zoom slam), flash (white flash), shake (whip + tilt), drift (plain cut, slow push)
 EDITS = {
+    # Cinematic style after the owner's reference reels (Drive "reference"): moody teal/orange grade, B&W/colour
+    # flicker title card, RGB-glitch and sepia flash frames on cuts, 60 fps slow-mo on the result, 3x3 result grid.
     "haircut-3011": dict(
-        title="Transformasi: panjang ke fade bertekstur", music="elas-hiphop-90", bpm=90, offset=0.028,
+        title="Transformasi: panjang ke fade bertekstur (cinematic)", music="elas-hiphop-90", bpm=90, offset=0.028,
+        grade="eq=contrast=1.18:saturation=0.72:gamma=0.9:brightness=-0.035,"
+              "colorbalance=rs=-0.06:bs=0.08:rh=0.08:gh=0.02:bh=-0.07,vignette=angle=PI/4,noise=alls=5:allf=t",
+        titlecard=("ELA'S", "BARBERSHOP", "TRANSFORMASI"),
+        grid=[("c02", 4.0, 0.42), ("c03", 2.0, 0.42), ("c05", 3.0, 0.40), ("c03", 7.0, 0.42), ("c05", 10.0, 0.40),
+              ("c02", 11.0, 0.42), ("c05", 15.0, 0.40), ("c02", 18.0, 0.42), ("c03", 11.0, 0.42)],
         shots=[
-            ("c05", 3.0, 4, 0.40, 0.47, "punch", 1.0),     # hook: final look first
-            ("c04", 0.0, 4, 0.33, 0.40, "flash", 1.0),     # SEBELUM: long top clipped up
-            ("c04", 6.6, 2, 0.30, 0.40, "shake", 1.0),
-            ("c04", 10.0, 2, 0.30, 0.40, "shake", 1.0),
-            ("c06", 1.0, 4, 0.35, 0.42, "punch", 1.5),     # FADE: sides and back
-            ("c08", 2.6, 2, 0.35, 0.42, "shake", 1.5),
-            ("c08", 9.5, 2, 0.35, 0.42, "shake", 1.5),
-            ("c10", 0.5, 4, 0.40, 0.47, "flash", 1.0),     # top cut
-            ("c09", 6.0, 2, 0.40, 0.47, "shake", 1.0),
-            ("c09", 12.0, 2, 0.40, 0.47, "shake", 1.0),
-            ("c01", 0.5, 4, 0.30, 0.52, "punch", 1.5),     # GAYAKAN: barber styles the top
-            ("c07", 4.5, 2, 0.62, 0.60, "shake", 1.5),
-            ("c01", 15.0, 2, 0.30, 0.52, "shake", 1.5),
-            ("c07", 13.6, 2, 0.62, 0.60, "shake", 1.5),
-            ("c03", 0.0, 4, 0.42, 0.49, "reveal", 1.0),    # HASIL AKHIR
-            ("c02", 4.4, 2, 0.42, 0.49, "shake", 1.0),
-            ("c02", 17.7, 2, 0.42, 0.49, "shake", 1.0),
-            ("c05", 9.7, 4, 0.40, 0.47, "flash", 1.0),
-            ("c05", 13.0, 4, 0.40, 0.47, "drift", 1.0),    # last shot: outro wipes over it
+            ("c04", 0.0, 4, 0.33, 0.40, "drift", 1.0, "bwpulse"),   # title card over the "before"
+            ("c04", 6.6, 2, 0.30, 0.40, "shake", 1.0, "glitch"),
+            ("c04", 10.0, 2, 0.30, 0.40, "shake", 1.0, ""),
+            ("c06", 1.0, 4, 0.35, 0.42, "punch", 1.5, ""),          # fade on the sides
+            ("c08", 2.6, 2, 0.35, 0.42, "shake", 1.5, "glitch"),
+            ("c08", 9.5, 2, 0.35, 0.42, "shake", 1.5, "sepia"),
+            ("c10", 0.5, 4, 0.40, 0.47, "flash", 1.0, ""),          # top cut
+            ("c09", 6.0, 2, 0.40, 0.47, "shake", 1.0, ""),
+            ("c09", 12.0, 2, 0.40, 0.47, "shake", 1.0, "glitch"),
+            ("c01", 0.5, 4, 0.30, 0.52, "punch", 1.5, ""),          # barber styles the top
+            ("c07", 4.5, 2, 0.62, 0.60, "shake", 1.5, ""),
+            ("c01", 15.0, 2, 0.30, 0.52, "shake", 1.5, "glitch"),
+            ("c07", 13.6, 2, 0.62, 0.60, "shake", 1.5, "sepia"),
+            ("c03", 0.0, 4, 0.42, 0.49, "reveal", 1.0, ""),         # result
+            ("c05", 9.7, 4, 0.40, 0.47, "drift", 0.5, ""),          # 60 fps slow-mo
+            ("c02", 4.4, 2, 0.42, 0.49, "shake", 1.0, "sepia"),
+            ("c02", 17.7, 2, 0.42, 0.49, "shake", 1.0, ""),
+            ("GRID", 0, 4, 0.5, 0.5, "flash", 1.0, ""),             # 3x3 of the result
+            ("c05", 3.0, 4, 0.40, 0.47, "drift", 0.5, ""),          # slow-mo; outro wipes over it
         ],
-        # chips: (first shot, last shot, chip, title)
-        labels=[(0, 0, "TRANSFORMASI", "TENGOK HASIL DIA"), (1, 3, "SEBELUM", ""), (4, 6, "FADE", ""),
-                (7, 9, "POTONG", ""), (10, 13, "GAYAKAN", ""), (14, 17, "HASIL AKHIR", "")],
+        labels=[],
     ),
 }
 
@@ -49,24 +54,61 @@ EDITS = {
 def plan(edit):
     t, shots = 0.0, []
     beat = 60 / edit["bpm"] if "bpm" in edit else BEAT
-    for i, (c, ms, beats, fy, lfy, tr, sp) in enumerate(edit["shots"]):
+    for i, sh_ in enumerate(edit["shots"]):
+        c, ms, beats, fy, lfy, tr, sp = sh_[:7]
+        fx = sh_[7] if len(sh_) > 7 else ""
         d = beats * beat
-        shots.append(dict(i=i, clip=c, ms=ms, dur=round(d, 2), start=round(t, 2), fy=fy, lfy=lfy, tr=tr, sp=sp))
+        shots.append(dict(i=i, clip=c, ms=ms, dur=round(d, 2), start=round(t, 2), fy=fy, lfy=lfy, tr=tr, sp=sp, fx=fx, beat=beat))
         t += d
     outro = round(t - 0.4, 2)  # last shot runs 0.4 s past the outro start
     return shots, outro
 
 
-def cut(shots, proj, footage):
+FX = {
+    # B&W with two warm colour flickers on the beats, colour from beat 3, fade up from black
+    "bwpulse": lambda b: (f"hue=s=0:enable='lt(t,{3*b:.3f})*not(between(t,{b:.3f},{b+0.12:.3f}))*not(between(t,{2*b:.3f},{2*b+0.12:.3f}))',"
+                          f"colorchannelmixer=rr=1.25:gg=0.72:bb=0.5:enable='between(t,{b:.3f},{b+0.12:.3f})+between(t,{2*b:.3f},{2*b+0.12:.3f})',"
+                          "fade=t=in:d=0.35"),
+    "glitch": lambda b: "rgbashift=rh=-22:bh=22:gv=6:enable='lt(t,0.13)'",
+    "sepia": lambda b: f"colorchannelmixer=.393:.769:.189:0:.349:.686:.168:0:.272:.534:.131:enable='gt(t,{2*b-0.15:.3f})'",
+}
+
+
+def cut(shots, proj, footage, edit, footage60=None):
     os.makedirs(f"{proj}/assets/video", exist_ok=True)
+    grade = edit.get("grade", "")
     for s in shots:
+        out = f"{proj}/assets/video/s{s['i']:02d}.mp4"
+        if s["clip"] == "GRID":
+            make_grid(edit, footage, grade, s["dur"] + 0.3, out, f"{proj}/assets/video/s{s['i']:02d}-l.mp4")
+            continue
         src = f"{footage}/{s['clip']}.mp4"
+        if s["sp"] < 1 and footage60 and os.path.exists(f"{footage60}/{s['clip']}.mp4"):
+            src = f"{footage60}/{s['clip']}.mp4"
         need = s["dur"] * s["sp"] + 0.3
         ms = min(s["ms"], max(0.0, dur(src) - need))
-        vf = f"setpts=PTS/{s['sp']}," if s["sp"] != 1 else ""
+        chain = [f"setpts=PTS/{s['sp']}" if s["sp"] != 1 else "", "fps=30", grade, FX[s["fx"]](s["beat"]) if s["fx"] else "", "format=yuv420p"]
         sh("ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f2(ms), "-t", f2(need), "-i", src, "-an",
-           "-vf", vf + "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-g", "15",
-           "-movflags", "+faststart", f"{proj}/assets/video/s{s['i']:02d}.mp4")
+           "-vf", ",".join(c for c in chain if c), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-g", "15",
+           "-movflags", "+faststart", out)
+
+
+def make_grid(edit, footage, grade, d, out_p, out_l):
+    """3x3 grid of the finished look: portrait 360x640 cells and landscape 640x360 cells, cells pop in one by one."""
+    for out, (cw, ch) in ((out_p, (360, 640)), (out_l, (640, 360))):
+        ins, fc = [], []
+        for k, (c, ms, fy) in enumerate(edit["grid"]):
+            ins += ["-ss", f2(ms), "-t", f2(d), "-i", f"{footage}/{c}.mp4"]
+            if cw < ch:
+                crop = "scale=360:640"
+            else:  # 16:9 window from the portrait frame, centred on the hair
+                y = int(max(0, min(1920 - 607, fy * 1920 - 300)))
+                crop = f"crop=1080:607:0:{y},scale=640:360"
+            fc.append(f"[{k}:v]{crop},{grade + ',' if grade else ''}fade=t=in:st={k*0.06:.2f}:d=0.12,setpts=PTS-STARTPTS[g{k}]")
+        lay = "|".join(f"{(k%3)*cw}_{(k//3)*ch}" for k in range(9))
+        fc.append("".join(f"[g{k}]" for k in range(9)) + f"xstack=inputs=9:layout={lay},fps=30,format=yuv420p[v]")
+        sh("ffmpeg", "-nostdin", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fc), "-map", "[v]", "-an", "-t", f2(d),
+           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-g", "15", "-movflags", "+faststart", out)
 
 
 def html(edit, shots, outro, land):
@@ -82,7 +124,10 @@ def html(edit, shots, outro, land):
             style = f'style="top:{top}px;transform-origin:50% {int(fy*shotH)}px"'
         else:
             style = f'style="transform-origin:50% {int(fy*100)}%"'
-        vids.append(f'<video id="v-{n}" class="clip shot" {style} src="assets/video/{n}.mp4" playsinline muted '
+        src = f"{n}-l" if land and s["clip"] == "GRID" else n
+        if s["clip"] == "GRID":
+            style = 'style="top:0;height:100%"'
+        vids.append(f'<video id="v-{n}" class="clip shot" {style} src="assets/video/{src}.mp4" playsinline muted '
                     f'data-start="{f2(st)}" data-duration="{f2(d)}" data-media-start="0" data-track-index="0"></video>')
         tr, v = s["tr"], f"#v-{n}"
         if tr == "punch":
@@ -106,6 +151,18 @@ def html(edit, shots, outro, land):
             sfx.append(("whoosh-short.mp3", st - 0.08, 0.4, 0.7, 0))
         else:
             js.append(f'tl.fromTo("{v}",{{scale:1.0}},{{scale:1.1,duration:{f2(d)},ease:"sine.inOut"}},{f2(st)});')
+    if edit.get("titlecard"):
+        big, small, top = edit["titlecard"]
+        d0 = shots[0]["dur"]
+        bs, ss = (300, 64) if land else (210, 52)
+        groups.append(f'<div id="tc" class="grp" style="opacity:1"><div class="tc-wrap">'
+                      f'<div id="tc-top" class="tc-top">{escape(top)}</div><div id="tc-big" class="tc-big" style="font-size:{bs}px">{escape(big)}</div>'
+                      f'<div id="tc-small" class="tc-small" style="font-size:{ss}px">{escape(small)}</div></div></div>')
+        b0 = shots[0]["beat"]
+        js.append('tl.fromTo("#tc-big",{scale:1.25},{scale:1,duration:0.5,ease:"power4.out"},0);')
+        js.append(f'tl.fromTo("#tc-small",{{opacity:0,y:30}},{{opacity:1,y:0,duration:0.3,ease:"power3.out"}},0.1);')
+        js.append(f'tl.fromTo("#tc-top",{{opacity:0}},{{opacity:1,duration:0.25}},0.2);')
+        js.append(f'tl.to("#tc",{{opacity:0,scale:1.08,duration:0.2,ease:"power2.in"}},{f2(d0-0.2)});')
     for k, (a, b, chip, title) in enumerate(edit["labels"]):
         st, en = shots[a]["start"], shots[b]["start"] + shots[b]["dur"]
         if land:
@@ -156,6 +213,10 @@ def html(edit, shots, outro, land):
       {band_css}
       .chip {{ position: absolute; padding: 6px 30px 14px; background: {YEL}; color: {NAVY}; font-weight: 900; line-height: 1;
         letter-spacing: -0.01em; transform-origin: 0% 50%; white-space: nowrap; }}
+      .tc-wrap {{ position: absolute; left: 0; right: 0; top: {'330px' if land else '700px'}; text-align: center; }}
+      .tc-top {{ color: {CREAM}; font-weight: 800; font-size: {44 if land else 40}px; letter-spacing: 0.45em; margin-bottom: 18px; padding-left: 0.45em; }}
+      .tc-big {{ color: {CREAM}; font-weight: 900; line-height: 0.95; text-shadow: 0 10px 40px rgba(0,0,0,0.55); }}
+      .tc-small {{ color: {YEL}; font-weight: 800; letter-spacing: 0.32em; margin-top: 14px; padding-left: 0.32em; text-shadow: 0 6px 24px rgba(0,0,0,0.6); }}
       .title {{ position: absolute; color: {CREAM}; font-weight: 900; line-height: 1; letter-spacing: -0.01em; white-space: nowrap;
         text-shadow: 0 6px 24px rgba(9,25,54,0.7); }}
     </style>
@@ -203,13 +264,14 @@ def main():
        "-t", "60", "-c:a", "libmp3lame", "-b:a", "192k", music)
     shutil.copy(music, f"{land}/assets/music/")
     shots, outro = plan(edit)
-    cut(shots, proj, footage)
+    footage60 = sys.argv[sys.argv.index("--footage60") + 1] if "--footage60" in sys.argv else None
+    cut(shots, proj, footage, edit, footage60)
     shutil.rmtree(f"{land}/assets/video", ignore_errors=True)
     shutil.copytree(f"{proj}/assets/video", f"{land}/assets/video", copy_function=os.link)
     h, total = html(edit, shots, outro, False)
     open(f"{proj}/index.html", "w").write(h)
     open(f"{land}/index.html", "w").write(html(edit, shots, outro, True)[0])
-    rows = "\n".join(f"| {s['start']:.1f}–{s['start']+s['dur']:.1f} | {s['clip']} @{s['ms']}s | {s['tr']} | {s['sp']}× |" for s in shots)
+    rows = "\n".join(f"| {s['start']:.1f}–{s['start']+s['dur']:.1f} | {s['clip']} @{s['ms']}s | {s['tr']} {s['fx']} | {s['sp']}× |" for s in shots)
     open(f"{proj}/SHOTS.md", "w").write(
         f"# {edit['title']} ({total:.1f} s)\n\nEdit muzik tanpa suara: {edit['music']} ({edit.get('bpm', 100)} BPM, potong ikut rentak). "
         f"Satu pelanggan, satu barber. Logo outro bermula pada {outro:.2f} s.\n\n| Masa | Klip | Transisi | Laju |\n|---|---|---|---|\n{rows}\n\n"
