@@ -17,3 +17,9 @@ siri/finish-batch.log
 siri/build-jan.log
 siri/finish-jan.log
 siri/*.log
+*/check.json
+*/landscape/check.json
+*/render.log
+*/landscape/render.log
+*/raw.mp4
+*/landscape/raw.mp4
