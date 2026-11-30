@@ -17,6 +17,33 @@ NAVY, YEL, CREAM = "#091936", "#ffba00", "#faf8f2"
 
 # scene: id, clip, ms (media start), fy/fx (focus of the hair, 0-1), chip/title/plate text, vo, min (s), kind
 REELS = {
+    "haircut-3011": dict(
+        title="2 Pelanggan, 2 Gaya", scenes=[
+            dict(id="hook", clip="c09", ms=6.0, fy=0.40, chip="2 PELANGGAN", title="2 GAYA BARU", plate="Tengok sampai habis",
+                 vo="Dua pelanggan, dua gaya baru. Tengok sampai habis!", min=3.0, kind="hook"),
+            dict(id="b-sebelum", clip="c04", ms=0.0, fy=0.33, chip="PELANGGAN 1", title="RAMBUT PANJANG", plate="Atas disepit dulu",
+                 vo="Pelanggan pertama datang dengan rambut atas yang panjang, jadi kami sepit dulu.", min=4.0),
+            dict(id="b-proses1", clip="c06", ms=1.0, fy=0.35, chip="PROSES", title="FADE DULU", plate="Tepi & belakang",
+                 vo="Tepi dan belakang dipotong fade dulu,", min=2.5),
+            dict(id="b-proses2", clip="c08", ms=2.6, fy=0.35, chip="PROSES", title="BENTUKKAN", plate="Bahagian atas",
+                 vo="baru bentukkan bahagian atas.", min=2.5),
+            dict(id="b-hasil", clip="c09", ms=9.0, fy=0.40, chip="HASIL", title="AKHIR", plate="Fringe kemas, tepi licin",
+                 vo='Hasilnya? <break time="0.5s" /> Fringe kemas, tepi licin.', min=4.5, kind="reveal"),
+            dict(id="b-belakang", clip="c10", ms=8.0, fy=0.42, chip="BELAKANG", title="PUN KEMAS", plate="",
+                 vo="Dari belakang pun kemas.", min=2.5),
+            dict(id="banding", kind="compare", before=("c08", 5.2, 0.35), after=("c09", 6.0, 0.40),
+                 vo="Tengok bezanya!", min=2.8),
+            dict(id="a-proses1", clip="c01", ms=0.5, fy=0.30, lfy=0.52, chip="PELANGGAN 2", title="GAYAKAN", plate="Atas bertekstur",
+                 vo="Pelanggan kedua pula, barber kami gayakan bahagian atas supaya nampak bertekstur.", min=4.0),
+            dict(id="a-proses2", clip="c07", ms=4.5, fy=0.62, lfy=0.6, chip="PROSES", title="BENTUKKAN", plate="Sampai seimbang",
+                 vo="Setiap bahagian dibentuk sampai nampak seimbang.", min=3.0),
+            dict(id="a-hasil", clip="c03", ms=0.0, fy=0.42, chip="HASIL", title="AKHIR", plate="Fade licin + tekstur",
+                 vo='Hasilnya? <break time="0.5s" /> Fade licin, atas penuh tekstur.', min=4.5, kind="reveal"),
+            dict(id="a-sisi", clip="c02", ms=12.5, fy=0.42, chip="SISI", title="PUN KEMAS", plate="",
+                 vo="Kemas dari setiap sudut.", min=2.5),
+            dict(id="cta", clip="c05", ms=9.0, fy=0.40, chip="GAYA 1", title="ATAU GAYA 2?", plate="Komen di bawah",
+                 vo="Gaya mana pilihan anda, satu atau dua? Komen di bawah, dan tempah di Elas Barbershop sekarang!", min=3.0, kind="cta"),
+        ]),
     "fade-tekstur": dict(
         title="Fade + Tekstur", scenes=[
             dict(id="hook", clip="c05", ms=3.0, fy=0.40, chip="FADE", title="+ TEKSTUR", plate="Kemas dari tepi",
