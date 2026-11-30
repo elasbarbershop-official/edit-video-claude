@@ -76,3 +76,12 @@ Belum dijadualkan kerana had: 39 (TikTok, Threads, YT 16:9), 40 dan 41 (semua pl
 
 Data "best time" Metricool untuk akaun ini: IG kemuncak 10:00, FB 10:00–12:00, YouTube 16:00 (14:00–17:00 tinggi), TikTok 18:00.
 Semua IG/FB/YT Short/TikTok sudah pada masa kemuncak. YouTube 16:9 dipindahkan dari 21:00 (aktiviti < separuh kemuncak) ke 14:00 untuk semua video 26 Nov – 31 Jan.
+
+### Kemas kini 30 Nov 2026: siaran gagal dijadual semula
+
+Siaran 28–30 Nov gagal kerana had akaun Metricool (pelan percuma). Pemilik dah naik taraf ke pelan berbayar.
+Semua 21 siaran dipindahkan ke slot kedua (FB 10:00 · TikTok 12:00 · Google 13:00 · YT Short 15:00 · YT 16:9 17:00 · IG 19:00 · Threads 21:00):
+- 1 Dis: 23-pomade-vs-wax
+- 2 Dis: 24-barber-bukan-sekadar
+- 3 Dis: 17-lima-jenis-pelanggan
+Video harian biasa untuk 1–3 Dis kekal pada slot asal.
