@@ -531,7 +531,7 @@
    "subseries": "Sains Rambut",
    "style": "2d-motion",
    "title": "Kenapa rambut gugur ketika mandi?",
-   "status": "Script",
+   "status": "Review",
    "slug": "82-rambut-gugur-mandi",
    "needs_fact_check": true,
    "group": "edu",
@@ -552,6 +552,10 @@
     {
      "date": "2026-12-01",
      "status": "Script"
+    },
+    {
+     "date": "2026-12-01",
+     "status": "Review"
     }
    ]
   },
@@ -1064,7 +1068,7 @@
    "subseries": "Bisnes Di Sebalik Gunting",
    "style": "stickman",
    "title": "Bagaimana seorang barber boleh menjadi usahawan berjaya?",
-   "status": "Script",
+   "status": "Review",
    "slug": "83-barber-jadi-usahawan",
    "needs_fact_check": false,
    "group": "biz",
@@ -1074,6 +1078,10 @@
     {
      "date": "2026-12-01",
      "status": "Script"
+    },
+    {
+     "date": "2026-12-01",
+     "status": "Review"
     }
    ]
   },
@@ -1969,7 +1977,7 @@
    "subseries": "Barber Bersih, Pelanggan Selamat",
    "style": "2d-motion",
    "title": "Perbezaan antara membersihkan, membasmi kuman dan mensterilkan peralatan.",
-   "status": "Script",
+   "status": "Review",
    "slug": "80-bersih-basmi-steril",
    "needs_fact_check": true,
    "group": "edu",
@@ -1990,6 +1998,10 @@
     {
      "date": "2026-12-01",
      "status": "Script"
+    },
+    {
+     "date": "2026-12-01",
+     "status": "Review"
     }
    ]
   },
@@ -2448,7 +2460,7 @@
    "subseries": "Barber Digital",
    "style": "tech",
    "title": "Kenapa barbershop moden memerlukan sistem POS?",
-   "status": "Script",
+   "status": "Review",
    "slug": "85-kenapa-perlu-pos",
    "needs_fact_check": false,
    "group": "tech",
@@ -2458,6 +2470,10 @@
     {
      "date": "2026-12-01",
      "status": "Script"
+    },
+    {
+     "date": "2026-12-01",
+     "status": "Review"
     }
    ]
   },
@@ -2793,7 +2809,7 @@
    "subseries": "Kisah Di Sebalik Gunting",
    "style": "2.5d-story",
    "title": "Gunting pertama yang mengubah kehidupan seorang pemuda.",
-   "status": "Script",
+   "status": "Review",
    "slug": "81-gunting-pertama",
    "needs_fact_check": false,
    "group": "story",
@@ -2803,6 +2819,10 @@
     {
      "date": "2026-12-01",
      "status": "Script"
+    },
+    {
+     "date": "2026-12-01",
+     "status": "Review"
     }
    ]
   },
@@ -2990,7 +3010,7 @@
    "subseries": "Drama Barbershop",
    "style": "stickman",
    "title": "Bila pelanggan tertidur semasa gunting rambut.",
-   "status": "Script",
+   "status": "Review",
    "slug": "86-pelanggan-tertidur",
    "needs_fact_check": false,
    "group": "fun",
@@ -3000,6 +3020,10 @@
     {
      "date": "2026-12-01",
      "status": "Script"
+    },
+    {
+     "date": "2026-12-01",
+     "status": "Review"
     }
    ]
   },
@@ -3145,7 +3169,7 @@
    "subseries": "Lelaki Berkualiti",
    "style": "2d-motion",
    "title": "Perbezaan antara nampak mahal dan berpakaian mahal.",
-   "status": "Script",
+   "status": "Review",
    "slug": "84-nampak-mahal",
    "needs_fact_check": false,
    "group": "psy",
@@ -3155,6 +3179,10 @@
     {
      "date": "2026-12-01",
      "status": "Script"
+    },
+    {
+     "date": "2026-12-01",
+     "status": "Review"
     }
    ],
    "priority": 12

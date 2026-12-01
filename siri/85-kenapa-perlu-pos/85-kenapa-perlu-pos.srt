@@ -1,0 +1,68 @@
+1
+00:00:00,150 --> 00:00:02,580
+Kenapa barbershop moden memerlukan sistem POS?
+
+2
+00:00:03,250 --> 00:00:04,510
+Tanpa sistem POS,
+
+3
+00:00:04,530 --> 00:00:05,530
+jualan ditulis tangan,
+
+4
+00:00:05,550 --> 00:00:09,290
+dan sukar mengira komisen barber serta baki stok.
+
+5
+00:00:09,310 --> 00:00:10,590
+Dengan sistem POS,
+
+6
+00:00:10,610 --> 00:00:11,690
+setiap jualan direkod,
+
+7
+00:00:11,710 --> 00:00:13,785
+dan laporan boleh dilihat setiap hari.
+
+8
+00:00:14,460 --> 00:00:17,860
+Ia membantu mengira komisen setiap barber,
+
+9
+00:00:17,880 --> 00:00:19,340
+memantau stok produk,
+
+10
+00:00:19,360 --> 00:00:21,030
+dan mengenali pelanggan tetap.
+
+11
+00:00:21,700 --> 00:00:24,200
+Rekod yang jelas juga memudahkan pemilik membuat
+
+12
+00:00:24,220 --> 00:00:26,260
+keputusan berdasarkan data,
+
+13
+00:00:26,280 --> 00:00:26,973
+bukan meneka.
+
+14
+00:00:27,640 --> 00:00:30,000
+Pilih sistem yang mudah digunakan oleh barber,
+
+15
+00:00:30,020 --> 00:00:33,112
+dan pastikan data pelanggan dijaga dengan selamat.
+
+16
+00:00:33,780 --> 00:00:37,000
+Kedai anda dah guna sistem POS?
+
+17
+00:00:37,020 --> 00:00:38,009
+Komen POS.
+

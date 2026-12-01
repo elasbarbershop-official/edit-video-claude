@@ -1,0 +1,60 @@
+1
+00:00:00,150 --> 00:00:01,090
+Lima minit selepas duduk,
+
+2
+00:00:01,110 --> 00:00:02,973
+pelanggan mula tersengguk.
+
+3
+00:00:03,640 --> 00:00:04,800
+Kepala ke kiri,
+
+4
+00:00:04,820 --> 00:00:06,300
+barber ikut ke kiri.
+
+5
+00:00:06,320 --> 00:00:07,600
+Kepala ke kanan,
+
+6
+00:00:07,620 --> 00:00:08,818
+barber ikut ke kanan.
+
+7
+00:00:09,490 --> 00:00:10,770
+Barber tahan nafas,
+
+8
+00:00:10,790 --> 00:00:12,967
+dan buat garisan paling teliti dalam hidupnya.
+
+9
+00:00:13,640 --> 00:00:15,000
+Pelanggan terjaga,
+
+10
+00:00:15,020 --> 00:00:15,680
+tengok cermin.
+
+11
+00:00:15,700 --> 00:00:16,280
+Eh,
+
+12
+00:00:16,300 --> 00:00:16,880
+dah siap?
+
+13
+00:00:16,900 --> 00:00:17,480
+Kemasnya!
+
+14
+00:00:17,630 --> 00:00:22,070
+Pernah tertidur masa gunting rambut?
+
+15
+00:00:22,090 --> 00:00:22,791
+Komen TIDUR.
+
