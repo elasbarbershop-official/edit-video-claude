@@ -116,3 +116,17 @@ Animasi: ditanda AI di IG/YT/TikTok. Semua 35 siaran PENDING di Metricool.
 | Rab 2027-02-03 | 73 | 69-cerita-pada-barber | ✓ | ✓ |
 | Kha 2027-02-04 | 131 | 71-tak-cemerlang-akademik | ✓ | ✓ |
 | Jum 2027-02-05 | 112 | 72-cawangan-kedua | ✓ | ✓ |
+
+## Studio v2: 6–12 Feb 2027 (dijadual 1 Dis 2026 dengan kelulusan pemilik)
+
+Waktu biasa (IG 10:00 · Google 11:00 · FB 12:00 · YT 16:9 14:00 · YT Short 16:00 · TikTok 18:00 · Threads 20:00). 49 siaran PENDING.
+
+| Tarikh | # | Video | 9:16 | 16:9 |
+|---|---|---|---|---|
+| Sab 2027-02-06 | 92 | 73-jangkitan-peralatan | ✓ | ✓ |
+| Aha 2027-02-07 | 148 | 74-pengorbanan-bisnes | ✓ | ✓ |
+| Isn 2027-02-08 | 6 | 75-tak-cuci-7-hari | ✓ | ✓ |
+| Sel 2027-02-09 | 118 | 76-kerusi-kosong-ada-kos | ✓ | ✓ |
+| Rab 2027-02-10 | 76 | 77-pelanggan-menghilang | ✓ | ✓ |
+| Kha 2027-02-11 | 130 | 78-robot-ganti-barber | ✓ | ✓ |
+| Jum 2027-02-12 | 151 | 79-gambar-artis-korea | ✓ | ✓ |

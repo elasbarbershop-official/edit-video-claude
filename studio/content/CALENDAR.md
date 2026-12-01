@@ -11,13 +11,13 @@ Nisbah strategi (sasaran → pelan): Pendidikan & fakta menarik 25% → 30.0%, P
 | 2027-02-03 | Rabu | H | Psikologi & gaya hidup | 73 | Kenapa lelaki suka bercerita masalah hidup kepada barber? | Scheduled |
 | 2027-02-04 | Khamis | N | Penceritaan & motivasi | 131 | Tidak cemerlang dalam akademik, adakah masa depan sudah berakhir? | Scheduled |
 | 2027-02-05 | Jumaat | L | Perniagaan & kewangan | 112 | Buka cawangan kedua: Peluang atau perangkap? | Scheduled |
-| 2027-02-06 | Sabtu | J | Pendidikan & fakta menarik | 92 | Bolehkah jangkitan kulit merebak melalui peralatan barber? | Idea |
-| 2027-02-07 | Ahad | O | Penceritaan & motivasi | 148 | Pengorbanan yang tidak dilihat di sebalik sebuah perniagaan. | Idea |
-| 2027-02-08 | Isnin | A | Pendidikan & fakta menarik | 6 | Apa yang berlaku jika anda tidak mencuci rambut selama 7 hari? | Idea |
-| 2027-02-09 | Selasa | L | Perniagaan & kewangan | 118 | Kenapa setiap kerusi barber yang kosong mempunyai kos? | Idea |
-| 2027-02-10 | Rabu | H | Psikologi & gaya hidup | 76 | Kenapa sesetengah pelanggan tidak mengadu tetapi terus menghilang? | Idea |
-| 2027-02-11 | Khamis | M | Teknologi & AI | 130 | Adakah robot akan menggantikan barber pada masa hadapan? | Idea |
-| 2027-02-12 | Jumaat | P | Komedi & hiburan | 151 | Bila pelanggan tunjuk gambar rambut artis Korea. | Idea |
+| 2027-02-06 | Sabtu | J | Pendidikan & fakta menarik | 92 | Bolehkah jangkitan kulit merebak melalui peralatan barber? | Scheduled |
+| 2027-02-07 | Ahad | O | Penceritaan & motivasi | 148 | Pengorbanan yang tidak dilihat di sebalik sebuah perniagaan. | Scheduled |
+| 2027-02-08 | Isnin | A | Pendidikan & fakta menarik | 6 | Apa yang berlaku jika anda tidak mencuci rambut selama 7 hari? | Scheduled |
+| 2027-02-09 | Selasa | L | Perniagaan & kewangan | 118 | Kenapa setiap kerusi barber yang kosong mempunyai kos? | Scheduled |
+| 2027-02-10 | Rabu | H | Psikologi & gaya hidup | 76 | Kenapa sesetengah pelanggan tidak mengadu tetapi terus menghilang? | Scheduled |
+| 2027-02-11 | Khamis | M | Teknologi & AI | 130 | Adakah robot akan menggantikan barber pada masa hadapan? | Scheduled |
+| 2027-02-12 | Jumaat | P | Komedi & hiburan | 151 | Bila pelanggan tunjuk gambar rambut artis Korea. | Scheduled |
 | 2027-02-13 | Sabtu | J | Pendidikan & fakta menarik | 93 | Perbezaan antara membersihkan, membasmi kuman dan mensterilkan peralatan. | Idea |
 | 2027-02-14 | Ahad | O | Penceritaan & motivasi | 141 | Gunting pertama yang mengubah kehidupan seorang pemuda. | Idea |
 | 2027-02-15 | Isnin | A | Pendidikan & fakta menarik | 7 | Kenapa rambut gugur ketika mandi? | Idea |
