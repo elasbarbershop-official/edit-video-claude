@@ -1,0 +1,86 @@
+{
+ "content_id": 152,
+ "category": "P — Situasi Komedi & Sindiran Industri",
+ "subseries": "Drama Barbershop",
+ "title": "Bila pelanggan tertidur semasa gunting rambut.",
+ "group": "Komedi & hiburan",
+ "format": "E — Comedy",
+ "structure": [
+  "Situasi biasa",
+  "Konflik lucu berkembang",
+  "Reaksi watak",
+  "Unexpected twist",
+  "Punchline"
+ ],
+ "scene_plan": [
+  "shop",
+  "point",
+  "point",
+  "tip"
+ ],
+ "duration_s": [
+  15,
+  30
+ ],
+ "voice": {
+  "desc": "Santai dan ekspresif",
+  "stability": 0.35,
+  "style": 0.6
+ },
+ "animation": "Cartoon comedy, stickman premium, timing komedi",
+ "renderer": "siri-biz",
+ "environments": {
+  "neighbourhood-barbershop": {
+   "render": "shop scene (siri/tools/style_biz.s_shop)"
+  },
+  "premium-barbershop": {
+   "render": "shop scene (siri/tools/style_biz.s_shop)"
+  }
+ },
+ "characters": {
+  "barber": {
+   "name": "The Barber",
+   "role": "Barber profesional berpengalaman, berdisiplin",
+   "render": "stickman(ink=navy, acc=yellow, prop='clipper') / character(hair='crop', shirt='#1c2d55')",
+   "outfit": "apron kuning, baju navy"
+  },
+  "customer": {
+   "name": "The Customer",
+   "role": "Pelanggan biasa, pelbagai situasi",
+   "render": "stickman(pose='sit', cape=True) / character(face=...)",
+   "outfit": "kain cape bergaris"
+  },
+  "owner": {
+   "name": "The Business Owner",
+   "role": "Pemilik barbershop: pengurusan, pekerja, kewangan",
+   "render": "stickman(ink=navy, acc=yellow, tie=True)",
+   "outfit": "kemeja + tali leher kuning"
+  }
+ },
+ "hook_options": [
+  "Kenapa perkara ini sering berlaku?",
+  "Apa yang anda nampak bukan keseluruhan ceritanya.",
+  "Pernah tak anda terfikir…"
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#DuniaBarber",
+  "#BarberMalaysia"
+ ],
+ "music": "elas-hiphop-90",
+ "needs_fact_check": false,
+ "sources": [],
+ "status": "Script",
+ "accuracy_rules": [
+  "Label kisah rekaan; jangan reka pengalaman pemilik; jangan dedah identiti pelanggan/pekerja."
+ ],
+ "spec": "siri/specs.py (topic_id=152, voice=\"komedi\")",
+ "outputs": {
+  "portrait": "siri/renders/86-pelanggan-tertidur.mp4",
+  "landscape": "siri/renders/landscape/86-pelanggan-tertidur-16x9.mp4",
+  "gbp": "siri/renders/gbp/86-pelanggan-tertidur-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/152-bila-pelanggan-tertidur-semasa-gunting-rambut/86-pelanggan-tertidur.srt",
+  "caption": "siri/86-pelanggan-tertidur/CAPTION.md"
+ }
+}

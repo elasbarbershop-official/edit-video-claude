@@ -531,13 +531,29 @@
    "subseries": "Sains Rambut",
    "style": "2d-motion",
    "title": "Kenapa rambut gugur ketika mandi?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "82-rambut-gugur-mandi",
    "needs_fact_check": true,
    "group": "edu",
    "format": "B",
-   "sources": [],
-   "history": []
+   "sources": [
+    {
+     "url": "https://www.aad.org/hair-shedding",
+     "note": "AAD: normal gugur 50–100 helai sehari; telogen effluvium bila berlebihan",
+     "added": "2026-12-01"
+    },
+    {
+     "url": "https://health.clevelandclinic.org/how-much-hair-is-normal-to-lose-in-the-shower/",
+     "note": "Cleveland Clinic: rambut gugur di bilik mandi",
+     "added": "2026-12-01"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "Script"
+    }
+   ]
   },
   {
    "id": 8,
@@ -1048,13 +1064,18 @@
    "subseries": "Bisnes Di Sebalik Gunting",
    "style": "stickman",
    "title": "Bagaimana seorang barber boleh menjadi usahawan berjaya?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "83-barber-jadi-usahawan",
    "needs_fact_check": false,
    "group": "biz",
    "format": "C",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "Script"
+    }
+   ]
   },
   {
    "id": 41,
@@ -1948,13 +1969,29 @@
    "subseries": "Barber Bersih, Pelanggan Selamat",
    "style": "2d-motion",
    "title": "Perbezaan antara membersihkan, membasmi kuman dan mensterilkan peralatan.",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "80-bersih-basmi-steril",
    "needs_fact_check": true,
    "group": "edu",
    "format": "F",
-   "sources": [],
-   "history": []
+   "sources": [
+    {
+     "url": "https://www.cdc.gov/infectioncontrol/guidelines/disinfection/introduction.html",
+     "note": "CDC: definisi pembersihan, pembasmian kuman (bukan spora) dan pensterilan (semua mikroorganisma termasuk spora)",
+     "added": "2026-12-01"
+    },
+    {
+     "url": "https://www.cdc.gov/hygiene/cleaning-disinfecting/index.html",
+     "note": "CDC: bersihkan dahulu sebelum basmi kuman",
+     "added": "2026-12-01"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "Script"
+    }
+   ]
   },
   {
    "id": 94,
@@ -2411,13 +2448,18 @@
    "subseries": "Barber Digital",
    "style": "tech",
    "title": "Kenapa barbershop moden memerlukan sistem POS?",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "85-kenapa-perlu-pos",
    "needs_fact_check": false,
    "group": "tech",
    "format": "J",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "Script"
+    }
+   ]
   },
   {
    "id": 122,
@@ -2751,13 +2793,18 @@
    "subseries": "Kisah Di Sebalik Gunting",
    "style": "2.5d-story",
    "title": "Gunting pertama yang mengubah kehidupan seorang pemuda.",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "81-gunting-pertama",
    "needs_fact_check": false,
    "group": "story",
    "format": "D",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "Script"
+    }
+   ]
   },
   {
    "id": 142,
@@ -2943,13 +2990,18 @@
    "subseries": "Drama Barbershop",
    "style": "stickman",
    "title": "Bila pelanggan tertidur semasa gunting rambut.",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "86-pelanggan-tertidur",
    "needs_fact_check": false,
    "group": "fun",
    "format": "E",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "Script"
+    }
+   ]
   },
   {
    "id": 153,
@@ -3093,13 +3145,18 @@
    "subseries": "Lelaki Berkualiti",
    "style": "2d-motion",
    "title": "Perbezaan antara nampak mahal dan berpakaian mahal.",
-   "status": "Idea",
-   "slug": null,
+   "status": "Script",
+   "slug": "84-nampak-mahal",
    "needs_fact_check": false,
    "group": "psy",
    "format": "F",
    "sources": [],
-   "history": [],
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "Script"
+    }
+   ],
    "priority": 12
   },
   {

@@ -1,0 +1,81 @@
+{
+ "content_id": 121,
+ "category": "M — Teknologi, AI & Digitalisasi Barbershop",
+ "subseries": "Barber Digital",
+ "title": "Kenapa barbershop moden memerlukan sistem POS?",
+ "group": "Teknologi & AI",
+ "format": "J — Before & After",
+ "structure": [
+  "Keadaan sebelum",
+  "Masalah",
+  "Proses perubahan",
+  "Hasil selepas",
+  "Pengajaran"
+ ],
+ "scene_plan": [
+  "hook",
+  "compare",
+  "rows",
+  "tip",
+  "follow"
+ ],
+ "duration_s": [
+  30,
+  90
+ ],
+ "voice": {
+  "desc": "Moden dan dinamik",
+  "stability": 0.45,
+  "style": 0.4
+ },
+ "animation": "Futuristic motion graphics, animasi UI & dashboard",
+ "renderer": "siri-biz",
+ "environments": {
+  "digital-barbershop": {
+   "render": "dashboard svg (style_biz.dashboard_svg)"
+  },
+  "dashboard": {
+   "render": "dashboard svg (style_biz.dashboard_svg)"
+  }
+ },
+ "characters": {
+  "digital-expert": {
+   "name": "The Digital Expert",
+   "role": "Teknologi, POS, automasi, AI",
+   "render": "stickman(pose='point', ink=navy, acc=yellow) + dashboard",
+   "outfit": "hoodie navy, tablet"
+  },
+  "owner": {
+   "name": "The Business Owner",
+   "role": "Pemilik barbershop: pengurusan, pekerja, kewangan",
+   "render": "stickman(ink=navy, acc=yellow, tie=True)",
+   "outfit": "kemeja + tali leher kuning"
+  }
+ },
+ "hook_options": [
+  "Apa yang anda nampak bukan keseluruhan ceritanya.",
+  "Dua kedai yang sama, tetapi hasilnya sangat berbeza.",
+  "Pernah tak anda terfikir…"
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#BarberDigital",
+  "#BisnesBarber"
+ ],
+ "music": "elas-trap-100",
+ "needs_fact_check": false,
+ "sources": [],
+ "status": "Script",
+ "accuracy_rules": [
+  "Hanya fungsi yang benar-benar ada; jaga privasi data pelanggan."
+ ],
+ "spec": "siri/specs.py (topic_id=121, voice=\"teknologi\")",
+ "outputs": {
+  "portrait": "siri/renders/85-kenapa-perlu-pos.mp4",
+  "landscape": "siri/renders/landscape/85-kenapa-perlu-pos-16x9.mp4",
+  "gbp": "siri/renders/gbp/85-kenapa-perlu-pos-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/121-kenapa-barbershop-moden-memerlukan-sistem-pos/85-kenapa-perlu-pos.srt",
+  "caption": "siri/85-kenapa-perlu-pos/CAPTION.md"
+ }
+}

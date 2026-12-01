@@ -1,0 +1,39 @@
+{
+ "hash": "6fc0e4f56701",
+ "text": "<break time=\"0.4s\" /> Pelanggan terjaga, tengok cermin. Eh, dah siap? Kemasnya!",
+ "dur": 3.344,
+ "words": [
+  [
+   "Pelanggan",
+   0.0
+  ],
+  [
+   "terjaga,",
+   0.68
+  ],
+  [
+   "tengok",
+   1.22
+  ],
+  [
+   "cermin.",
+   1.38
+  ],
+  [
+   "Eh",
+   1.98
+  ],
+  [
+   "dah",
+   2.06
+  ],
+  [
+   "siap?",
+   2.18
+  ],
+  [
+   "Kemasnya.",
+   2.78
+  ]
+ ]
+}

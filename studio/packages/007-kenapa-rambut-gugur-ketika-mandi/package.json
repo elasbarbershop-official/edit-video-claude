@@ -1,0 +1,94 @@
+{
+ "content_id": 7,
+ "category": "A — Pendidikan Rambut & Kulit Kepala",
+ "subseries": "Sains Rambut",
+ "title": "Kenapa rambut gugur ketika mandi?",
+ "group": "Pendidikan & fakta menarik",
+ "format": "B — Myth vs Fact",
+ "structure": [
+  "Mitos popular",
+  "Kepercayaan masyarakat",
+  "Fakta sebenar",
+  "Bukti atau mekanisme",
+  "Kesimpulan praktikal"
+ ],
+ "scene_plan": [
+  "hook",
+  "compare",
+  "point",
+  "tip",
+  "cta"
+ ],
+ "duration_s": [
+  30,
+  60
+ ],
+ "voice": {
+  "desc": "Jelas dan informatif",
+  "stability": 0.5,
+  "style": 0.3
+ },
+ "animation": "2D motion graphics, ikon & watak Elas",
+ "renderer": "siri-style2",
+ "environments": {
+  "minimalist-studio": {
+   "render": "navy/cream/yellow theme backgrounds (style2)"
+  },
+  "science-lab": {
+   "render": "theme background + science icons (dna, scalp, dropper)"
+  }
+ },
+ "characters": {
+  "scientist": {
+   "name": "The Scientist",
+   "role": "Sains rambut, kulit kepala, kebersihan",
+   "render": "character(hair='sidepart', shirt='#faf8f2') + ikon dna/scalp/dropper",
+   "outfit": "kot makmal putih"
+  },
+  "customer": {
+   "name": "The Customer",
+   "role": "Pelanggan biasa, pelbagai situasi",
+   "render": "stickman(pose='sit', cape=True) / character(face=...)",
+   "outfit": "kain cape bergaris"
+  }
+ },
+ "hook_options": [
+  "Tahukah anda…",
+  "Jangan buat kesilapan ini…",
+  "Ramai orang tidak tahu perkara ini…"
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#IlmuBarber",
+  "#PenjagaanRambut",
+  "#SainsRambut",
+  "#DuniaBarber"
+ ],
+ "music": "elas-lofi-90",
+ "needs_fact_check": true,
+ "sources": [
+  {
+   "url": "https://www.aad.org/hair-shedding",
+   "note": "AAD: normal gugur 50–100 helai sehari; telogen effluvium bila berlebihan",
+   "added": "2026-12-01"
+  },
+  {
+   "url": "https://health.clevelandclinic.org/how-much-hair-is-normal-to-lose-in-the-shower/",
+   "note": "Cleveland Clinic: rambut gugur di bilik mandi",
+   "added": "2026-12-01"
+  }
+ ],
+ "status": "Script",
+ "accuracy_rules": [
+  "Sumber dermatologi/kajian; tiada diagnosis atau dakwaan penyembuhan; cadangkan jumpa profesional."
+ ],
+ "spec": "siri/specs.py (topic_id=7, voice=\"pendidikan\")",
+ "outputs": {
+  "portrait": "siri/renders/82-rambut-gugur-mandi.mp4",
+  "landscape": "siri/renders/landscape/82-rambut-gugur-mandi-16x9.mp4",
+  "gbp": "siri/renders/gbp/82-rambut-gugur-mandi-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/007-kenapa-rambut-gugur-ketika-mandi/82-rambut-gugur-mandi.srt",
+  "caption": "siri/82-rambut-gugur-mandi/CAPTION.md"
+ }
+}

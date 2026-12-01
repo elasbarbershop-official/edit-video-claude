@@ -1,0 +1,94 @@
+{
+ "content_id": 93,
+ "category": "J — Kebersihan & Keselamatan Barbershop",
+ "subseries": "Barber Bersih, Pelanggan Selamat",
+ "title": "Perbezaan antara membersihkan, membasmi kuman dan mensterilkan peralatan.",
+ "group": "Pendidikan & fakta menarik",
+ "format": "F — Comparison",
+ "structure": [
+  "Dua pilihan",
+  "Perbandingan visual",
+  "Kelebihan & kekurangan",
+  "Situasi penggunaan",
+  "Cadangan ikut keperluan"
+ ],
+ "scene_plan": [
+  "hook",
+  "compare",
+  "rows",
+  "tip",
+  "cta"
+ ],
+ "duration_s": [
+  30,
+  60
+ ],
+ "voice": {
+  "desc": "Jelas dan informatif",
+  "stability": 0.5,
+  "style": 0.3
+ },
+ "animation": "Scientific explainer, infografik & demonstrasi animasi",
+ "renderer": "siri-style2",
+ "environments": {
+  "premium-barbershop": {
+   "render": "shop scene (siri/tools/style_biz.s_shop)"
+  },
+  "science-lab": {
+   "render": "theme background + science icons (dna, scalp, dropper)"
+  }
+ },
+ "characters": {
+  "scientist": {
+   "name": "The Scientist",
+   "role": "Sains rambut, kulit kepala, kebersihan",
+   "render": "character(hair='sidepart', shirt='#faf8f2') + ikon dna/scalp/dropper",
+   "outfit": "kot makmal putih"
+  },
+  "barber": {
+   "name": "The Barber",
+   "role": "Barber profesional berpengalaman, berdisiplin",
+   "render": "stickman(ink=navy, acc=yellow, prop='clipper') / character(hair='crop', shirt='#1c2d55')",
+   "outfit": "apron kuning, baju navy"
+  }
+ },
+ "hook_options": [
+  "Nampak mudah, tetapi sebenarnya…",
+  "Kalau anda seorang barber, anda perlu tahu perkara ini.",
+  "Dua kedai yang sama, tetapi hasilnya sangat berbeza."
+ ],
+ "hashtags": [
+  "#ElasBarbershop",
+  "#DiSebalikKerusiBarber",
+  "#IlmuBarber",
+  "#PenjagaanRambut",
+  "#SainsRambut",
+  "#DuniaBarber"
+ ],
+ "music": "elas-lofi-90",
+ "needs_fact_check": true,
+ "sources": [
+  {
+   "url": "https://www.cdc.gov/infectioncontrol/guidelines/disinfection/introduction.html",
+   "note": "CDC: definisi pembersihan, pembasmian kuman (bukan spora) dan pensterilan (semua mikroorganisma termasuk spora)",
+   "added": "2026-12-01"
+  },
+  {
+   "url": "https://www.cdc.gov/hygiene/cleaning-disinfecting/index.html",
+   "note": "CDC: bersihkan dahulu sebelum basmi kuman",
+   "added": "2026-12-01"
+  }
+ ],
+ "status": "Script",
+ "accuracy_rules": [
+  "Sumber dermatologi/kajian; tiada diagnosis atau dakwaan penyembuhan; cadangkan jumpa profesional."
+ ],
+ "spec": "siri/specs.py (topic_id=93, voice=\"pendidikan\")",
+ "outputs": {
+  "portrait": "siri/renders/80-bersih-basmi-steril.mp4",
+  "landscape": "siri/renders/landscape/80-bersih-basmi-steril-16x9.mp4",
+  "gbp": "siri/renders/gbp/80-bersih-basmi-steril-30s.mp4",
+  "srt": "/home/user/edit-video-claude/studio/packages/093-perbezaan-antara-membersihkan-membasmi-kuman-dan/80-bersih-basmi-steril.srt",
+  "caption": "siri/80-bersih-basmi-steril/CAPTION.md"
+ }
+}

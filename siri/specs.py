@@ -1603,3 +1603,429 @@ Pernah bawa gambar artis ke barber? Komen "KOREA" ✂️
 #DramaBarbershop #DiSebalikKerusiBarber #ElasBarbershop #barberlife
 """),
 ]
+
+# ---------------------------------------------------------------- Studio v2 batch 3 (13-19 Feb 2027: topics 93, 141, 7, 40, 162, 121, 152)
+Q_ = "LELAKI BERKUALITI"
+VIDEOS += [
+ V("80-bersih-basmi-steril", J_, 93, ["#kebersihan", "#barbershop", "#IlmuBarber", "#DiSebalikKerusiBarber"], [
+   hook("Bersih, basmi kuman, dan steril. Sama ke?", ["BERSIH, BASMI", "KUMAN, STERIL:", "SAMA KE?"], [2], "spray", "Ramai yang keliru"),
+   rows("Menurut CDC Amerika Syarikat, membersihkan bermaksud membuang kotoran dan sebahagian kuman, biasanya dengan sabun dan air. Membasmi kuman menggunakan bahan kimia untuk membunuh kebanyakan kuman. Mensterilkan pula memusnahkan semua mikroorganisma, termasuk spora bakteria.",
+        "Tiga tahap kebersihan", [
+            dict(icon="broom", label="BERSIHKAN", desc="Buang kotoran & sebahagian kuman.", cue="membersihkan"),
+            dict(icon="spray", label="BASMI KUMAN", desc="Bunuh kebanyakan kuman.", cue="membasmi"),
+            dict(icon="check", label="STERILKAN", desc="Musnahkan semua, termasuk spora.", cue="mensterilkan")]),
+   point("Langkah pertama tetap membersihkan. Kotoran yang tertinggal boleh menghalang bahan pembasmi kuman daripada berfungsi.",
+         ["BERSIHKAN", "DULU"], "Kotoran halang pembasmi kuman", "broom", "pertama"),
+   point("Di barbershop, sikat dan bilah dibersihkan, kemudian dibasmi kuman. Pisau cukur pakai buang pula ditukar untuk setiap pelanggan.",
+         ["DI", "BARBERSHOP"], "Bersih, basmi kuman, pisau baru", "comb", "sikat"),
+   tts(tip("Ingat, bersih belum tentu bebas kuman. Tanya barber anda bagaimana peralatan dijaga.",
+           ["BERSIH ≠", "BEBAS KUMAN"], "Tanya cara alat dijaga", "check", "ingat"),
+       "Ingat, <break time=\"0.4s\" /> bersih belum tentu bebas kuman. Tanya barber anda bagaimana peralatan dijaga."),
+   cta("Barber anda basmi kuman alat? Komen KUMAN.", ["Barber anda", "basmi kuman alat?"], "KUMAN", "Kongsi pengalaman!"),
+ ], voice="pendidikan", caption="""# Caption — 80-bersih-basmi-steril (Barber Bersih, Pelanggan Selamat · #93)
+
+## TikTok
+
+Bersih, basmi kuman, steril… sama ke? 🤔
+Tengok sampai habis 👇
+Barber anda basmi kuman alat? Komen "KUMAN" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan #IlmuBarber #fyp #barbershopmalaysia
+
+## Instagram
+
+Bersih, basmi kuman dan steril: apa bezanya? 👇
+
+✂️ Bersihkan: buang kotoran & sebahagian kuman (sabun & air)
+✨ Basmi kuman: bahan kimia bunuh kebanyakan kuman
+⏳ Sterilkan: musnahkan semua mikroorganisma, termasuk spora bakteria
+💡 Bersihkan DULU, sebab kotoran boleh halang pembasmi kuman daripada berfungsi
+
+Bersih belum tentu bebas kuman. Save & share. Komen "KUMAN" 📩
+
+Sumber: CDC (cdc.gov), Guideline for Disinfection and Sterilization.
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan #IlmuBarber #PenjagaanRambut #barbershopmalaysia #barbermalaysia #DuniaBarber #reelsmalaysia #tipsrambut
+
+## Facebook
+
+Ramai sangka "bersih" bermaksud bebas kuman. Sebenarnya ada tiga tahap: membersihkan (buang kotoran dan sebahagian kuman), membasmi kuman (bunuh kebanyakan kuman dengan bahan kimia), dan mensterilkan (musnahkan semua mikroorganisma termasuk spora), menurut CDC.
+
+Di barbershop, sikat dan bilah perlu dibersihkan dahulu, kemudian dibasmi kuman, dan pisau cukur pakai buang ditukar untuk setiap pelanggan. Anda pernah tanya barber anda bagaimana alat dijaga? Kongsi di komen 👇
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan
+
+## YouTube Shorts
+
+Tajuk: Bersih vs Basmi Kuman vs Steril: Apa Bezanya? | Kebersihan Barbershop
+Penerangan: Tiga tahap kebersihan peralatan menurut CDC, dan apa maksudnya di barbershop. Sumber: CDC. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: kebersihan barbershop, basmi kuman, steril, barber Malaysia
+
+## Threads
+
+Bersih, basmi kuman, steril… sama ke? 🤔
+Tengok sampai habis 👇
+Barber anda basmi kuman alat? Komen "KUMAN" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #kebersihan #IlmuBarber
+"""),
+ V("81-gunting-pertama", O_, 141, ["#kisah", "#motivasi", "#barberlife", "#DiSebalikKerusiBarber"], [
+   dict(t="shop", vo="Ini kisah rekaan. Amir, lapan belas tahun, tidak tahu arah selepas tamat sekolah.",
+        lines=["KISAH REKAAN:", "GUNTING", "PERTAMA"], hl=[2]),
+   point("Suatu hari, seorang barber di kedai kampungnya menawarkan dia belajar. Mula-mula, menyapu lantai dan memerhati.",
+         ["MULA", "DARI BAWAH"], "Sapu lantai & perhati", "broom", "menyapu"),
+   point("Berbulan-bulan dia berlatih, sehingga dibenarkan memegang gunting buat kali pertama.",
+         ["GUNTING", "PERTAMA"], "Hasil latihan berbulan-bulan", "scissors", "gunting"),
+   tts(point("Tangannya menggigil. Potongan pertamanya tidak sempurna. Tetapi pelanggan itu tersenyum, dan berkata, terima kasih.",
+             ["TIDAK", "SEMPURNA"], "Tapi ada yang menghargai", "thumb", "menggigil"),
+       "Tangannya menggigil. Potongan pertamanya tidak sempurna. <break time=\"0.5s\" /> Tetapi pelanggan itu tersenyum, dan berkata, terima kasih."),
+   tip("Setiap kemahiran besar bermula dengan langkah kecil yang tidak sempurna. Jangan takut untuk bermula.",
+       ["JANGAN TAKUT", "BERMULA"], "Langkah kecil, kemahiran besar", "sprout", "bermula"),
+   follow("Ikuti kami untuk lebih banyak cerita di sebalik kerusi barber.", ["Ikuti kami untuk", "cerita di sebalik", "kerusi barber"], "Lebih daripada sekadar gunting rambut"),
+ ], voice="emosi", handle="@elasbarbershop.official", tagline="Lebih daripada sekadar gunting rambut.", caption="""# Caption — 81-gunting-pertama (Kisah Di Sebalik Gunting · #141)
+
+## TikTok
+
+Gunting pertama yang mengubah hidup seorang pemuda ✂️🥲
+Tengok sampai habis 👇
+Tag kawan yang sedang mula sesuatu yang baru
+
+#DiSebalikKerusiBarber #ElasBarbershop #motivasi #barberlife #fyp #kisahinspirasi
+
+## Instagram
+
+Gunting pertama yang mengubah kehidupan seorang pemuda 👇
+(Kisah rekaan.)
+
+✂️ Amir, 18 tahun, tak tahu arah selepas sekolah
+✨ Mula dari bawah: sapu lantai & perhati
+⏳ Berbulan-bulan berlatih sebelum pegang gunting buat kali pertama
+💡 Potongan pertama tak sempurna, tapi pelanggan tersenyum & ucap terima kasih
+
+Setiap kemahiran besar bermula dengan langkah kecil yang tak sempurna. Jangan takut bermula 🌱
+
+Save & share pada yang perlukan semangat.
+
+#DiSebalikKerusiBarber #ElasBarbershop #motivasi #barberlife #kisahinspirasi #BarberMalaysia #TVETMalaysia #kemahiran #DuniaBarber #reelsmalaysia
+
+## Facebook
+
+Ini kisah rekaan tentang Amir, 18 tahun, yang tak tahu arah selepas tamat sekolah. Seorang barber di kampungnya menawarkan dia belajar: mula-mula menyapu lantai dan memerhati. Berbulan-bulan berlatih, akhirnya dia pegang gunting buat kali pertama. Tangannya menggigil, potongannya tak sempurna, tapi pelanggan itu tersenyum dan berkata, "Terima kasih."
+
+Setiap kemahiran besar bermula dengan langkah kecil yang tak sempurna. Apa "gunting pertama" dalam hidup anda? Kongsi di komen 👇
+
+#DiSebalikKerusiBarber #ElasBarbershop #motivasi
+
+## YouTube Shorts
+
+Tajuk: Gunting Pertama Yang Mengubah Hidup Seorang Pemuda | Kisah Rekaan
+Penerangan: Kisah rekaan tentang seorang pemuda yang belajar menjadi barber dari bawah. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: kisah barber, motivasi, kemahiran, kisah rekaan
+
+## Threads
+
+Gunting pertama yang mengubah hidup seorang pemuda ✂️🥲
+Tengok sampai habis 👇
+Tag kawan yang sedang mula sesuatu yang baru
+
+#DiSebalikKerusiBarber #ElasBarbershop #motivasi #barberlife
+"""),
+ V("82-rambut-gugur-mandi", A_, 7, ["#rambutgugur", "#penjagaanrambut", "#SainsRambut", "#DiSebalikKerusiBarber"], [
+   hook("Rambut gugur masa mandi. Perlu risau?", ["RAMBUT GUGUR", "MASA", "MANDI?"], [2], "hairfall", "Perlu risau?"),
+   point("Ramai yang terkejut melihat rambut di lantai bilik mandi. Hakikatnya, menurut Akademi Dermatologi Amerika, gugur antara lima puluh hingga seratus helai sehari adalah normal.",
+         ["50–100", "HELAI SEHARI"], "Normal, menurut AAD", "hairfall", "hakikatnya"),
+   point("Rambut yang sudah longgar dalam fasa rehat mudah tertanggal ketika dicuci dan disikat. Sebab itu ia terkumpul di bilik mandi.",
+         ["SUDAH", "LONGGAR"], "Tertanggal semasa dicuci", "shower", "longgar"),
+   point("Tetapi jika rambut gugur jauh lebih banyak daripada biasa untuk tempoh yang lama, ia mungkin keguguran berlebihan.",
+         ["LEBIH", "DARIPADA BIASA?"], "Perhati perubahan berpanjangan", "stress", "jauh"),
+   tip("Jika anda risau, jumpa doktor kulit untuk pemeriksaan. Jangan teka sendiri.",
+       ["JUMPA", "DOKTOR KULIT"], "Untuk pemeriksaan", "check", "doktor"),
+   cta("Rambut anda banyak gugur masa mandi? Komen GUGUR.", ["Banyak gugur", "masa mandi?"], "GUGUR", "Kongsi pengalaman!"),
+ ], voice="pendidikan", caption="""# Caption — 82-rambut-gugur-mandi (Sains Rambut · #7)
+
+## TikTok
+
+Rambut gugur masa mandi… perlu risau? 😰
+Tengok sampai habis 👇
+Banyak gugur masa mandi? Komen "GUGUR" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #rambutgugur #SainsRambut #fyp #tipsrambut
+
+## Instagram
+
+Kenapa rambut gugur masa mandi? Perlu risau? 👇
+
+✂️ Gugur 50–100 helai sehari adalah normal (American Academy of Dermatology)
+✨ Rambut yang sudah longgar (fasa rehat) mudah tertanggal ketika dicuci & disikat
+⏳ Gugur jauh lebih banyak daripada biasa untuk tempoh lama? Mungkin keguguran berlebihan
+💡 Risau? Jumpa doktor kulit untuk pemeriksaan, jangan teka sendiri
+
+Save & share. Komen "GUGUR" 📩
+
+Sumber: American Academy of Dermatology (aad.org/hair-shedding).
+
+#DiSebalikKerusiBarber #ElasBarbershop #rambutgugur #SainsRambut #PenjagaanRambut #rambutlelaki #hairtipsmalaysia #kulitkepala #lelakimalaysia #reelsmalaysia
+
+## Facebook
+
+Pernah terkejut tengok banyak rambut di lantai bilik mandi? Menurut American Academy of Dermatology, gugur antara 50 hingga 100 helai sehari adalah normal. Rambut yang sudah longgar dalam fasa rehat mudah tertanggal ketika dicuci dan disikat, sebab itu ia terkumpul di bilik mandi.
+
+Tapi kalau rambut gugur jauh lebih banyak daripada biasa untuk tempoh yang lama, jumpa doktor kulit untuk pemeriksaan. Anda pernah risau pasal ni? Kongsi di komen 👇
+
+#DiSebalikKerusiBarber #ElasBarbershop #rambutgugur
+
+## YouTube Shorts
+
+Tajuk: Kenapa Rambut Gugur Masa Mandi? | Sains Rambut
+Penerangan: Berapa helai rambut gugur sehari yang normal, kenapa ia terkumpul di bilik mandi, dan bila perlu jumpa doktor. Sumber: American Academy of Dermatology. Bukan nasihat perubatan. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: rambut gugur, gugur masa mandi, penjagaan rambut, sains rambut
+
+## Threads
+
+Rambut gugur masa mandi… perlu risau? 😰
+Tengok sampai habis 👇
+Banyak gugur masa mandi? Komen "GUGUR" ✂️
+
+#DiSebalikKerusiBarber #ElasBarbershop #rambutgugur #SainsRambut
+"""),
+ V("83-barber-jadi-usahawan", D_, 40, ["#bisnesbarber", "#usahawanmalaysia", "#barberlife", "#DiSebalikKerusiBarber"], [
+   dict(t="shop", vo="Ramai barber mahir menggunting. Tetapi untuk menjadi usahawan, ada kemahiran lain yang perlu dibina.",
+        lines=["DARI BARBER", "KE USAHAWAN"], hl=[1]),
+   rows("Pertama, kewangan. Faham kos, untung dan aliran tunai. Kedua, pasukan. Latih dan urus barber lain. Ketiga, jenama. Bina servis yang konsisten, dan hadir di media sosial.",
+        "Kemahiran yang perlu dibina", [
+            dict(icon="coin", label="KEWANGAN", desc="Faham kos, untung & aliran tunai.", cue="kewangan"),
+            dict(icon="person", label="PASUKAN", desc="Latih & urus barber lain.", cue="pasukan"),
+            dict(icon="star", label="JENAMA", desc="Servis konsisten & media sosial.", cue="jenama")]),
+   point("Mula kecil. Simpan rekod jualan sejak hari pertama, dan asingkan duit perniagaan daripada duit peribadi.",
+         ["MULA", "KECIL"], "Rekod jualan sejak hari pertama", "book", "kecil"),
+   point("Terus belajar. Kursus kemahiran, pengurusan dan kewangan membuka peluang yang lebih besar.",
+         ["TERUS", "BELAJAR"], "Kemahiran + pengurusan", "trophy", "belajar"),
+   tts(tip("Tiada jalan pintas. Kejayaan dibina dengan disiplin, sedikit demi sedikit.",
+           ["TIADA JALAN", "PINTAS"], "Disiplin, sedikit demi sedikit", "clock", "pintas"),
+       "Tiada jalan pintas. <break time=\"0.5s\" /> Kejayaan dibina dengan disiplin, sedikit demi sedikit."),
+   cta("Anda barber yang nak buka kedai sendiri? Komen USAHAWAN.", ["Nak buka", "kedai sendiri?"], "USAHAWAN", "Kami sokong!"),
+ ], voice="perniagaan", caption="""# Caption — 83-barber-jadi-usahawan (Bisnes Di Sebalik Gunting · #40)
+
+## TikTok
+
+Dari barber ke usahawan: apa yang perlu dibina? ✂️💼
+Tengok sampai habis 👇
+Nak buka kedai sendiri? Komen "USAHAWAN"
+
+#BisnesBarber #UsahawanMalaysia #DiSebalikKerusiBarber #ElasBarbershop #fyp #barberlife
+
+## Instagram
+
+Bagaimana seorang barber boleh jadi usahawan? 👇
+
+✂️ Kewangan: faham kos, untung & aliran tunai
+✨ Pasukan: latih & urus barber lain
+⏳ Jenama: servis konsisten & hadir di media sosial
+💡 Mula kecil: rekod jualan sejak hari pertama, asingkan duit bisnes & peribadi, terus belajar
+
+Tiada jalan pintas, kejayaan dibina dengan disiplin sedikit demi sedikit.
+
+Save & share pada barber yang ada impian. Komen "USAHAWAN" atau DM kami 📩
+
+#BisnesBarber #UsahawanMalaysia #DiSebalikKerusiBarber #ElasBarbershop #barbermalaysia #barbershopmalaysia #usahawanmuda #bisneskecil #barberlife #reelsmalaysia
+
+## Facebook
+
+Ramai barber sangat mahir menggunting, tapi menjadi usahawan perlukan kemahiran lain: kewangan (faham kos, untung dan aliran tunai), pasukan (latih dan urus barber lain) dan jenama (servis konsisten dan hadir di media sosial).
+
+Mula kecil, simpan rekod jualan sejak hari pertama, asingkan duit bisnes daripada duit peribadi, dan terus belajar. Tiada jalan pintas. Barber di luar sana, apa impian anda? Kongsi di komen 👇
+
+#BisnesBarber #UsahawanMalaysia #ElasBarbershop
+
+## YouTube Shorts
+
+Tajuk: Dari Barber Ke Usahawan: Apa Yang Perlu Dibina? | Bisnes Barber
+Penerangan: Tiga kemahiran (kewangan, pasukan, jenama) dan langkah awal untuk barber yang mahu menjadi usahawan. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: barber usahawan, bisnes barber, buka kedai gunting, usahawan Malaysia
+
+## Threads
+
+Dari barber ke usahawan: apa yang perlu dibina? ✂️💼
+Tengok sampai habis 👇
+Nak buka kedai sendiri? Komen "USAHAWAN"
+
+#BisnesBarber #UsahawanMalaysia #DiSebalikKerusiBarber #ElasBarbershop
+"""),
+ V("84-nampak-mahal", Q_, 162, ["#gayalelaki", "#penampilan", "#grooming", "#DiSebalikKerusiBarber"], [
+   hook("Nampak mahal, dan pakai mahal. Apa bezanya?", ["NAMPAK MAHAL", "VS", "PAKAI MAHAL"], [2], "confident", "Ini bezanya"),
+   compare("Berpakaian mahal bermaksud memakai jenama besar dengan harga tinggi, tetapi tidak semestinya sesuai dengan badan. Nampak mahal pula datang daripada pakaian yang muat dan kemas, serta rambut dan janggut yang terjaga.",
+           dict(label="PAKAI MAHAL", icon="tag", items=[["-", "Jenama besar, harga tinggi"], ["-", "Tak semestinya muat"]], cue="berpakaian"),
+           dict(label="NAMPAK MAHAL", icon="star", items=[["+", "Pakaian muat & kemas"], ["+", "Rambut & janggut terjaga"]], cue="nampak")),
+   rows("Rahsianya pada perkara kecil. Potongan rambut yang rapi dan berkala, kasut yang bersih, dan wangian yang tidak berlebihan.",
+        "Rahsia nampak mahal", [
+            dict(icon="cut-crop", label="POTONGAN RAPI", desc="Gunting secara berkala.", cue="potongan"),
+            dict(icon="check", label="KASUT BERSIH", desc="Dilap & dijaga.", cue="kasut"),
+            dict(icon="drop", label="WANGIAN RINGAN", desc="Tidak berlebihan.", cue="wangian")]),
+   tts(tip("Nampak mahal bukan soal harga, tetapi soal penjagaan.",
+           ["BUKAN HARGA,", "PENJAGAAN"], "Perkara kecil, kesan besar", "confident", "penjagaan"),
+       "Nampak mahal bukan soal harga, <break time=\"0.5s\" /> tetapi soal penjagaan."),
+   cta("Setuju? Komen KEMAS.", ["Anda setuju?", "Nampak mahal = jaga"], "KEMAS", "Kongsi tips anda!"),
+ ], voice="motivasi", caption="""# Caption — 84-nampak-mahal (Lelaki Berkualiti · #162)
+
+## TikTok
+
+Nampak mahal vs pakai mahal: apa bezanya? 👔✨
+Tengok sampai habis 👇
+Setuju? Komen "KEMAS" ✂️
+
+#GayaLelaki #DiSebalikKerusiBarber #ElasBarbershop #grooming #fyp #lelakimalaysia
+
+## Instagram
+
+Nampak mahal ≠ pakai mahal 👇
+
+✂️ Pakai mahal: jenama besar, harga tinggi, tapi tak semestinya muat badan
+✨ Nampak mahal: pakaian muat & kemas, rambut & janggut terjaga
+⏳ Rahsianya pada perkara kecil: potongan rambut rapi & berkala, kasut bersih, wangian tak berlebihan
+💡 Nampak mahal bukan soal harga, tapi soal penjagaan
+
+Save & share pada kawan. Komen "KEMAS" 📩
+
+#GayaLelaki #DiSebalikKerusiBarber #ElasBarbershop #grooming #penampilan #menstyle #lelakimalaysia #rambutlelaki #barbermalaysia #reelsmalaysia
+
+## Facebook
+
+Ada orang pakai jenama mahal tapi nampak biasa. Ada pula yang pakai baju biasa tapi nampak sangat kemas dan "mahal". Bezanya?
+
+Pakaian yang muat dan kemas, rambut dan janggut yang terjaga, kasut yang bersih dan wangian yang tidak berlebihan. Nampak mahal bukan soal harga, tetapi soal penjagaan. Apa satu tabiat kecil yang buat anda nampak lebih kemas? Kongsi di komen 👇
+
+#GayaLelaki #DiSebalikKerusiBarber #ElasBarbershop
+
+## YouTube Shorts
+
+Tajuk: Nampak Mahal vs Pakai Mahal: Apa Bezanya? | Lelaki Berkualiti
+Penerangan: Kenapa penampilan "mahal" datang daripada penjagaan, bukan harga: pakaian yang muat, potongan rambut berkala, kasut bersih dan wangian ringan. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: gaya lelaki, penampilan lelaki, grooming, nampak kemas
+
+## Threads
+
+Nampak mahal vs pakai mahal: apa bezanya? 👔✨
+Tengok sampai habis 👇
+Setuju? Komen "KEMAS" ✂️
+
+#GayaLelaki #DiSebalikKerusiBarber #ElasBarbershop #grooming
+"""),
+ V("85-kenapa-perlu-pos", M_, 121, ["#BarberDigital", "#sistemPOS", "#bisnesbarber", "#DiSebalikKerusiBarber"], [
+   hook("Kenapa barbershop moden memerlukan sistem POS?", ["BARBERSHOP", "PERLU", "SISTEM POS?"], [2], "bolt", "Sebelum vs selepas"),
+   compare("Tanpa sistem POS, jualan ditulis tangan, dan sukar mengira komisen barber serta baki stok. Dengan sistem POS, setiap jualan direkod, dan laporan boleh dilihat setiap hari.",
+           dict(label="TANPA POS", icon="book", items=[["-", "Jualan ditulis tangan"], ["-", "Sukar kira komisen & stok"]], cue="tanpa"),
+           dict(label="DENGAN POS", icon="check", items=[["+", "Setiap jualan direkod"], ["+", "Laporan setiap hari"]], cue="dengan")),
+   rows("Ia membantu mengira komisen setiap barber, memantau stok produk, dan mengenali pelanggan tetap.",
+        "Apa yang sistem POS bantu", [
+            dict(icon="coin", label="KOMISEN", desc="Kira komisen setiap barber.", cue="komisen"),
+            dict(icon="jar", label="STOK PRODUK", desc="Pantau produk yang dijual.", cue="stok"),
+            dict(icon="person", label="PELANGGAN TETAP", desc="Kenal pelanggan setia.", cue="pelanggan")]),
+   point("Rekod yang jelas juga memudahkan pemilik membuat keputusan berdasarkan data, bukan meneka.",
+         ["KEPUTUSAN", "IKUT DATA"], "Bukan meneka", "tag", "keputusan"),
+   tip("Pilih sistem yang mudah digunakan oleh barber, dan pastikan data pelanggan dijaga dengan selamat.",
+       ["MUDAH &", "SELAMAT"], "Jaga privasi data pelanggan", "bolt", "mudah"),
+   cta("Kedai anda dah guna sistem POS? Komen POS.", ["Kedai anda dah", "guna POS?"], "POS", "Kongsi pengalaman!"),
+ ], voice="teknologi", caption="""# Caption — 85-kenapa-perlu-pos (Barber Digital · #121)
+
+## TikTok
+
+Barbershop masih tulis jualan dalam buku? 📒➡️💻
+Tengok sampai habis 👇
+Kedai anda dah guna POS? Komen "POS" ✂️
+
+#BarberDigital #BisnesBarber #DiSebalikKerusiBarber #ElasBarbershop #fyp #barbershopmalaysia
+
+## Instagram
+
+Kenapa barbershop moden perlukan sistem POS? 👇
+
+✂️ Tanpa POS: jualan ditulis tangan, sukar kira komisen & stok
+✨ Dengan POS: setiap jualan direkod, laporan boleh dilihat setiap hari
+⏳ Bantu kira komisen barber, pantau stok produk & kenal pelanggan tetap
+💡 Keputusan ikut data, bukan meneka. Pilih sistem yang mudah & jaga data pelanggan dengan selamat
+
+Save & share pada rakan pemilik kedai. Komen "POS" 📩
+
+#BarberDigital #BisnesBarber #DiSebalikKerusiBarber #ElasBarbershop #sistemPOS #UsahawanMalaysia #barbershopmalaysia #barbermalaysia #bisneskecil #reelsmalaysia
+
+## Facebook
+
+Masih ada barbershop yang catat jualan dalam buku, kira komisen barber dengan kalkulator dan semak stok produk secara manual. Sistem POS boleh rekod setiap jualan, bantu kira komisen, pantau stok dan kenal pelanggan tetap, supaya pemilik boleh buat keputusan ikut data, bukan meneka.
+
+Tapi pilih sistem yang mudah digunakan oleh barber, dan pastikan data pelanggan dijaga dengan selamat. Kedai anda guna sistem apa? Kongsi di komen 👇
+
+#BarberDigital #BisnesBarber #ElasBarbershop
+
+## YouTube Shorts
+
+Tajuk: Kenapa Barbershop Moden Perlukan Sistem POS? | Barber Digital
+Penerangan: Beza barbershop tanpa dan dengan sistem POS: rekod jualan, komisen, stok dan pelanggan tetap, serta kepentingan privasi data. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: sistem POS barbershop, bisnes barber, digital barbershop, pengurusan kedai
+
+## Threads
+
+Barbershop masih tulis jualan dalam buku? 📒➡️💻
+Tengok sampai habis 👇
+Kedai anda dah guna POS? Komen "POS" ✂️
+
+#BarberDigital #BisnesBarber #DiSebalikKerusiBarber #ElasBarbershop
+"""),
+ V("86-pelanggan-tertidur", P_, 152, ["#komedi", "#barberlife", "#DramaBarbershop", "#DiSebalikKerusiBarber"], [
+   dict(t="shop", vo="Lima minit selepas duduk, pelanggan mula tersengguk.",
+        lines=["PELANGGAN", "TERTIDUR…"], hl=[1]),
+   point("Kepala ke kiri, barber ikut ke kiri. Kepala ke kanan, barber ikut ke kanan.",
+         ["KIRI…", "KANAN…"], "Barber ikut rentak", "sleep", "kiri"),
+   point("Barber tahan nafas, dan buat garisan paling teliti dalam hidupnya.",
+         ["GARISAN", "PALING TELITI"], "Fokus maksimum", "razor", "garisan"),
+   tts(tip("Pelanggan terjaga, tengok cermin. Eh, dah siap? Kemasnya!",
+           ["“DAH SIAP?", "KEMASNYA!”"], "Pelanggan puas hati", "thumb", "terjaga"),
+       "<break time=\"0.4s\" /> Pelanggan terjaga, tengok cermin. Eh, dah siap? Kemasnya!"),
+   cta("Pernah tertidur masa gunting rambut? Komen TIDUR.", ["Pernah tertidur", "masa gunting?"], "TIDUR", "Kongsi cerita!"),
+ ], voice="komedi", music="trap", caption="""# Caption — 86-pelanggan-tertidur (Drama Barbershop · #152)
+
+## TikTok
+
+Bila pelanggan tertidur masa gunting rambut 😴✂️
+Tengok sampai habis 👇
+Pernah tertidur masa gunting? Komen "TIDUR"
+
+#DramaBarbershop #DiSebalikKerusiBarber #ElasBarbershop #barberlife #fyp #komedi
+
+## Instagram
+
+Bila pelanggan tertidur masa gunting rambut… 😴👇
+
+✂️ Lima minit duduk, mula tersengguk
+✨ Kepala ke kiri, barber ikut ke kiri. Kepala ke kanan, barber ikut ke kanan
+⏳ Barber tahan nafas, buat garisan paling teliti dalam hidupnya
+💡 Pelanggan terjaga: "Eh, dah siap? Kemasnya!"
+
+Tag kawan yang selalu tertidur di kerusi barber 😆
+
+#DramaBarbershop #DiSebalikKerusiBarber #ElasBarbershop #barberlife #komedi #DuniaBarber #barbermalaysia #lelakimalaysia #barbershopmalaysia #reelsmalaysia
+
+## Facebook
+
+Siapa yang selalu tertidur di kerusi barber? 😴
+
+Lima minit duduk, terus tersengguk. Kepala ke kiri, barber ikut ke kiri. Kepala ke kanan, barber ikut ke kanan. Barber tahan nafas buat garisan paling teliti dalam hidupnya… dan bila pelanggan terjaga: "Eh, dah siap? Kemasnya!"
+
+Tag kawan yang selalu tertidur masa gunting rambut 👇
+
+#DramaBarbershop #DiSebalikKerusiBarber #ElasBarbershop
+
+## YouTube Shorts
+
+Tajuk: Bila Pelanggan Tertidur Masa Gunting Rambut 😴 | Drama Barbershop
+Penerangan: Situasi lucu di barbershop: pelanggan tertidur, barber terpaksa ikut rentak. Siri Di Sebalik Kerusi Barber oleh Ela's Barbershop.
+Tag: komedi barbershop, pelanggan tertidur, barber Malaysia, drama barbershop
+
+## Threads
+
+Bila pelanggan tertidur masa gunting rambut 😴✂️
+Tengok sampai habis 👇
+Pernah tertidur masa gunting? Komen "TIDUR"
+
+#DramaBarbershop #DiSebalikKerusiBarber #ElasBarbershop #barberlife
+"""),
+]
