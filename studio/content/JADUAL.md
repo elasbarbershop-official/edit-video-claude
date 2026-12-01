@@ -72,6 +72,14 @@ Belum dijadualkan kerana had: 39 (TikTok, Threads, YT 16:9), 40 dan 41 (semua pl
 - Jumlah: Disember 200/200, Januari 200/200.
 - Tiada siaran: Threads untuk 39–41 serta Google untuk 39–41 dan 51–67.
 
+### Kemas kini 1 Dis 2026: siaran yang tertinggal dimasukkan semula (pemilik sudah langgan pelan berbayar)
+
+35 siaran ditambah, semua PENDING:
+- Threads 20:00 (caption TikTok tanpa #fyp): 1 Dis 21-kedai-penuh-tapi-rugi, 2 Dis 04-gaya-ikut-bentuk-muka, 3 Dis 25-barber-pembedahan,
+  4 Dis 01-air-panas-sejuk, 5 Dis 26-styling-powder, 6 Dis 27-barber-jutawan, 7 Dis 15-potong-sikit-sahaja, 27 Dis 39, 29 Dis 40, 31 Dis 41.
+- Google Business 11:00 (potongan 30 s): 2–6 Dis (04, 25, 01, 26, 27), 27/29/31 Dis (39, 40, 41) dan 15–31 Jan (51–67).
+- Kini setiap video 26 Nov 2026 – 19 Feb 2027 ada siaran di ketujuh-tujuh platform.
+
 ### Kemas kini masa (26 Nov 2026)
 
 Data "best time" Metricool untuk akaun ini: IG kemuncak 10:00, FB 10:00–12:00, YouTube 16:00 (14:00–17:00 tinggi), TikTok 18:00.
