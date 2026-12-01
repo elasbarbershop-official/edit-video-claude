@@ -130,3 +130,17 @@ Waktu biasa (IG 10:00 · Google 11:00 · FB 12:00 · YT 16:9 14:00 · YT Short 1
 | Rab 2027-02-10 | 76 | 77-pelanggan-menghilang | ✓ | ✓ |
 | Kha 2027-02-11 | 130 | 78-robot-ganti-barber | ✓ | ✓ |
 | Jum 2027-02-12 | 151 | 79-gambar-artis-korea | ✓ | ✓ |
+
+## Studio v2: 13–19 Feb 2027 (dijadual 1 Dis 2026 dengan kelulusan pemilik)
+
+Waktu biasa (IG 10:00 · Google 11:00 · FB 12:00 · YT 16:9 14:00 · YT Short 16:00 · TikTok 18:00 · Threads 20:00). 49 siaran PENDING.
+
+| Tarikh | # | Video | 9:16 | 16:9 |
+|---|---|---|---|---|
+| Sab 2027-02-13 | 93 | 80-bersih-basmi-steril | ✓ | ✓ |
+| Aha 2027-02-14 | 141 | 81-gunting-pertama | ✓ | ✓ |
+| Isn 2027-02-15 | 7 | 82-rambut-gugur-mandi | ✓ | ✓ |
+| Sel 2027-02-16 | 40 | 83-barber-jadi-usahawan | ✓ | ✓ |
+| Rab 2027-02-17 | 162 | 84-nampak-mahal | ✓ | ✓ |
+| Kha 2027-02-18 | 121 | 85-kenapa-perlu-pos | ✓ | ✓ |
+| Jum 2027-02-19 | 152 | 86-pelanggan-tertidur | ✓ | ✓ |

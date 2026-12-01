@@ -18,13 +18,13 @@ Nisbah strategi (sasaran → pelan): Pendidikan & fakta menarik 25% → 30.0%, P
 | 2027-02-10 | Rabu | H | Psikologi & gaya hidup | 76 | Kenapa sesetengah pelanggan tidak mengadu tetapi terus menghilang? | Scheduled |
 | 2027-02-11 | Khamis | M | Teknologi & AI | 130 | Adakah robot akan menggantikan barber pada masa hadapan? | Scheduled |
 | 2027-02-12 | Jumaat | P | Komedi & hiburan | 151 | Bila pelanggan tunjuk gambar rambut artis Korea. | Scheduled |
-| 2027-02-13 | Sabtu | J | Pendidikan & fakta menarik | 93 | Perbezaan antara membersihkan, membasmi kuman dan mensterilkan peralatan. | Idea |
-| 2027-02-14 | Ahad | O | Penceritaan & motivasi | 141 | Gunting pertama yang mengubah kehidupan seorang pemuda. | Idea |
-| 2027-02-15 | Isnin | A | Pendidikan & fakta menarik | 7 | Kenapa rambut gugur ketika mandi? | Idea |
-| 2027-02-16 | Selasa | D | Perniagaan & kewangan | 40 | Bagaimana seorang barber boleh menjadi usahawan berjaya? | Idea |
-| 2027-02-17 | Rabu | Q | Psikologi & gaya hidup | 162 | Perbezaan antara nampak mahal dan berpakaian mahal. | Idea |
-| 2027-02-18 | Khamis | M | Teknologi & AI | 121 | Kenapa barbershop moden memerlukan sistem POS? | Idea |
-| 2027-02-19 | Jumaat | P | Komedi & hiburan | 152 | Bila pelanggan tertidur semasa gunting rambut. | Idea |
+| 2027-02-13 | Sabtu | J | Pendidikan & fakta menarik | 93 | Perbezaan antara membersihkan, membasmi kuman dan mensterilkan peralatan. | Scheduled |
+| 2027-02-14 | Ahad | O | Penceritaan & motivasi | 141 | Gunting pertama yang mengubah kehidupan seorang pemuda. | Scheduled |
+| 2027-02-15 | Isnin | A | Pendidikan & fakta menarik | 7 | Kenapa rambut gugur ketika mandi? | Scheduled |
+| 2027-02-16 | Selasa | D | Perniagaan & kewangan | 40 | Bagaimana seorang barber boleh menjadi usahawan berjaya? | Scheduled |
+| 2027-02-17 | Rabu | Q | Psikologi & gaya hidup | 162 | Perbezaan antara nampak mahal dan berpakaian mahal. | Scheduled |
+| 2027-02-18 | Khamis | M | Teknologi & AI | 121 | Kenapa barbershop moden memerlukan sistem POS? | Scheduled |
+| 2027-02-19 | Jumaat | P | Komedi & hiburan | 152 | Bila pelanggan tertidur semasa gunting rambut. | Scheduled |
 | 2027-02-20 | Sabtu | J | Pendidikan & fakta menarik | 94 | Kenapa barber perlu menukar pisau cukur bagi setiap pelanggan? | Idea |
 | 2027-02-21 | Ahad | O | Penceritaan & motivasi | 142 | Seorang ayah yang membesarkan keluarganya dengan menggunting rambut. | Idea |
 | 2027-02-22 | Isnin | I | Pendidikan & fakta menarik | 81 | Bagaimana rambut tumbuh dari dalam kulit kepala? | Idea |
