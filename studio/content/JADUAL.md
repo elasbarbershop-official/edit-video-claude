@@ -80,6 +80,12 @@ Belum dijadualkan kerana had: 39 (TikTok, Threads, YT 16:9), 40 dan 41 (semua pl
 - Google Business 11:00 (potongan 30 s): 2–6 Dis (04, 25, 01, 26, 27), 27/29/31 Dis (39, 40, 41) dan 15–31 Jan (51–67).
 - Kini setiap video 26 Nov 2026 – 19 Feb 2027 ada siaran di ketujuh-tujuh platform.
 
+Semakan pendua (1 Dis 2026, dalam Metricool, setiap tarikh yang disentuh: 1–7 Dis, 27/29/31 Dis, 15–31 Jan, 13–19 Feb):
+- Satu pendua ditemui: Google 27 Dis (39-sikap-barber-pro) sudah ada sejak 26 Nov. Siaran tambahan ditukar ke DRAF
+  (uuid 9104367605938606066) supaya tidak diterbitkan; padam sahaja dalam Metricool Planner.
+- Pembetulan rekod: video 39 memang sudah ada Google; hanya Threads yang tertinggal.
+- Semua tarikh lain: satu siaran bagi setiap video bagi setiap platform.
+
 ### Kemas kini masa (26 Nov 2026)
 
 Data "best time" Metricool untuk akaun ini: IG kemuncak 10:00, FB 10:00–12:00, YouTube 16:00 (14:00–17:00 tinggi), TikTok 18:00.
