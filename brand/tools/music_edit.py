@@ -50,8 +50,8 @@ EDITS = {
         labels=[],
     ),
     "haircut-0812": dict(
-        title="Transformasi: rambut lurus ke fade + tekstur kerinting (hyper)", music="elas-westcoast-90", bpm=90, offset=0.53,
-        source="HAIRCUT 8-12-2026",  # own 62 s bed (owner: not the same music on every video); kick at 0.53 s
+        title="Transformasi: rambut lurus ke fade + tekstur kerinting (hyper)", music="elas-trap-hype-90", bpm=90, offset=2.443,
+        source="HAIRCUT 8-12-2026",  # own 64 s trap bed (owner chose it); offset puts its drop (37.11 s) on the reveal
         grade="eq=contrast=1.1:saturation=1.0,colorbalance=rs=-0.05:gs=-0.01:bs=0.1:rm=-0.02:bm=0.04,unsharp=5:5:0.5",
         credit=(12, 35, "BARBER", "WAN"),  # owner-supplied name, while the barber is on screen (c05, c06, c11, c13)
         titlecard=("ELA'S", "BARBERSHOP", "TRANSFORMASI"),

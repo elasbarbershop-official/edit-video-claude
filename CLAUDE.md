@@ -11,7 +11,7 @@ Elas Barbershop social reels (1080×1920, Malay).
    point so the wipe reveals over it. Never edit the outro inside a project; change the master in
    `brand/elas-outro/` and re-install it everywhere.
 2. **Background music on every video.** Bed tracks are in `brand/music/` (`elas-lofi-90.mp3` default,
-   `elas-trap-100.mp3` energetic, `elas-hiphop-90.mp3` upbeat hip-hop for music-only footage edits, 40 s, not a loop; `elas-westcoast-90.mp3` bouncy West Coast hip-hop, 62 s, kick at 0.53 s). They are 30 s seamless loops: extend to the film length with
+   `elas-trap-100.mp3` energetic, `elas-hiphop-90.mp3` upbeat hip-hop for music-only footage edits, 40 s, not a loop; `elas-trap-hype-90.mp3` energetic trap, 64 s, drop at 37.11 s). They are 30 s seamless loops: extend to the film length with
    ffmpeg `-stream_loop`, put them in the root as `<audio id="music-bed">`, about 0.25 volume under
    voice, raised to about 0.6 over the outro, with a fade-out at the end.
 3. Colours: navy `#091936`, yellow `#FFBA00`, off-white `#FAF8F2`. Font: Montserrat 800/900.
@@ -73,7 +73,8 @@ Elas Barbershop social reels (1080×1920, Malay).
       the beat), plus light whoosh/impact SFX.
     - **Different music on every video (owner, 7 Dec 2026).** Do not reuse the previous footage edit's track: generate a new
       ~62 s instrumental hip-hop bed with ElevenLabs Music at 90 BPM (save it in `brand/music/`, find the kick phase and set
-      `offset`), and note which edit used which track. Used so far: haircut-3011 `elas-hiphop-90`, haircut-0812 `elas-westcoast-90`.
+      `offset`), and note which edit used which track. Owner wants **energetic** beats (hard 808 trap/hype), not bouncy/West Coast; offer 2 samples to choose from. Line the
+      track's drop up with the reveal via `offset`. Used so far: haircut-3011 `elas-hiphop-90`, haircut-0812 `elas-trap-hype-90`.
     - Order the clips as the real process: before → fade/cut → styling → result. Fast cuts (2–4 beats), process clips
       sped up 1.5×, result in 60 fps slow-mo, one zoom-slam reveal.
     - Look (from the owner's reference reels in Drive "reference"): **clear, bright grade with cool blue shadows**
