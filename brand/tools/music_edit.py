@@ -50,68 +50,68 @@ EDITS = {
         labels=[],
     ),
     "haircut-0812": dict(
-        title="Transformasi: rambut lurus ke fade + tekstur kerinting (hyper)", music="elas-trap-hype-90", bpm=90, offset=2.443,
+        title="Transformasi: rambut kerinting ke potongan lurus kemas (hyper)", music="elas-trap-hype-90", bpm=90, offset=2.443,
         source="HAIRCUT 8-12-2026",  # own 64 s trap bed (owner chose it); offset puts its drop (37.11 s) on the reveal
         grade="eq=contrast=1.1:saturation=1.0,colorbalance=rs=-0.05:gs=-0.01:bs=0.1:rm=-0.02:bm=0.04,unsharp=5:5:0.5",
-        credit=(12, 35, "BARBER", "WAN"),  # owner-supplied name, while the barber is on screen (c05, c06, c11, c13)
+        credit=(9, 28, "BARBER", "WAN"),  # owner-supplied name, while the barber is on screen (c11, c13, c05, c06)
         titlecard=("ELA'S", "BARBERSHOP", "TRANSFORMASI"),
-        grid=[("c08", 1.0, 0.45), ("c09", 2.0, 0.45), ("c10", 2.0, 0.45), ("c09", 6.0, 0.45), ("c08", 4.5, 0.45),
-              ("c10", 6.0, 0.45), ("c10", 9.5, 0.45), ("c08", 7.0, 0.45), ("c09", 10.5, 0.45)],
-        # hyper cut: 1-2 beat shots, a transition on every cut; before c01-c04, c12, c14-c16; barber at work c05, c06, c11;
-        # cut done c07; blow-dry c13; curly-textured result c08-c10 (60 fps slow-mo)
+        grid=[("c14", 1.0, 0.45), ("c16", 2.0, 0.42), ("c12", 1.0, 0.42), ("c15", 2.0, 0.42), ("c14", 5.0, 0.45),
+              ("c16", 8.0, 0.42), ("c12", 5.0, 0.42), ("c16", 12.0, 0.42), ("c14", 7.0, 0.45)],
+        # owner-confirmed order: before = curly (c08-c10) -> Barber Wan: clipper (c11), blow-dry (c13), scissors (c05, c06)
+        # -> straight and neat in the cape (c01-c04, c07) -> finished look in uniform, red chair (c12, c14-c16, 60 fps)
         shots=[
-            ("c14", 0.5, 4, 0.42, 0.42, "drift", 1.0, "bwpulse"),   # title card over the "before" (red chair)
-            ("c16", 1.0, 2, 0.38, 0.38, "shake", 1.0, "glitch"),
-            ("c12", 0.5, 1, 0.42, 0.42, "punch", 1.0, ""),
-            ("c01", 0.5, 1, 0.42, 0.42, "shake", 1.0, ""),
-            ("c15", 1.0, 1, 0.42, 0.42, "whipv", 1.0, ""),
-            ("c02", 1.0, 1, 0.45, 0.45, "shake", 1.0, ""),
-            ("c16", 6.0, 2, 0.38, 0.38, "flash", 1.0, ""),
-            ("c03", 0.3, 1, 0.48, 0.48, "spin", 1.0, ""),
-            ("c04", 0.5, 1, 0.48, 0.48, "shake", 1.0, "glitch"),
-            ("c14", 5.0, 1, 0.42, 0.42, "whipv", 1.0, ""),
-            ("c01", 4.5, 1, 0.42, 0.42, "shake", 1.0, ""),
-            ("c12", 5.0, 2, 0.42, 0.42, "punch", 1.0, ""),
-            ("c11", 0.5, 2, 0.35, 0.48, "punch", 1.5, ""),         # Barber Wan at work
-            ("c05", 3.0, 1, 0.35, 0.50, "shake", 1.5, "glitch"),
-            ("c06", 0.5, 1, 0.35, 0.46, "whipv", 1.5, ""),
-            ("c11", 4.5, 1, 0.35, 0.48, "shake", 1.5, ""),
+            ("c09", 1.0, 4, 0.45, 0.45, "drift", 1.0, "bwpulse"),   # title card over the curly "before"
+            ("c08", 0.5, 2, 0.45, 0.45, "shake", 1.0, "glitch"),
+            ("c10", 0.5, 1, 0.45, 0.45, "punch", 1.0, ""),
+            ("c09", 5.0, 1, 0.45, 0.45, "whipv", 1.0, ""),
+            ("c08", 3.0, 1, 0.45, 0.45, "shake", 1.0, ""),
+            ("c10", 4.0, 1, 0.45, 0.45, "spin", 1.0, ""),
+            ("c09", 8.0, 2, 0.45, 0.45, "flash", 1.0, ""),
+            ("c10", 8.0, 1, 0.45, 0.45, "shake", 1.0, "glitch"),
+            ("c08", 6.0, 1, 0.45, 0.45, "punch", 1.0, ""),
+            ("c11", 0.5, 2, 0.35, 0.48, "punch", 1.5, ""),          # Barber Wan: clipper
+            ("c11", 3.5, 1, 0.35, 0.48, "shake", 1.5, "glitch"),
+            ("c11", 6.5, 1, 0.35, 0.48, "whipv", 1.5, ""),
+            ("c11", 9.5, 1, 0.35, 0.48, "shake", 1.5, ""),
+            ("c11", 12.5, 1, 0.35, 0.48, "spin", 1.5, ""),
+            ("c11", 15.5, 2, 0.35, 0.48, "flash", 1.5, ""),
+            ("c13", 2.0, 2, 0.35, 0.48, "whipv", 1.5, ""),          # blow-dry
+            ("c13", 10.0, 1, 0.35, 0.48, "shake", 1.5, "glitch"),
+            ("c13", 18.0, 1, 0.35, 0.48, "spin", 1.5, ""),
+            ("c13", 26.0, 2, 0.35, 0.48, "punch", 1.5, ""),
+            ("c13", 34.0, 1, 0.35, 0.48, "shake", 1.5, ""),
+            ("c13", 42.0, 1, 0.35, 0.48, "whipv", 1.5, ""),
+            ("c05", 3.0, 1, 0.35, 0.50, "shake", 1.5, "glitch"),   # scissors / finishing
+            ("c06", 0.5, 2, 0.35, 0.46, "punch", 1.5, ""),
             ("c05", 7.5, 1, 0.35, 0.50, "spin", 1.5, ""),
-            ("c06", 4.0, 2, 0.35, 0.46, "flash", 1.5, ""),
-            ("c11", 8.5, 1, 0.35, 0.48, "shake", 1.5, "glitch"),
-            ("c05", 10.5, 1, 0.35, 0.50, "shake", 1.5, ""),
-            ("c06", 8.0, 1, 0.35, 0.46, "whipv", 1.5, ""),
-            ("c11", 12.5, 2, 0.35, 0.48, "punch", 1.5, ""),
-            ("c05", 13.5, 1, 0.35, 0.50, "shake", 1.5, ""),
-            ("c06", 11.5, 1, 0.35, 0.46, "spin", 1.5, "glitch"),
-            ("c11", 16.5, 1, 0.35, 0.48, "shake", 1.5, ""),
-            ("c05", 16.5, 2, 0.35, 0.50, "flash", 1.5, ""),
-            ("c06", 15.0, 1, 0.35, 0.46, "shake", 1.5, ""),
-            ("c11", 19.5, 1, 0.35, 0.48, "whipv", 1.5, ""),
-            ("c06", 19.0, 2, 0.35, 0.46, "punch", 1.5, ""),
-            ("c05", 19.0, 1, 0.35, 0.50, "shake", 1.5, "glitch"),
-            ("c07", 0.5, 1, 0.42, 0.42, "flash", 1.0, ""),          # cut done
-            ("c13", 2.0, 2, 0.35, 0.48, "whipv", 1.5, ""),        # blow-dry styling
-            ("c13", 12.0, 1, 0.35, 0.48, "shake", 1.5, "glitch"),
-            ("c13", 22.0, 1, 0.35, 0.48, "spin", 1.5, ""),
-            ("c13", 32.0, 2, 0.35, 0.48, "punch", 1.5, ""),
-            ("c13", 42.0, 1, 0.35, 0.48, "shake", 1.5, ""),
-            ("c07", 5.0, 1, 0.42, 0.42, "shake", 1.0, "glitch"),
-            ("c10", 0.5, 2, 0.45, 0.45, "shake", 1.0, "glitch"),    # tease of the texture
-            ("c08", 0.0, 4, 0.45, 0.45, "reveal", 1.0, ""),         # zoom-slam reveal
-            ("c09", 1.0, 4, 0.45, 0.45, "drift", 0.5, ""),          # 60 fps slow-mo
-            ("c10", 3.0, 1, 0.45, 0.45, "shake", 1.0, ""),
-            ("c08", 4.0, 1, 0.45, 0.45, "whipv", 1.0, ""),
-            ("c09", 6.0, 1, 0.45, 0.45, "shake", 1.0, "glitch"),
-            ("c10", 7.0, 1, 0.45, 0.45, "spin", 1.0, ""),
-            ("c09", 8.5, 2, 0.45, 0.45, "punch", 1.0, ""),
-            ("c10", 9.0, 4, 0.45, 0.45, "drift", 0.5, ""),          # slow-mo
-            ("c08", 6.0, 1, 0.45, 0.45, "shake", 1.0, ""),
-            ("c09", 11.0, 1, 0.45, 0.45, "shake", 1.0, "glitch"),
-            ("c14", 3.0, 1, 0.42, 0.42, "flash", 1.0, ""),   # flash-back to before
-            ("c08", 7.5, 1, 0.45, 0.45, "punch", 1.0, ""),          # ...and after
-            ("GRID", 0, 4, 0.5, 0.5, "flash", 1.0, ""),      # 3x3 of the result
-            ("c08", 2.0, 6, 0.45, 0.45, "drift", 0.5, ""),          # slow-mo; outro wipes over it
+            ("c06", 4.0, 1, 0.35, 0.46, "shake", 1.5, ""),
+            ("c05", 10.5, 2, 0.35, 0.50, "flash", 1.5, ""),
+            ("c06", 8.0, 1, 0.35, 0.46, "whipv", 1.5, "glitch"),
+            ("c05", 14.5, 1, 0.35, 0.50, "shake", 1.5, ""),
+            ("c06", 12.0, 2, 0.35, 0.46, "punch", 1.5, ""),
+            ("c07", 0.5, 1, 0.42, 0.42, "flash", 1.0, ""),          # straight and neat, still in the cape
+            ("c02", 1.0, 1, 0.45, 0.45, "shake", 1.0, ""),
+            ("c01", 0.5, 2, 0.42, 0.42, "punch", 1.0, ""),
+            ("c03", 1.0, 1, 0.48, 0.48, "whipv", 1.0, "glitch"),
+            ("c04", 1.0, 1, 0.48, 0.48, "spin", 1.0, ""),
+            ("c01", 4.5, 1, 0.42, 0.42, "shake", 1.0, ""),
+            ("c02", 4.0, 1, 0.45, 0.45, "shake", 1.0, "glitch"),
+            ("c15", 0.5, 2, 0.42, 0.42, "shake", 1.0, "glitch"),    # tease of the finished look
+            ("c03", 4.5, 1, 0.48, 0.48, "shake", 1.0, ""),
+            ("c14", 0.5, 4, 0.45, 0.45, "reveal", 1.0, ""),         # zoom-slam reveal on the trap drop (34.67 s)
+            ("c16", 1.0, 4, 0.42, 0.42, "drift", 0.5, ""),          # 60 fps slow-mo
+            ("c12", 1.0, 1, 0.42, 0.42, "shake", 1.0, ""),
+            ("c14", 4.0, 1, 0.45, 0.45, "whipv", 1.0, ""),
+            ("c16", 6.0, 1, 0.42, 0.42, "shake", 1.0, "glitch"),
+            ("c15", 3.0, 1, 0.42, 0.42, "spin", 1.0, ""),
+            ("c16", 9.0, 2, 0.42, 0.42, "punch", 1.0, ""),
+            ("c14", 6.0, 4, 0.45, 0.45, "drift", 0.5, ""),          # slow-mo
+            ("c12", 4.0, 1, 0.42, 0.42, "shake", 1.0, ""),
+            ("c16", 13.0, 1, 0.42, 0.42, "shake", 1.0, "glitch"),
+            ("c09", 3.0, 1, 0.45, 0.45, "flash", 1.0, ""),          # flash-back to the curly before
+            ("c14", 8.0, 1, 0.45, 0.45, "punch", 1.0, ""),          # ...and the finished look
+            ("GRID", 0, 4, 0.5, 0.5, "flash", 1.0, ""),      # 3x3 of the finished look
+            ("c16", 14.0, 6, 0.42, 0.42, "drift", 0.5, ""),         # slow-mo; outro wipes over it
         ],
         labels=[],
     ),

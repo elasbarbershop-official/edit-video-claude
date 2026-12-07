@@ -1,26 +1,27 @@
-# Caption: Transformasi rambut lurus ke fade bertekstur (pelanggan sebenar, HAIRCUT 8-12-2026)
+# Caption: Transformasi rambut kerinting ke potongan lurus kemas (pelanggan sebenar, HAIRCUT 8-12-2026)
 
 ## TikTok
 
-Rambut lurus kemas… tengok jadi apa 🔥 ✂️ Barber Wan
+Rambut kerinting mengembang… tengok jadi apa 🔥 ✂️ Barber Wan
 Tengok sampai habis 👇
-Nak gaya macam ni? Komen "TEKSTUR" ✂️
+Nak gaya kemas macam ni? Komen "KEMAS" ✂️
 
-#transformasirambut #fadehaircut #texturedhair #elasbarbershop #fyp #haircutmalaysia
+#transformasirambut #fadehaircut #gayarambut #elasbarbershop #fyp #haircutmalaysia
 
 ## Instagram
 
-Dari rambut lurus yang menutup telinga, ke fade dengan atas penuh tekstur 👇
+Dari rambut kerinting yang mengembang, ke potongan lurus yang kemas 👇
 
-✂️ Sebelum: rambut lurus, panjang paras telinga
-✨ Proses: tepi & belakang di-fade, atas dipotong, kemudian di-blow-dry dan dibentuk
-⏳ Hasil akhir: fade kemas, atas kerinting bertekstur
+✂️ Sebelum: rambut kerinting, mengembang di atas
+✨ Proses: tepi & belakang dipotong dengan clipper, rambut di-blow-dry, kemudian dikemaskan dengan gunting
+⏳ Hasil akhir: rambut lurus, kemas dan terurus
 
-Transformasi penuh oleh Barber Wan di Ela's Barbershop. Nak gaya macam ni? Komen TEKSTUR atau DM kami untuk tempah slot 📩
+Transformasi penuh oleh Barber Wan di Ela's Barbershop. Nak gaya macam ni? Komen KEMAS atau DM kami untuk tempah slot 📩
 
-#transformasirambut #fadehaircut #texturedhair #rambutkerinting #sebelumselepas #gayarambut #haircutmalaysia #barbermalaysia #barbershopmalaysia #potongrambut #reelsmalaysia #elasbarbershop
+#transformasirambut #fadehaircut #rambutkerinting #rambutkemas #sebelumselepas #gayarambut #haircutmalaysia #barbermalaysia #barbershopmalaysia #potongrambut #reelsmalaysia #elasbarbershop
 
 ## Nota
 
 - Pelanggan sebenar, jadi video ini tidak ditanda AI.
-- Kaedah untuk dapatkan tekstur (contohnya perm) tidak disebut kerana tiada dalam footage. Tambah jika pemilik sahkan.
+- Susunan klip disahkan oleh pemilik (7 Dis 2026): kerinting → potong → blow-dry → lurus kemas → hasil akhir (baju seragam).
+- Tiada kaedah rawatan lain (contohnya rebonding) disebut kerana tiada dalam footage. Tambah jika pemilik sahkan.
