@@ -1,6 +1,6 @@
 # Transformasi: rambut lurus ke fade + tekstur kerinting (hyper) (59.8 s)
 
-Edit muzik tanpa suara: elas-hiphop-90 (90 BPM, potong ikut rentak). Satu pelanggan, satu barber. Logo outro bermula pada 55.60 s.
+Edit muzik tanpa suara: elas-westcoast-90 (90 BPM, potong ikut rentak). Satu pelanggan, satu barber. Logo outro bermula pada 55.60 s.
 
 | Masa | Klip | Transisi | Laju |
 |---|---|---|---|

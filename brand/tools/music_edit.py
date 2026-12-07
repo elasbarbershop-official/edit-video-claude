@@ -50,8 +50,8 @@ EDITS = {
         labels=[],
     ),
     "haircut-0812": dict(
-        title="Transformasi: rambut lurus ke fade + tekstur kerinting (hyper)", music="elas-hiphop-90", bpm=90, offset=0.028,
-        source="HAIRCUT 8-12-2026", loop=(2.667, 34.667),  # 40 s track: repeat the groove bars on the beat for a 60 s cut
+        title="Transformasi: rambut lurus ke fade + tekstur kerinting (hyper)", music="elas-westcoast-90", bpm=90, offset=0.53,
+        source="HAIRCUT 8-12-2026",  # own 62 s bed (owner: not the same music on every video); kick at 0.53 s
         grade="eq=contrast=1.1:saturation=1.0,colorbalance=rs=-0.05:gs=-0.01:bs=0.1:rm=-0.02:bm=0.04,unsharp=5:5:0.5",
         credit=(10, 27, "BARBER", "WAN"),  # owner-supplied name, while the barber is on screen (c05, c06)
         titlecard=("ELA'S", "BARBERSHOP", "TRANSFORMASI"),
@@ -357,7 +357,7 @@ def main():
            "-c:a", "libmp3lame", "-b:a", "192k", music)
     else:
         sh("ffmpeg", "-nostdin", "-v", "error", "-y", "-stream_loop", "2", "-i", src,
-           "-t", "60", "-c:a", "libmp3lame", "-b:a", "192k", music)
+           "-t", "66", "-c:a", "libmp3lame", "-b:a", "192k", music)
     shutil.copy(music, f"{land}/assets/music/")
     shots, outro = plan(edit)
     footage60 = sys.argv[sys.argv.index("--footage60") + 1] if "--footage60" in sys.argv else None
