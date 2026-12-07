@@ -13,7 +13,7 @@ Nak gaya macam ni? Komen "TEKSTUR" ✂️
 Dari rambut lurus yang menutup telinga, ke fade dengan atas penuh tekstur 👇
 
 ✂️ Sebelum: rambut lurus, panjang paras telinga
-✨ Proses: tepi & belakang di-fade, atas dipotong dan dibentuk
+✨ Proses: tepi & belakang di-fade, atas dipotong, kemudian di-blow-dry dan dibentuk
 ⏳ Hasil akhir: fade kemas, atas kerinting bertekstur
 
 Transformasi penuh oleh Barber Wan di Ela's Barbershop. Nak gaya macam ni? Komen TEKSTUR atau DM kami untuk tempah slot 📩
