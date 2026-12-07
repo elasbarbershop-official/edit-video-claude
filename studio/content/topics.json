@@ -1125,13 +1125,18 @@
    "subseries": "Rahsia Dunia Barber",
    "style": "documentary",
    "title": "Kenapa tiang barber berwarna merah, putih dan biru?",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "22-tiang-barber",
    "needs_fact_check": true,
    "group": "edu",
    "format": "H",
    "sources": [],
-   "history": [],
+   "history": [
+    {
+     "date": "2026-12-07",
+     "status": "Published"
+    }
+   ],
    "priority": 9
   },
   {
@@ -2245,7 +2250,8 @@
    "group": "edu",
    "format": "F",
    "sources": [],
-   "history": []
+   "history": [],
+   "priority": 19
   },
   {
    "id": 106,
@@ -2424,7 +2430,8 @@
    "group": "biz",
    "format": "C",
    "sources": [],
-   "history": []
+   "history": [],
+   "priority": 20
   },
   {
    "id": 116,
@@ -2439,7 +2446,8 @@
    "group": "biz",
    "format": "C",
    "sources": [],
-   "history": []
+   "history": [],
+   "priority": 16
   },
   {
    "id": 117,
@@ -2454,7 +2462,8 @@
    "group": "biz",
    "format": "F",
    "sources": [],
-   "history": []
+   "history": [],
+   "priority": 18
   },
   {
    "id": 118,
@@ -2571,7 +2580,8 @@
    "group": "tech",
    "format": "F",
    "sources": [],
-   "history": []
+   "history": [],
+   "priority": 22
   },
   {
    "id": 124,
@@ -3144,7 +3154,8 @@
    "group": "fun",
    "format": "E",
    "sources": [],
-   "history": []
+   "history": [],
+   "priority": 17
   },
   {
    "id": 156,
@@ -3189,7 +3200,8 @@
    "group": "fun",
    "format": "E",
    "sources": [],
-   "history": []
+   "history": [],
+   "priority": 21
   },
   {
    "id": 159,
@@ -3442,5 +3454,13 @@
   "Fri": "C",
   "Sat": "F",
   "Sun": "G"
- }
+ },
+ "strategy_log": [
+  {
+   "date": "2026-12-07",
+   "change": "Keutamaan P16–P22 untuk produksi seterusnya (selepas 19 Feb): #116, #155, #117, #105, #115, #158, #123. Nisbah strategi (mix) TIDAK diubah.",
+   "reason": "Laporan 7 Dis: bisnes (#31, 2,895 tontonan) dan komedi barber life (#24, 2,146) paling tinggi; format perbandingan A vs B paling banyak save/share (keratin vs rebonding). Data baru 1 minggu, jadi hanya susunan keutamaan diubah.",
+   "approved_by": "pemilik (7 Dis 2026: \"buat apa yang kamu rasa ok\")"
+  }
+ ]
 }
