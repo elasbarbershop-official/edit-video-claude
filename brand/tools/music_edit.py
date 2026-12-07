@@ -49,6 +49,65 @@ EDITS = {
         ],
         labels=[],
     ),
+    "haircut-0812": dict(
+        title="Transformasi: rambut lurus ke fade + tekstur kerinting (hyper)", music="elas-hiphop-90", bpm=90, offset=0.028,
+        source="HAIRCUT 8-12-2026", loop=(2.667, 34.667),  # 40 s track: repeat the groove bars on the beat for a 60 s cut
+        grade="eq=contrast=1.1:saturation=1.0,colorbalance=rs=-0.05:gs=-0.01:bs=0.1:rm=-0.02:bm=0.04,unsharp=5:5:0.5",
+        credit=(10, 27, "BARBER", "WAN"),  # owner-supplied name, while the barber is on screen (c05, c06)
+        titlecard=("ELA'S", "BARBERSHOP", "TRANSFORMASI"),
+        grid=[("c08", 1.0, 0.45), ("c09", 2.0, 0.45), ("c10", 2.0, 0.45), ("c09", 6.0, 0.45), ("c08", 4.5, 0.45),
+              ("c10", 6.0, 0.45), ("c10", 9.5, 0.45), ("c08", 7.0, 0.45), ("c09", 10.5, 0.45)],
+        # hyper cut: 1-2 beat shots, a transition on every cut; clips c01-c04 before, c05-c06 barber at work, c07 cut done,
+        # c08-c10 curly-textured result (60 fps slow-mo)
+        shots=[
+            ("c02", 0.0, 4, 0.45, 0.45, "drift", 1.0, "bwpulse"),   # title card over the "before"
+            ("c01", 0.5, 2, 0.42, 0.42, "shake", 1.0, "glitch"),
+            ("c03", 0.3, 2, 0.48, 0.48, "punch", 1.0, ""),
+            ("c04", 0.5, 1, 0.48, 0.48, "shake", 1.0, ""),
+            ("c02", 3.0, 1, 0.45, 0.45, "whipv", 1.0, ""),
+            ("c01", 4.5, 2, 0.42, 0.42, "flash", 1.0, ""),
+            ("c04", 3.5, 1, 0.48, 0.48, "shake", 1.0, "glitch"),
+            ("c03", 4.0, 1, 0.48, 0.48, "spin", 1.0, ""),
+            ("c01", 6.5, 2, 0.42, 0.42, "punch", 1.0, ""),
+            ("c02", 5.0, 2, 0.45, 0.45, "shake", 1.0, ""),
+            ("c05", 0.5, 2, 0.35, 0.33, "punch", 1.5, ""),         # Barber Wan at work
+            ("c05", 3.0, 1, 0.35, 0.33, "shake", 1.5, "glitch"),
+            ("c06", 0.5, 2, 0.35, 0.30, "whipv", 1.5, ""),
+            ("c05", 5.5, 1, 0.35, 0.33, "shake", 1.5, ""),
+            ("c06", 3.5, 1, 0.35, 0.30, "spin", 1.5, ""),
+            ("c05", 7.5, 2, 0.35, 0.33, "flash", 1.5, ""),
+            ("c06", 6.0, 1, 0.35, 0.30, "shake", 1.5, "glitch"),
+            ("c06", 8.0, 1, 0.35, 0.30, "shake", 1.5, ""),
+            ("c05", 10.0, 2, 0.35, 0.33, "punch", 1.5, ""),
+            ("c06", 10.5, 2, 0.35, 0.30, "whipv", 1.5, ""),
+            ("c05", 13.0, 1, 0.35, 0.33, "shake", 1.5, ""),
+            ("c05", 14.5, 1, 0.35, 0.33, "spin", 1.5, "glitch"),
+            ("c06", 13.5, 2, 0.35, 0.30, "flash", 1.5, ""),
+            ("c06", 16.0, 1, 0.35, 0.30, "shake", 1.5, ""),
+            ("c05", 16.5, 1, 0.35, 0.33, "shake", 1.5, ""),
+            ("c06", 18.0, 2, 0.35, 0.30, "punch", 1.5, ""),
+            ("c05", 18.5, 1, 0.35, 0.33, "whipv", 1.5, "glitch"),
+            ("c06", 20.5, 1, 0.35, 0.30, "shake", 1.5, ""),
+            ("c07", 0.5, 2, 0.42, 0.42, "flash", 1.0, ""),          # cut done
+            ("c07", 3.0, 1, 0.42, 0.42, "shake", 1.0, "glitch"),
+            ("c07", 5.0, 1, 0.42, 0.42, "spin", 1.0, ""),
+            ("c07", 7.0, 2, 0.42, 0.42, "punch", 1.0, ""),
+            ("c10", 0.5, 2, 0.45, 0.45, "shake", 1.0, "glitch"),    # tease of the texture
+            ("c08", 0.0, 4, 0.45, 0.45, "reveal", 1.0, ""),         # zoom-slam reveal
+            ("c09", 1.0, 4, 0.45, 0.45, "drift", 0.5, ""),          # 60 fps slow-mo
+            ("c10", 3.0, 2, 0.45, 0.45, "shake", 1.0, ""),
+            ("c08", 4.0, 2, 0.45, 0.45, "whipv", 1.0, ""),
+            ("c09", 6.0, 1, 0.45, 0.45, "shake", 1.0, "glitch"),
+            ("c10", 7.0, 1, 0.45, 0.45, "spin", 1.0, ""),
+            ("c09", 8.5, 2, 0.45, 0.45, "punch", 1.0, ""),
+            ("c10", 9.0, 4, 0.45, 0.45, "drift", 0.5, ""),          # slow-mo
+            ("c08", 6.0, 2, 0.45, 0.45, "shake", 1.0, ""),
+            ("c09", 11.0, 1, 0.45, 0.45, "shake", 1.0, "glitch"),
+            ("GRID", 0, 4, 0.5, 0.5, "flash", 1.0, ""),             # 3x3 of the result
+            ("c08", 2.0, 6, 0.45, 0.45, "drift", 0.5, ""),          # slow-mo; outro wipes over it
+        ],
+        labels=[],
+    ),
 }
 
 
@@ -150,6 +209,16 @@ def html(edit, shots, outro, land):
                       f'{{x:0,rotation:0,scale:1.06,duration:0.22,ease:"power3.out"}},{f2(st)});')
             js.append(f'tl.to("{v}",{{scale:1.0,duration:{f2(d-0.22)},ease:"none"}},{f2(st+0.22)});')
             sfx.append(("whoosh-short.mp3", st - 0.08, 0.4, 0.7, 0))
+        elif tr == "whipv":  # vertical whip with motion blur feel
+            dy = -220 if s["i"] % 2 else 220
+            js.append(f'tl.fromTo("{v}",{{y:{dy},scale:1.18}},{{y:0,scale:1.06,duration:0.2,ease:"power3.out"}},{f2(st)});')
+            js.append(f'tl.to("{v}",{{scale:1.0,duration:{f2(d-0.2)},ease:"none"}},{f2(st+0.2)});')
+            sfx.append(("whoosh-short.mp3", st - 0.08, 0.4, 0.7, 0))
+        elif tr == "spin":  # quick roll-in
+            rot = 14 if s["i"] % 2 else -14
+            js.append(f'tl.fromTo("{v}",{{rotation:{rot},scale:1.3}},{{rotation:0,scale:1.06,duration:0.24,ease:"back.out(1.6)"}},{f2(st)});')
+            js.append(f'tl.to("{v}",{{scale:1.0,duration:{f2(d-0.24)},ease:"none"}},{f2(st+0.24)});')
+            sfx.append(("whoosh.mp3", st - 0.1, 0.5, 0.6, 0))
         else:
             js.append(f'tl.fromTo("{v}",{{scale:1.0}},{{scale:1.1,duration:{f2(d)},ease:"sine.inOut"}},{f2(st)});')
     if edit.get("titlecard"):
@@ -241,7 +310,7 @@ def html(edit, shots, outro, land):
   </head>
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="{f2(total)}" data-width="{W}" data-height="{H}">
-      <!-- FOOTAGE: one client, one barber (Google Drive "HAIRCUT 30-11-2026"), cut on the beat -->
+      <!-- FOOTAGE: one client, one barber (Google Drive "{edit.get('source', 'HAIRCUT 30-11-2026')}"), cut on the beat -->
       {nl.join(vids)}
       <div id="vignette"></div>
       <div id="flash"></div>
@@ -279,8 +348,16 @@ def main():
                 os.remove(f"{p}/{f}")
         scaffold(p, n)
     music = f"{proj}/assets/music/{edit['music']}-60s.mp3"
-    sh("ffmpeg", "-nostdin", "-v", "error", "-y", "-stream_loop", "2", "-i", f"{ROOT}/brand/music/{edit['music']}.mp3",
-       "-t", "60", "-c:a", "libmp3lame", "-b:a", "192k", music)
+    src = f"{ROOT}/brand/music/{edit['music']}.mp3"
+    if edit.get("loop"):  # repeat the groove section [a, b) on the bar line instead of looping the whole (non-loop) track
+        a, b = edit["loop"]
+        fc = (f"[0:a]atrim=0:{b},asetpts=PTS-STARTPTS[x];[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS[y];"
+              f"[0:a]atrim={a},asetpts=PTS-STARTPTS[z];[x][y]acrossfade=d=0.02:c1=tri:c2=tri[xy];[xy][z]acrossfade=d=0.02:c1=tri:c2=tri[m]")
+        sh("ffmpeg", "-nostdin", "-v", "error", "-y", "-i", src, "-filter_complex", fc, "-map", "[m]", "-t", "66",
+           "-c:a", "libmp3lame", "-b:a", "192k", music)
+    else:
+        sh("ffmpeg", "-nostdin", "-v", "error", "-y", "-stream_loop", "2", "-i", src,
+           "-t", "60", "-c:a", "libmp3lame", "-b:a", "192k", music)
     shutil.copy(music, f"{land}/assets/music/")
     shots, outro = plan(edit)
     footage60 = sys.argv[sys.argv.index("--footage60") + 1] if "--footage60" in sys.argv else None
