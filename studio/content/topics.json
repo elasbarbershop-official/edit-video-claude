@@ -570,14 +570,19 @@
    "subseries": "Sains Rambut",
    "style": "2d-motion",
    "title": "Air panas atau air sejuk, mana lebih baik untuk rambut?",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "01-air-panas-sejuk",
    "needs_fact_check": true,
    "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
    "group": "edu",
    "format": "F",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-07",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 9,
@@ -618,14 +623,19 @@
    "subseries": "Gaya Lelaki",
    "style": "2d-motion",
    "title": "Cara memilih gaya rambut mengikut bentuk muka.",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "04-gaya-ikut-bentuk-muka",
    "needs_fact_check": false,
    "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
    "group": "psy",
    "format": "F",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-07",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 12,
@@ -667,14 +677,19 @@
    "subseries": "Gaya Lelaki",
    "style": "2d-motion",
    "title": "Perbezaan antara Low Fade, Mid Fade dan High Fade.",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "07-low-mid-high-fade",
    "needs_fact_check": false,
    "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
    "group": "psy",
    "format": "F",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-07",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 15,
@@ -827,14 +842,19 @@
    "subseries": "Barber Bercerita",
    "style": "2.5d-story",
    "title": "Lima jenis pelanggan di barbershop.",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "17-lima-jenis-pelanggan",
    "needs_fact_check": false,
    "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
    "group": "fun",
    "format": "E",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-07",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 25,
@@ -936,13 +956,18 @@
    "subseries": "Bisnes Di Sebalik Gunting",
    "style": "stickman",
    "title": "Kedai gunting penuh pelanggan, tetapi kenapa masih rugi?",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "21-kedai-penuh-tapi-rugi",
    "needs_fact_check": false,
    "group": "biz",
    "format": "C",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-07",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 32,
@@ -1116,13 +1141,18 @@
    "subseries": "Rahsia Dunia Barber",
    "style": "documentary",
    "title": "Tahukah anda barber dahulu turut menjalankan prosedur pembedahan?",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "25-barber-pembedahan",
    "needs_fact_check": true,
    "group": "edu",
    "format": "H",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-07",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 43,
@@ -1251,13 +1281,18 @@
    "subseries": "Seminit Ilmu Barber",
    "style": "product",
    "title": "Pomade vs Wax: Mana lebih sesuai untuk anda?",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "23-pomade-vs-wax",
    "needs_fact_check": true,
    "group": "promo",
    "format": "F",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-07",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 52,
@@ -1266,13 +1301,18 @@
    "subseries": "Seminit Ilmu Barber",
    "style": "product",
    "title": "Apa sebenarnya fungsi Hair Styling Powder?",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "26-styling-powder",
    "needs_fact_check": true,
    "group": "promo",
    "format": "F",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-07",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 53,
@@ -1401,13 +1441,18 @@
    "subseries": "Barber Bukan Biasa",
    "style": "2.5d-story",
    "title": "Barber bukan sekadar tukang gunting rambut.",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "24-barber-bukan-sekadar",
    "needs_fact_check": false,
    "group": "story",
    "format": "D",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-07",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 62,
@@ -1416,13 +1461,18 @@
    "subseries": "Barber Bukan Biasa",
    "style": "2.5d-story",
    "title": "Bolehkah seorang barber menjadi jutawan?",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "27-barber-jutawan",
    "needs_fact_check": false,
    "group": "story",
    "format": "D",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-07",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 63,
