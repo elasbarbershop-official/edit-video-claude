@@ -158,3 +158,19 @@ Waktu biasa (IG 10:00 · Google 11:00 · FB 12:00 · YT 16:9 14:00 · YT Short 1
 | Rab 2027-02-17 | 162 | 84-nampak-mahal | ✓ | ✓ |
 | Kha 2027-02-18 | 121 | 85-kenapa-perlu-pos | ✓ | ✓ |
 | Jum 2027-02-19 | 152 | 86-pelanggan-tertidur | ✓ | ✓ |
+
+## Tambahan 11 Dis 2026 (Jumaat): haircut-0812, transformasi pelanggan sebenar (Barber Wan)
+
+Edit muzik 60 s (trap 90 BPM `elas-trap-hype-90`, tanpa suara) dari footage Drive "HAIRCUT 8-12-2026": kerinting → clipper →
+blow-dry → gunting → lurus kemas → hasil akhir. Pelanggan sebenar, jadi tidak ditanda AI. Dijadual atas kelulusan pemilik (7 Dis).
+Slot utama hari ini sudah dipakai oleh video siri "kulit kepala berminyak", jadi video ini guna puncak kedua setiap platform:
+
+| Masa | Platform | Fail | Metricool id |
+|---|---|---|---|
+| 12:00 | Instagram Reel | haircut-0812.mp4 | 458222532 |
+| 13:00 | Google Business (photo) | haircut-0812-gbp-30s.mp4 | 458222629 |
+| 16:00 | TikTok | haircut-0812.mp4 | 458222685 |
+| 17:00 | YouTube Short | haircut-0812.mp4 | 458222873 |
+| 19:00 | Facebook Reel | haircut-0812.mp4 | 458222961 |
+| 20:00 | YouTube video 16:9 | haircut-0812-16x9.mp4 | 458223058 |
+| 21:00 | Threads | haircut-0812.mp4 | 458223136 |
