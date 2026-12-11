@@ -1,7 +1,7 @@
 # Poster media sosial (1080×1350, 4:5 — IG/FB/Threads feed)
 
 Edit `src/*.html`, then render with `node posters/render.js` (Playwright, Montserrat from Google Fonts).
-Photos are stills from real customer footage (haircut-0812 Barber Wan, haircut-3011 Barber Yoiey): not AI-generated.
+Design v2: split full-bleed before/after, eyebrow + headline + hairline footer with logo, film grain. Stills are the sharpest frames (Laplacian pick), graded with the house blue-shadow look. Photos are stills from real customer footage (haircut-0812 Barber Wan, haircut-3011 Barber Yoiey): not AI-generated.
 No prices, offers or address on the posters. Nothing is scheduled without owner approval.
 
 | File | Isi | Cadangan kapsyen |

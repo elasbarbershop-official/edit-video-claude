@@ -1,43 +1,35 @@
 <!doctype html>
 <html><head><meta charset="utf-8"><link rel="stylesheet" href="poster.css">
 <style>
-  .top { position:absolute; top:56px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; }
-  .title { position:absolute; top:176px; left:64px; right:64px; }
-  .title .h1 { font-size:104px; margin-top:14px; }
-  .pair { position:absolute; top:452px; left:64px; right:64px; height:716px; display:grid; grid-template-columns:1fr 1fr; gap:24px; }
-  .ph { position:relative; border-radius:28px; overflow:hidden; background:#000; }
-  .ph img { width:100%; height:100%; object-fit:cover; object-position:var(--pos,50% 30%); }
-  .ph.after { outline:6px solid var(--yellow); outline-offset:-6px; }
-  .tag { position:absolute; left:22px; top:22px; font-weight:900; font-size:30px; letter-spacing:.12em; padding:10px 22px; border-radius:14px; }
-  .before .tag { background:var(--navy); color:var(--cream); }
-  .after .tag { background:var(--yellow); color:var(--navy); }
-  .arrow { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:104px; height:104px; border-radius:50%;
-    background:var(--yellow); display:grid; place-items:center; box-shadow:0 0 0 10px var(--navy); z-index:2; }
-  .arrow svg { width:54px; height:54px; }
-  .bottom { position:absolute; left:64px; right:64px; bottom:62px; display:flex; justify-content:space-between; align-items:flex-end; }
-  .cta { font-weight:900; font-size:40px; line-height:1.1; text-transform:uppercase; }
-  .cta small { display:block; font-weight:600; font-size:24px; text-transform:none; opacity:.8; margin-top:8px; letter-spacing:.02em; }
+  .split { position:absolute; left:0; right:0; top:0; height:860px; display:grid; grid-template-columns:1fr 1fr; gap:6px; background:var(--yellow); }
+  .half { position:relative; overflow:hidden; }
+  .half img { width:100%; height:100%; object-fit:cover; object-position:var(--pos,50% 35%); display:block; }
+  .before img { filter:saturate(.75) brightness(.92); }
+  .half::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg, rgba(9,25,54,0) 62%, rgba(9,25,54,.85) 100%); }
+  .lab { position:absolute; left:40px; bottom:40px; z-index:2; display:flex; align-items:center; gap:14px;
+    font-weight:800; font-size:22px; letter-spacing:.28em; text-transform:uppercase; }
+  .lab::before { content:''; width:30px; height:3px; background:currentColor; }
+  .after .lab { color:var(--yellow); }
+  .badge { position:absolute; left:50%; top:430px; transform:translate(-50%,-50%); width:92px; height:92px; border-radius:50%; z-index:3;
+    background:var(--yellow); display:grid; place-items:center; box-shadow:0 10px 30px rgba(0,0,0,.35); }
+  .badge svg { width:42px; height:42px; }
+  .logo-top { position:absolute; top:44px; left:50%; transform:translateX(-50%); height:0; }
+  .txt { position:absolute; left:var(--m); right:var(--m); top:916px; }
+  .txt .h1 { font-size:86px; margin-top:22px; }
 </style></head>
 <body>
-  <div class="stripes" style="left:0;right:0;top:0"></div>
-  <div class="top"><img class="logo" src="img/logo.png" alt=""><span class="kicker" id="kick"></span></div>
-  <div class="title"><div class="kicker">Hasil sebenar · Pelanggan sebenar</div><div class="h1" id="h1"></div></div>
-  <div class="pair">
-    <div class="ph before"><img id="b" alt=""><span class="tag">SEBELUM</span></div>
-    <div class="ph after"><img id="a" alt=""><span class="tag">SELEPAS</span></div>
-    <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#091936" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M12 5l7 7-7 7"/></svg></div>
+  <div class="split">
+    <div class="half before"><img id="b" alt=""><div class="lab">Sebelum</div></div>
+    <div class="half after"><img id="a" alt=""><div class="lab">Selepas</div></div>
   </div>
-  <div class="bottom">
-    <div><span class="pill" id="barber"></span></div>
-    <div class="cta" style="text-align:right">DM untuk tempah<small>www.elasbarbershop.com</small></div>
-  </div>
+  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#091936" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M12 5l7 7-7 7"/></svg></div>
+  <div class="txt"><div class="eyebrow" id="eb"></div><div class="h1" id="h1"></div></div>
+  <div class="footer"><img class="logo" src="img/logo.png" alt=""><div class="book">DM untuk tempah<span>www.elasbarbershop.com</span></div></div>
 <script>
-  const q = new URLSearchParams(location.search);
-  document.getElementById('h1').innerHTML = q.get('h1');
-  document.getElementById('kick').textContent = q.get('kick') || '';
-  document.getElementById('b').src = q.get('b'); document.getElementById('a').src = q.get('a');
-  if (q.get('bpos')) document.getElementById('b').style.setProperty('--pos', q.get('bpos'));
-  if (q.get('apos')) document.getElementById('a').style.setProperty('--pos', q.get('apos'));
-  document.getElementById('barber').textContent = '✂ Barber ' + q.get('barber');
+  const q = new URLSearchParams(location.search), $ = id => document.getElementById(id);
+  $('h1').innerHTML = q.get('h1'); $('eb').textContent = 'Transformasi · Barber ' + q.get('barber');
+  $('b').src = q.get('b'); $('a').src = q.get('a');
+  if (q.get('bpos')) $('b').style.setProperty('--pos', q.get('bpos'));
+  if (q.get('apos')) $('a').style.setProperty('--pos', q.get('apos'));
 </script>
 </body></html>

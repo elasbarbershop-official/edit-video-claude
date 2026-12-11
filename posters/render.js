@@ -3,8 +3,8 @@ const { chromium } = require('playwright');
 const path = require('path');
 const src = 'file://' + path.join(__dirname, 'src');
 const jobs = [
-  ['01-transformasi-wan', 'transformasi.html?' + new URLSearchParams({h1:'Kerinting <span class="hl">ke</span><br>lurus kemas', barber:'Wan', b:'img/wan-before.jpg', a:'img/wan-after.jpg', bpos:'55% 30%', apos:'45% 28%'})],
-  ['02-transformasi-yoiey', 'transformasi.html?' + new URLSearchParams({h1:'Dari serabut<br><span class="hl">ke</span> kemas', barber:'Yoiey', b:'img/yoiey-before.jpg', a:'img/yoiey-after.jpg', bpos:'60% 30%', apos:'40% 30%'})],
+  ['01-transformasi-wan', 'transformasi.html?' + new URLSearchParams({h1:'Kerinting ke<br><em>lurus kemas.</em>', barber:'Wan', b:'img/wan-before.jpg', a:'img/wan-after.jpg', bpos:'48% 40%', apos:'40% 40%'})],
+  ['02-transformasi-yoiey', 'transformasi.html?' + new URLSearchParams({h1:'Dari serabut<br>ke <em>kemas.</em>', barber:'Yoiey', b:'img/yoiey-before.jpg', a:'img/yoiey-after2.jpg', bpos:'45% 40%', apos:'40% 40%'})],
   ['03-tempah-slot', 'tempah.html'],
   ['04-siri-di-sebalik-kerusi', 'siri.html'],
 ];

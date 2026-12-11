@@ -2,22 +2,19 @@
 <html><head><meta charset="utf-8"><link rel="stylesheet" href="poster.css">
 <style>
   .bg { position:absolute; inset:0; }
-  .bg img { width:100%; height:100%; object-fit:cover; object-position:50% 52%; }
-  .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(9,25,54,.55) 0%, rgba(9,25,54,0) 22%, rgba(9,25,54,0) 46%, rgba(9,25,54,.92) 68%, var(--navy) 100%); }
-  .top { position:absolute; top:52px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; }
-  .txt { position:absolute; left:64px; right:64px; bottom:70px; }
-  .txt .h1 { font-size:112px; margin:16px 0 30px; }
-  .row { display:flex; justify-content:space-between; align-items:center; margin-top:36px; gap:20px; } .row .pill { white-space:nowrap; font-size:28px; }
+  .bg img { width:100%; height:100%; object-fit:cover; object-position:50% 96%; display:block; }
+  .shade { position:absolute; inset:0; background:
+    linear-gradient(180deg, rgba(9,25,54,.35) 0%, rgba(9,25,54,0) 18%, rgba(9,25,54,0) 44%, rgba(9,25,54,.9) 62%, var(--navy) 80%); }
+  .txt { position:absolute; left:var(--m); right:var(--m); top:770px; }
+  .txt .h1 { font-size:116px; margin:24px 0 26px; }
 </style></head>
 <body>
-  <div class="bg"><img src="img/wan-after.jpg" alt=""></div>
+  <div class="bg"><img src="img/yoiey-after.jpg" alt=""></div>
   <div class="shade"></div>
-  <div class="top"><img class="logo" src="img/logo.png" alt=""></div>
   <div class="txt">
-    <div class="kicker">Ela's Barbershop</div>
-    <div class="h1">Gaya baru,<br><span class="hl">yakin</span> baru.</div>
-    <div class="ticks"><span class="tick"><b>✓</b>Clipper &amp; gunting</span><span class="tick"><b>✓</b>Blow-dry &amp; styling</span><span class="tick"><b>✓</b>Gaya ikut citarasa</span></div>
-    <div class="row"><span class="pill">DM untuk tempah slot</span><span class="web">www.elasbarbershop.com</span></div>
+    <div class="eyebrow">Tempah slot anda</div>
+    <div class="h1">Gaya baru.<br><em>Yakin baru.</em></div>
+    <div class="sub">Gunting · Fade · Styling</div>
   </div>
-  <div class="stripes" style="left:0;right:0;bottom:0"></div>
+  <div class="footer"><img class="logo" src="img/logo.png" alt=""><div class="book">DM untuk tempah<span>www.elasbarbershop.com</span></div></div>
 </body></html>
