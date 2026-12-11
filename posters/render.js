@@ -34,7 +34,8 @@ jobs.push(
   ['tips2/05-tempah-awal', T2(5, 0, 'calendar', 'Tempah<br><em>awal.</em>', 'Elak menunggu lama pada waktu sibuk.|DM kami untuk tempah slot anda.|Datang 5 minit awal supaya tidak tergesa-gesa.')],
   ['tips2/06-simpan-kongsi', 'tips-end.html'],
 );
-(async () => {
+module.exports = { jobs, src };
+if (require.main === module) (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
   for (const [name, url] of jobs) {
