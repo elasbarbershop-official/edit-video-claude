@@ -33,6 +33,7 @@
   const q = new URLSearchParams(location.search), $ = id => document.getElementById(id);
   let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const kind = q.get('kind');
+  if (q.get('hs')) document.querySelector('.txt .h1').style.fontSize = q.get('hs') + 'px';
   $('eb').textContent = q.get('eb'); $('h1').innerHTML = q.get('h1'); $('msg').innerHTML = q.get('msg');
   $('tag').textContent = q.get('tag') || ''; $('foot').innerHTML = q.get('foot');
   // footer: centre text, no logo duplicate (logo is at the top)
@@ -79,7 +80,7 @@
     svg += '<path d="M280 6 L293 40 L329 41 L301 63 L311 97 L280 77 L249 97 L259 63 L231 41 L267 40 Z" fill="'+C+'"/>';
     svg += '<path d="M70 562 Q280 520 490 562" stroke="rgba(250,248,242,.3)" stroke-width="4" fill="none"/></svg>';
     $('art').innerHTML = svg;
-  } else {
+  } else if (kind === 'ny') {
     $('art').classList.add('ny');
     // confetti made of hair clippings (short curved strands)
     for (let i = 0; i < 80; i++) {
@@ -94,6 +95,134 @@
           <path d="M-26 -10 L54 10 M-26 10 L54 -10" stroke="#FAF8F2" stroke-width="7" stroke-linecap="round"/><circle cx="2" cy="0" r="4" fill="#091936"/></svg>
         <div class="old"><b>2026</b><b class="top">2026</b></div><i class="line"></i></div>
       <div class="year">2027</div>`;
+  } else {
+    // ---- shared barber motifs for the Malaysian festival set ----
+    const Y='#FFBA00', Y2='#e6a700', C='#FAF8F2', N='#091936';
+    const comb = (cx, y, w, t, col, teethUp) => {           // spine + teeth (down by default)
+      let s = '', x0 = cx - w/2, n = Math.floor((w-16)/15);
+      for (let i = 0; i <= n; i++) {
+        const tx = x0 + 8 + i*(w-16)/n;
+        s += `<rect x="${tx-3.5}" y="${teethUp ? y-t+14 : y+14}" width="7" height="${t}" rx="3.5" fill="${col}"/>`;
+      }
+      return s + `<rect x="${x0}" y="${y}" width="${w}" height="28" rx="12" fill="${col}"/>` +
+        `<rect x="${x0+14}" y="${y+8}" width="${w-28}" height="5" rx="2.5" fill="rgba(250,248,242,.45)"/>`;
+    };
+    const scis = (x, y, sc, rot, col, ring) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${sc})">
+      <circle cx="-38" cy="-16" r="14" fill="none" stroke="${ring||col}" stroke-width="7"/><circle cx="-38" cy="16" r="14" fill="none" stroke="${ring||col}" stroke-width="7"/>
+      <path d="M-26 -10 L54 10 M-26 10 L54 -10" stroke="${col}" stroke-width="7" stroke-linecap="round"/></g>`;
+    const pole = (id, x, y, w, h, cols) => {               // barber pole with diagonal stripes
+      let s = `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${w*.18}"/></clipPath>` +
+        `<rect x="${x-8}" y="${y-18}" width="${w+16}" height="20" rx="8" fill="${C}"/><circle cx="${x+w/2}" cy="${y-30}" r="${w*.28}" fill="${C}"/>` +
+        `<g clip-path="url(#${id})"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${cols[0]}"/>`;
+      const st = w*0.55;
+      for (let k = -6, i = 0; k < 40; k++, i++)
+        s += `<path d="M${x-10} ${y+k*st*2} l${w+20} ${-w*0.9} v${st} l${-w-20} ${w*0.9} Z" fill="${cols[1 + (i % (cols.length-1))]}"/>`;
+      s += `<rect x="${x+w*.12}" y="${y}" width="${w*.1}" height="${h}" fill="rgba(255,255,255,.25)"/></g>`;
+      return s + `<rect x="${x-8}" y="${y+h-2}" width="${w+16}" height="20" rx="8" fill="${C}"/>`;
+    };
+    const flame = (x, y, s) => `<circle cx="${x}" cy="${y-6*s}" r="${26*s}" fill="rgba(255,186,0,.16)"/>` +
+      `<path d="M${x} ${y-30*s} C${x+13*s} ${y-12*s} ${x+12*s} ${y} ${x} ${y+2*s} C${x-12*s} ${y} ${x-13*s} ${y-12*s} ${x} ${y-30*s} Z" fill="${Y}"/>` +
+      `<path d="M${x} ${y-16*s} C${x+5*s} ${y-8*s} ${x+5*s} ${y-2*s} ${x} ${y-1*s} C${x-5*s} ${y-2*s} ${x-5*s} ${y-8*s} ${x} ${y-16*s} Z" fill="${C}"/>`;
+    const diya = (x, y, s) => flame(x, y-8*s, s) + `<path d="M${x-34*s} ${y-6*s} Q${x} ${y+34*s} ${x+34*s} ${y-6*s} Z" fill="${C}"/>` +
+      `<path d="M${x-34*s} ${y-6*s} L${x+34*s} ${y-6*s}" stroke="${Y}" stroke-width="${5*s}" stroke-linecap="round"/>`;
+    const sparkle = (x, y, r, col) => `<path d="M${x} ${y-r} Q${x} ${y} ${x+r} ${y} Q${x} ${y} ${x} ${y+r} Q${x} ${y} ${x-r} ${y} Q${x} ${y} ${x} ${y-r} Z" fill="${col}"/>`;
+    // soft background dots
+    for (let i = 0; i < 46; i++) {
+      const s = 3 + rnd()*7, e = document.createElement('i');
+      Object.assign(e.style, { left: rnd()*1080+'px', top: (170 + rnd()*1180)+'px', width: s+'px', height: s+'px', borderRadius: '50%',
+        background: (rnd() > .5 ? 'rgba(255,186,0,' : 'rgba(250,248,242,') + (0.12 + rnd()*0.3) + ')' });
+      fx.appendChild(e);
+    }
+    let svg = '<svg width="760" height="580" viewBox="0 0 760 580" xmlns="http://www.w3.org/2000/svg"><defs></defs>';
+
+    if (kind === 'cny') {
+      // lanterns hanging from a comb rack; centre lantern carries the scissors emblem
+      svg += comb(380, 20, 640, 34, Y2);
+      const lantern = (x, top, s, emblem) => {
+        const cy = top + 95*s; let g = `<path d="M${x} 48 V${top}" stroke="${C}" stroke-width="3" opacity=".75"/>`;
+        g += `<rect x="${x-34*s}" y="${top}" width="${68*s}" height="${18*s}" rx="${5*s}" fill="${C}"/>`;
+        g += `<ellipse cx="${x}" cy="${cy}" rx="${100*s}" ry="${82*s}" fill="${Y}"/>`;
+        for (const f of [.3,.62]) g += `<ellipse cx="${x}" cy="${cy}" rx="${100*s*f}" ry="${82*s}" fill="none" stroke="${Y2}" stroke-width="${5*s}"/>`;
+        g += `<path d="M${x} ${cy-82*s} V${cy+82*s}" stroke="${Y2}" stroke-width="${5*s}"/>`;
+        g += `<rect x="${x-34*s}" y="${cy+72*s}" width="${68*s}" height="${18*s}" rx="${5*s}" fill="${C}"/>`;
+        for (let k = -3; k <= 3; k++) g += `<path d="M${x+k*6*s} ${cy+90*s} V${cy+(150-Math.abs(k)*6)*s}" stroke="${Y}" stroke-width="${4*s}" stroke-linecap="round"/>`;
+        g += `<circle cx="${x}" cy="${cy+96*s}" r="${8*s}" fill="${C}"/>`;
+        if (emblem) g += `<circle cx="${x}" cy="${cy}" r="${52*s}" fill="${N}"/>` + scis(x+2*s, cy, .62*s, -45, Y, C);
+        return g;
+      };
+      svg += lantern(150, 120, .82) + lantern(610, 120, .82) + lantern(380, 150, 1.25, true);
+      [[60,300,16],[705,330,14],[250,470,12],[520,480,16],[700,90,10]].forEach(([x,y,r]) => svg += sparkle(x,y,r,C));
+    } else if (kind === 'raya') {
+      // ketupat woven like a barber pole, hanging; pelita lamps standing on a comb shelf
+      const ketupat = (id, x, top, s) => {
+        const cy = top + 85*s, r = 85*s; let g = `<path d="M${x} 0 V${top}" stroke="${C}" stroke-width="3" opacity=".75"/>`;
+        g += `<clipPath id="${id}"><path d="M${x} ${cy-r} L${x+r} ${cy} L${x} ${cy+r} L${x-r} ${cy} Z"/></clipPath><g clip-path="url(#${id})">`;
+        g += `<rect x="${x-r}" y="${cy-r}" width="${2*r}" height="${2*r}" fill="${Y}"/>`;
+        for (let k = -4; k <= 4; k++) g += `<path d="M${x-r} ${cy+k*r*.5} l${2*r} ${-r} v${r*.22} l${-2*r} ${r} Z" fill="${k%2?C:Y2}"/>`;
+        for (let k = -4; k <= 4; k++) g += `<path d="M${x-r} ${cy+k*r*.5} l${2*r} ${r} v${r*.08} l${-2*r} ${-r} Z" fill="rgba(9,25,54,.35)"/>`;
+        g += `</g><path d="M${x} ${cy-r} L${x+r} ${cy} L${x} ${cy+r} L${x-r} ${cy} Z" fill="none" stroke="${C}" stroke-width="${4*s}"/>`;
+        g += `<path d="M${x-6*s} ${cy+r-4*s} l-18 ${70*s} M${x+6*s} ${cy+r-4*s} l18 ${60*s}" stroke="${Y}" stroke-width="${9*s}" stroke-linecap="round"/>`;
+        return g;
+      };
+      svg += ketupat('k1', 170, 70, 1.0) + ketupat('k2', 380, 40, 1.3) + ketupat('k3', 590, 70, 1.0);
+      svg += comb(380, 470, 560, 40, Y2);
+      [190, 285, 380, 475, 570].forEach((x,k) => svg += diya(x, 462, k===2 ? 1.15 : .95));
+      [[40,120,14],[720,150,14],[60,330,10],[700,330,10]].forEach(([x,y,r]) => svg += sparkle(x,y,r,C));
+    } else if (kind === 'haji') {
+      // two lanterns (fanous) hanging from a comb rack, crescent and stars; calm, respectful
+      svg += comb(380, 20, 520, 32, Y2);
+      const fanous = (x, top, s) => {
+        let g = `<path d="M${x} 46 V${top}" stroke="${C}" stroke-width="3" opacity=".75"/>`;
+        g += `<path d="M${x-26*s} ${top+40*s} Q${x} ${top-6*s} ${x+26*s} ${top+40*s} Z" fill="${Y}"/>`;
+        g += `<rect x="${x-40*s}" y="${top+40*s}" width="${80*s}" height="${12*s}" rx="${4*s}" fill="${C}"/>`;
+        g += `<path d="M${x-40*s} ${top+52*s} L${x+40*s} ${top+52*s} L${x+54*s} ${top+150*s} L${x} ${top+200*s} L${x-54*s} ${top+150*s} Z" fill="${Y}"/>`;
+        g += `<path d="M${x-26*s} ${top+66*s} L${x+26*s} ${top+66*s} L${x+34*s} ${top+142*s} L${x} ${top+174*s} L${x-34*s} ${top+142*s} Z" fill="${N}"/>`;
+        g += flame(x, top+138*s, 1.1*s);
+        g += `<circle cx="${x}" cy="${top+212*s}" r="${9*s}" fill="${C}"/>`;
+        return g;
+      };
+      svg += fanous(250, 110, 1.35) + fanous(490, 80, 1.6);
+      svg += `<path d="M680 270 a70 70 0 1 1 -50 -125 a58 58 0 1 0 50 125 Z" transform="translate(20 80)" fill="${C}"/>`;
+      [[110,250,16],[700,120,12],[80,470,12],[660,470,16]].forEach(([x,y,r]) => svg += sparkle(x,y,r,Y));
+    } else if (kind === 'deepavali') {
+      // kolam made of combs and scissors, diya lamps around it
+      const cx = 380, cy = 270;
+      for (let k = 0; k < 16; k++) { const a = k*Math.PI/8;
+        svg += `<circle cx="${cx+Math.cos(a)*238}" cy="${cy+Math.sin(a)*238}" r="7" fill="${C}" opacity=".8"/>`; }
+      for (let k = 0; k < 8; k++) { const a = k*45;
+        svg += `<path d="M${cx} ${cy-215} Q${cx+60} ${cy-150} ${cx} ${cy-95} Q${cx-60} ${cy-150} ${cx} ${cy-215} Z" fill="none" stroke="${C}" stroke-width="5" transform="rotate(${a+22.5} ${cx} ${cy})"/>`;
+        svg += `<g transform="rotate(${a} ${cx} ${cy})">${comb(cx, cy-200, 120, 34, k%2?Y2:Y, true).replace(/<rect/g,'<rect transform="rotate(0)"')}</g>`; }
+      svg = svg; // combs sit on the ring, teeth facing out
+      svg += `<circle cx="${cx}" cy="${cy}" r="92" fill="${Y}"/><circle cx="${cx}" cy="${cy}" r="76" fill="${N}"/>`;
+      svg += scis(cx+4, cy, .9, -90, Y, C);
+      [[70,470],[690,470],[60,90],[700,90]].forEach(([x,y]) => svg += diya(x, y, 1.05));
+    } else if (kind === 'merdeka') {
+      // Jalur Gemilang beside a red-white-blue barber pole
+      const fx0 = 60, fy0 = 110, W = 440, H = 220, R = '#CC0001', B = '#010066', G = '#FFCC00';
+      svg += `<rect x="${fx0-14}" y="${fy0-20}" width="10" height="440" rx="5" fill="${C}"/><circle cx="${fx0-9}" cy="${fy0-26}" r="10" fill="${Y}"/>`;
+      for (let i = 0; i < 14; i++) svg += `<rect x="${fx0}" y="${fy0+i*H/14}" width="${W}" height="${H/14+.5}" fill="${i%2?'#FFFFFF':R}"/>`;
+      svg += `<rect x="${fx0}" y="${fy0}" width="${W/2}" height="${H*8/14}" fill="${B}"/>`;
+      const ccx = fx0 + 78, ccy = fy0 + H*4/14;
+      svg += `<circle cx="${ccx}" cy="${ccy}" r="50" fill="${G}"/><circle cx="${ccx+13}" cy="${ccy}" r="43" fill="${B}"/>`;
+      let star = ''; const sx = fx0 + 160, sy = ccy;
+      for (let i = 0; i < 28; i++) { const a = -Math.PI/2 + i*Math.PI/14, r = i%2 ? 20 : 46; star += (i?'L':'M') + (sx+Math.cos(a)*r).toFixed(1) + ' ' + (sy+Math.sin(a)*r).toFixed(1); }
+      svg += `<path d="${star}Z" fill="${G}"/>`;
+      svg += `<rect x="${fx0}" y="${fy0}" width="${W}" height="${H}" fill="none" stroke="rgba(0,0,0,.15)" stroke-width="2"/>`;
+      svg += pole('mp', 580, 90, 100, 400, ['#FFFFFF', R, B]);
+      svg += `<text x="${fx0}" y="${fy0+H+120}" font-family="Montserrat" font-weight="900" font-size="120" fill="${Y}" letter-spacing="-4">70</text>`;
+      svg += `<text x="${fx0+170}" y="${fy0+H+70}" font-family="Montserrat" font-weight="800" font-size="30" fill="${C}" letter-spacing="3">YEARS</text>`;
+      svg += `<text x="${fx0+170}" y="${fy0+H+110}" font-family="Montserrat" font-weight="800" font-size="30" fill="${C}" letter-spacing="3">1957–2027</text>`;
+    } else if (kind === 'msday') {
+      // 14-point star built from 14 combs
+      const cx = 380, cy = 280;
+      for (let k = 0; k < 14; k++)
+        svg += `<g transform="rotate(${k*360/14} ${cx} ${cy})">${comb(cx, cy-250, 74, 26, k%2?Y2:Y)}<rect x="${cx-9}" y="${cy-222}" width="18" height="120" rx="9" fill="${k%2?Y2:Y}"/></g>`;
+      svg += `<circle cx="${cx}" cy="${cy}" r="104" fill="${C}"/><circle cx="${cx}" cy="${cy}" r="90" fill="${N}"/>`;
+      svg += `<text x="${cx}" y="${cy+18}" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="54" fill="${Y}">16.09</text>`;
+      svg += `<text x="${cx}" y="${cy-30}" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="20" fill="${C}" letter-spacing="4">MALAYSIA</text>`;
+      svg += `<text x="${cx}" y="${cy+56}" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="20" fill="${C}" letter-spacing="4">1963</text>`;
+    }
+    $('art').innerHTML = svg + '</svg>';
   }
 </script>
 </body></html>

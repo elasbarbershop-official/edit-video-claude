@@ -75,3 +75,25 @@ From all of us at Ela's Barbershop 💈
 #happynewyear #hello2027 #newyear2027 #elasbarbershop #barbermalaysia #malaysia
 
 Threads: same caption, hashtags cut down to 3.
+
+### Perayaan Malaysia 2027 (English, tema barber)
+
+| Fail | Perayaan | Tarikh 2027 | Elemen barber |
+|---|---|---|---|
+| `festive/cny-2027.png` | Tahun Baru Cina | Sab 6 Feb | tanglung tergantung pada sikat, emblem gunting |
+| `festive/aidilfitri-2027.png` | Hari Raya Aidilfitri (1448H) | ~10 Mac (ikut pengumuman rasmi) | ketupat berjalur tiang barber, pelita atas rak sikat |
+| `festive/aidiladha-2027.png` | Hari Raya Aidiladha (1448H) | ~17 Mei (ikut pengumuman rasmi) | lantera pada rak sikat, bulan sabit |
+| `festive/merdeka-2027.png` | Hari Kebangsaan (70 tahun) | Sel 31 Ogos | Jalur Gemilang + tiang barber merah-putih-biru |
+| `festive/hari-malaysia-2027.png` | Hari Malaysia | Kha 16 Sep | bintang 14 bucu daripada 14 sikat |
+| `festive/deepavali-2027.png` | Deepavali | ~28/29 Okt (ikut pengumuman rasmi) | kolam daripada sikat + gunting, pelita diya |
+
+Poster yang tarikhnya bergantung pada anak bulan / kalendar rasmi tidak tulis tarikh (guna "1448H" / "2027").
+Sahkan tarikh cuti umum rasmi sebelum menjadualkan.
+
+**Kapsyen ringkas (IG/FB; Threads: sama, 3 hashtag):**
+- CNY: Gong Xi Fa Cai 🧧 Fresh cut, fresh start, fresh fortune. Wishing you a prosperous Year of the Goat. From all of us at Ela's Barbershop 💈 #gongxifacai #chinesenewyear2027 #cny2027 #elasbarbershop #barbermalaysia #malaysia
+- Aidilfitri: Selamat Hari Raya Aidilfitri, maaf zahir & batin 🌙 Fresh cut, clean heart. Wishing you and your family a blessed Raya. #selamatharirayaaidilfitri #hariraya2027 #raya2027 #elasbarbershop #barbermalaysia #malaysia
+- Aidiladha: Selamat Hari Raya Aidiladha 🌙 Wishing you and your family a blessed Aidiladha, full of gratitude and togetherness. #aidiladha #eidaladha #hariraya2027 #elasbarbershop #barbermalaysia #malaysia
+- Merdeka: Happy Merdeka, Malaysia! 🇲🇾 70 years of independence. Proud to be Malaysian, proud to keep Malaysia looking sharp. #merdeka #harikebangsaan #malaysia70 #elasbarbershop #barbermalaysia #malaysia
+- Hari Malaysia: Happy Malaysia Day 🇲🇾 Different backgrounds, one community. Proud to serve every Malaysian. #harimalaysia #malaysiaday #elasbarbershop #barbermalaysia #malaysia
+- Deepavali: Happy Deepavali 🪔 May the festival of lights bring joy, light and prosperity to you and your family. #happydeepavali #deepavali2027 #festivaloflights #elasbarbershop #barbermalaysia #malaysia
