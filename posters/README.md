@@ -78,27 +78,27 @@ Threads: same caption, hashtags cut down to 3.
 
 ### Perayaan Malaysia 2027 (English, tema barber)
 
-Prinsip (owner, 11 Dis): objek perayaan itu sendiri mesti *jadi* barber (konsep, bukan ikon diletak sebelah sikat).
+Prinsip (owner, 12 Dis): gaya grafik rata sama seperti poster Krismas/Tahun Baru; objek perayaan itu sendiri **dibina daripada alat barber** (sikat, gunting, pisau cukur, clipper, berus cukur, tiang barber). Tiada watak manusia / ilustrasi orang.
 
 | Fail | Perayaan | Tarikh 2027 | Elemen barber |
 |---|---|---|---|
-| `festive/cny-2027.png` | Tahun Baru Cina | Sab 6 Feb | limau mandarin duduk di kerusi barber, pakai cape, daunnya dipotong gunting |
-| `festive/aidilfitri-2027.png` | Hari Raya Aidilfitri (1448H) | ~10 Mac (ikut pengumuman rasmi) | kepala dari belakang: songkok + fade + garis tengkuk kemas |
-| `festive/aidiladha-2027.png` | Hari Raya Aidiladha (1448H) | ~17 Mei (ikut pengumuman rasmi) | ayah & anak dari belakang, potongan & songkok sepadan |
-| `festive/merdeka-2027.png` | Hari Kebangsaan (70 tahun) | Sel 31 Ogos | bulan sabit & bintang 14 bucu dicukur sebagai hair design pada fade |
-| `festive/hari-malaysia-2027.png` | Hari Malaysia | Kha 16 Sep | 14 kepala, 14 gaya rambut mengelilingi bintang |
-| `festive/deepavali-2027.png` | Deepavali | ~28/29 Okt (ikut pengumuman rasmi) | cermin barber berlampu memantulkan pelita diya |
+| `festive/cny-2027.png` | Tahun Baru Cina | Sab 6 Feb | tanglung daripada sikat bertingkat, jumbai = berus cukur, gunting tergantung |
+| `festive/aidilfitri-2027.png` | Hari Raya Aidilfitri (1448H) | ~10 Mac (ikut pengumuman rasmi) | ketupat berbingkai 4 sikat (gigi ke dalam), anyaman di tengah |
+| `festive/aidiladha-2027.png` | Hari Raya Aidiladha (1448H) | ~17 Mei (ikut pengumuman rasmi) | lantera berbentuk mesin clipper (mata clipper = jumbai, api di tingkap) |
+| `festive/merdeka-2027.png` | Hari Kebangsaan (70 tahun) | Sel 31 Ogos | Jalur Gemilang pada tiang barber merah-putih-biru + "70 YEARS" |
+| `festive/hari-malaysia-2027.png` | Hari Malaysia | Kha 16 Sep | bintang 14 bucu daripada 14 pisau cukur |
+| `festive/deepavali-2027.png` | Deepavali | ~28/29 Okt (ikut pengumuman rasmi) | kolam daripada 8 gunting (bilah = kelopak) + pelita diya di tengah |
 
 Poster yang tarikhnya bergantung pada anak bulan / kalendar rasmi tidak tulis tarikh (guna "1448H" / "2027").
 Sahkan tarikh cuti umum rasmi sebelum menjadualkan.
 
 **Kapsyen ringkas (IG/FB; Threads: sama, 3 hashtag):**
-- CNY: Gong Xi Fa Cai 🧧 Fresh cut before the reunion dinner. Wishing you a prosperous Year of the Goat. From all of us at Ela's Barbershop 💈 #gongxifacai #chinesenewyear2027 #cny2027 #elasbarbershop #barbermalaysia #malaysia
-- Aidilfitri: Selamat Hari Raya Aidilfitri, maaf zahir & batin 🌙 Songkok on, fade on point. Wishing you and your family a blessed Raya. #selamatharirayaaidilfitri #hariraya2027 #raya2027 #elasbarbershop #barbermalaysia #malaysia
-- Aidiladha: Selamat Hari Raya Aidiladha 🌙 Like father, like son. Wishing you a blessed Aidiladha. #aidiladha #eidaladha #hariraya2027 #elasbarbershop #barbermalaysia #malaysia
-- Merdeka: Happy Merdeka, Malaysia! 🇲🇾 Pride you can see, in every line. 70 years of independence. Proud to be Malaysian. #merdeka #harikebangsaan #malaysia70 #elasbarbershop #barbermalaysia #malaysia
+- CNY: Gong Xi Fa Cai 🧧 Fresh cut, fresh start, fresh fortune. Wishing you a prosperous Year of the Goat. From all of us at Ela's Barbershop 💈 #gongxifacai #chinesenewyear2027 #cny2027 #elasbarbershop #barbermalaysia #malaysia
+- Aidilfitri: Selamat Hari Raya Aidilfitri, maaf zahir & batin 🌙 Fresh cut, clean heart. Wishing you and your family a blessed Raya. #selamatharirayaaidilfitri #hariraya2027 #raya2027 #elasbarbershop #barbermalaysia #malaysia
+- Aidiladha: Selamat Hari Raya Aidiladha 🌙 Wishing you and your family a blessed Aidiladha, full of gratitude and togetherness. #aidiladha #eidaladha #hariraya2027 #elasbarbershop #barbermalaysia #malaysia
+- Merdeka: Happy Merdeka, Malaysia! 🇲🇾 70 years of independence. Proud to be Malaysian. #merdeka #harikebangsaan #malaysia70 #elasbarbershop #barbermalaysia #malaysia
 - Hari Malaysia: Happy Malaysia Day 🇲🇾 Every style, every story, one Malaysia. Proud to serve every Malaysian. #harimalaysia #malaysiaday #elasbarbershop #barbermalaysia #malaysia
-- Deepavali: Happy Deepavali 🪔 Light up your look. May this festival of lights bring you joy. #happydeepavali #deepavali2027 #festivaloflights #elasbarbershop #barbermalaysia #malaysia
+- Deepavali: Happy Deepavali 🪔 Light up your look. Wishing you a joyful festival of lights. #happydeepavali #deepavali2027 #festivaloflights #elasbarbershop #barbermalaysia #malaysia
 
 ### Reel Krismas (9:16, 16.3 s)
 `posters/reels/renders/krismas-2026.mp4`, dibina dengan `python3 posters/reels/festive/xmas.py && posters/reels/render.sh krismas-2026`.

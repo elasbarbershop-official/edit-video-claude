@@ -135,129 +135,95 @@
     }
     let svg = '<svg width="760" height="580" viewBox="0 0 760 580" xmlns="http://www.w3.org/2000/svg"><defs></defs>';
 
-    // ---- back-of-head illustration (no faces): origin = top-centre of the head, unit scale ----
-    let uid = 0;
-    const head = (x, y, s, o) => {
-      const ft = o.fadeTop || .66, id = 'h' + (uid++), skin = o.skin || '#C68B5E', sk2 = o.skin2 || '#a8714a', hair = o.hair || '#17181c';
-      let g = `<g transform="translate(${x} ${y}) scale(${s})">`;
-      g += `<defs><clipPath id="${id}c"><ellipse cx="0" cy="160" rx="140" ry="176"/></clipPath>
-        <linearGradient id="${id}f" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="${hair}"/><stop offset="${ft}" stop-color="${hair}"/>
-          <stop offset="${ft+.07}" stop-color="${hair}" stop-opacity=".55"/>
-          <stop offset="${ft+.13}" stop-color="${hair}" stop-opacity=".18"/>
-          <stop offset="${ft+.135}" stop-color="${hair}" stop-opacity="0"/></linearGradient></defs>`;
-      // shoulders + shirt
-      g += `<path d="M-300 600 C-290 470 -200 400 -64 368 L64 368 C200 400 290 470 300 600 Z" fill="${o.shirt||C}"/>`;
-      g += `<rect x="-62" y="250" width="124" height="128" rx="30" fill="${sk2}"/>`;
-      if (o.collar) g += `<path d="M-74 352 Q0 392 74 352 L80 384 Q0 426 -80 384 Z" fill="${o.collar}"/>`;
-      g += `<ellipse cx="-138" cy="196" rx="24" ry="44" fill="${sk2}"/><ellipse cx="138" cy="196" rx="24" ry="44" fill="${sk2}"/>`;
-      g += `<ellipse cx="0" cy="160" rx="140" ry="176" fill="${skin}"/>`;
-      g += `<g clip-path="url(#${id}c)"><rect x="-150" y="-20" width="300" height="370" fill="url(#${id}f)"/>`;
-      // hair texture on top
-      for (let i = 0; i < 45; i++) { const hx = -115 + (i%9)*27 + (Math.floor(i/9)%2?12:0), hy = 10 + Math.floor(i/9)*38;
-        g += `<path d="M${hx} ${hy} q10 -14 22 -4" stroke="rgba(255,255,255,.10)" stroke-width="4" fill="none" stroke-linecap="round"/>`; }
-      if (o.design) g += o.design;
-      g += `</g>`;
-      // crisp neckline (taper) + skin shadow
-      g += `<path d="M-22 300 Q-26 336 -30 372 M22 300 Q26 336 30 372" stroke="rgba(0,0,0,.14)" stroke-width="5" fill="none" stroke-linecap="round"/>`;
-      if (o.songkok) g += `<path d="M-132 40 C-132 -50 -120 -62 0 -62 C120 -62 132 -50 132 40 C90 64 -90 64 -132 40 Z" fill="#141419"/>
-        <path d="M-132 40 C-90 64 90 64 132 40 L132 22 C90 46 -90 46 -132 22 Z" fill="#2a2a33"/>
-        <path d="M-112 -40 C-60 -52 60 -52 112 -40" stroke="rgba(255,255,255,.10)" stroke-width="6" fill="none"/>`;
-      return g + '</g>';
+    // ---- v3: flat geometric, the festive object is BUILT from barber tools (same language as the Xmas comb tree) ----
+    const combL = (w, t, col) => { // local comb: spine 0..26 centred on x=0, teeth +y
+      let g = '', n = Math.floor((w-16)/15);
+      for (let i = 0; i <= n; i++) g += `<rect x="${-w/2+8+i*(w-16)/n-3.5}" y="12" width="7" height="${t}" rx="3.5" fill="${col}"/>`;
+      return g + `<rect x="${-w/2}" y="0" width="${w}" height="26" rx="11" fill="${col}"/><rect x="${-w/2+14}" y="7" width="${w-28}" height="5" rx="2.5" fill="rgba(250,248,242,.45)"/>`;
     };
-    const disc = (x, y, r, col) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${col}"/>`;
-    const ketupatS = (x, y, r) => `<path d="M${x} ${y-r} V${y-r-60}" stroke="${C}" stroke-width="3" opacity=".7"/>
-      <path d="M${x} ${y-r} L${x+r} ${y} L${x} ${y+r} L${x-r} ${y} Z" fill="${Y}"/>
-      <path d="M${x-r/2} ${y-r/2} L${x+r/2} ${y+r/2} M${x+r/2} ${y-r/2} L${x-r/2} ${y+r/2} M${x} ${y-r} L${x} ${y+r} M${x-r} ${y} L${x+r} ${y}" stroke="${Y2}" stroke-width="4"/>
-      <path d="M${x-4} ${y+r-2} l-10 ${r*.8} M${x+4} ${y+r-2} l10 ${r*.7}" stroke="${Y}" stroke-width="7" stroke-linecap="round"/>`;
+    const star14 = (cx, cy, R, r) => { let p=''; for (let i=0;i<28;i++){const a=-Math.PI/2+i*Math.PI/14, d=i%2?r:R; p+=(i?'L':'M')+(cx+Math.cos(a)*d).toFixed(1)+' '+(cy+Math.sin(a)*d).toFixed(1);} return p+'Z'; };
 
     if (kind === 'cny') {
-      // a mandarin orange in the barber chair, caped, getting its leaves trimmed
-      const ox = 380, oy = 270, R = 128, O = '#FF9F1C';
-      svg += `<defs><radialGradient id="org" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFC24D"/><stop offset=".6" stop-color="${O}"/><stop offset="1" stop-color="#E07B00"/></radialGradient></defs>`;
-      // chair: backrest, headrest, pedestal, seat, armrests
-      svg += `<rect x="335" y="70" width="90" height="40" rx="18" fill="${C}"/><rect x="372" y="104" width="16" height="30" fill="#cfc8b6"/><rect x="232" y="128" width="296" height="300" rx="40" fill="${C}"/><rect x="254" y="150" width="252" height="256" rx="28" fill="#E8E2D2"/>`;
-      svg += `<rect x="350" y="430" width="60" height="100" fill="#cfc8b6"/><ellipse cx="380" cy="545" rx="130" ry="20" fill="${C}"/>`;
-      svg += `<rect x="200" y="410" width="360" height="46" rx="18" fill="${C}"/><rect x="300" y="500" width="160" height="14" rx="7" fill="${Y}"/>`;
-      for (const ax of [160, 540]) svg += `<rect x="${ax+20}" y="350" width="20" height="62" fill="#cfc8b6"/><rect x="${ax-6}" y="330" width="72" height="28" rx="12" fill="${Y}"/>`;
-      // the mandarin
-      svg += `<circle cx="${ox}" cy="${oy}" r="${R}" fill="url(#org)"/>`;
-      for (let i = 0; i < 50; i++) { const a = rnd()*6.28, d = Math.sqrt(rnd())*R*.9;
-        svg += `<circle cx="${ox+Math.cos(a)*d}" cy="${oy+Math.sin(a)*d}" r="${1.5+rnd()*2}" fill="rgba(160,70,0,.22)"/>`; }
-      svg += `<ellipse cx="${ox-50}" cy="${oy-60}" rx="30" ry="16" fill="rgba(255,255,255,.35)" transform="rotate(-30 ${ox-50} ${oy-60})"/>`;
-      // barber cape with collar strip, clippings landing on it
-      svg += `<path d="M${ox-R+6} ${oy+30} Q${ox} ${oy+62} ${ox+R-6} ${oy+30} L${ox+R+34} ${oy+200} Q${ox} ${oy+222} ${ox-R-34} ${oy+200} Z" fill="${Y}"/>`;
-      svg += `<path d="M${ox-R+6} ${oy+30} Q${ox} ${oy+62} ${ox+R-6} ${oy+30} L${ox+R-2} ${oy+46} Q${ox} ${oy+80} ${ox-R+2} ${oy+46} Z" fill="${C}"/>`;
-      for (let i = 0; i < 4; i++) svg += `<path d="M${ox-120+i*80} ${oy+90} Q${ox-110+i*80} ${oy+150} ${ox-130+i*84} ${oy+205}" stroke="${Y2}" stroke-width="4" fill="none"/>`;
-      // leaves = the hair, scissors trimming
-      const leaf = (x, y, len, w, rot, col) => `<path d="M0 0 C${len*.3} ${-w} ${len*.75} ${-w} ${len} 0 C${len*.75} ${w*.7} ${len*.3} ${w*.7} 0 0 Z" fill="${col}" transform="translate(${x} ${y}) rotate(${rot})"/>
-        <path d="M4 0 L${len*.9} 0" stroke="rgba(0,0,0,.18)" stroke-width="3" transform="translate(${x} ${y}) rotate(${rot})"/>`;
-      svg += `<rect x="${ox-6}" y="${oy-R-22}" width="12" height="30" rx="5" fill="#6b4a1e"/>`;
-      svg += leaf(ox-4, oy-R-14, 110, 36, -150, '#1f9d55') + leaf(ox, oy-R-16, 130, 40, -105, '#26b765') + leaf(ox+4, oy-R-14, 120, 38, -60, '#2ecc71');
-      svg += scis(ox+150, oy-R-90, 1.0, 150, C, Y);
-      [[ox+110,oy-R-30,-20,'#2ecc71'],[ox+170,oy-40,30,'#26b765'],[ox+80,oy+120,-10,'#1f9d55'],[ox-40,oy+160,40,'#2ecc71']].forEach(([x,y,r,c]) => svg += leaf(x, y, 26, 9, r, c));
-      // ang pow on the armrest
-      svg += `<g transform="rotate(-14 90 240)"><rect x="60" y="190" width="64" height="94" rx="8" fill="#D7262E"/><circle cx="92" cy="226" r="14" fill="${Y}"/></g>`;
-      [[70,120,14],[690,330,14],[660,520,10],[120,480,10],[650,110,10]].forEach(([x,y,r]) => svg += sparkle(x,y,r,Y));
+      // lantern made of stacked combs, shaving-brush tassel
+      const cx = 380, cy = 265, rx = 210, ry = 165;
+      svg += `<path d="M${cx} 0 V70" stroke="${C}" stroke-width="4"/><circle cx="${cx}" cy="10" r="12" fill="none" stroke="${C}" stroke-width="5"/>`;
+      svg += `<rect x="${cx-80}" y="66" width="160" height="30" rx="10" fill="${C}"/>`;
+      for (let k = 0; k < 7; k++) { const y = 102 + k*44, dy = (y + 20 - cy)/ry, w = Math.max(150, 2*rx*Math.sqrt(Math.max(0, 1 - dy*dy)));
+        svg += `<g transform="translate(${cx} ${y})">${combL(w, 20, k%2?Y2:Y)}</g>`; }
+      svg += `<rect x="${cx-80}" y="414" width="160" height="30" rx="10" fill="${C}"/>`;
+      // shaving brush tassel (handle + bristles)
+      svg += `<rect x="${cx-24}" y="444" width="48" height="40" rx="8" fill="${C}"/><rect x="${cx-30}" y="478" width="60" height="10" rx="4" fill="${Y2}"/>`;
+      svg += `<path d="M${cx-28} 488 C${cx-48} 520 ${cx-44} 560 ${cx} 570 C${cx+44} 560 ${cx+48} 520 ${cx+28} 488 Z" fill="${Y}"/>`;
+      for (let i = -3; i <= 3; i++) svg += `<path d="M${cx+i*7} 492 Q${cx+i*9} 530 ${cx+i*10} 560" stroke="${Y2}" stroke-width="3" fill="none"/>`;
+      // side scissors as hanging charms
+      svg += `<path d="M150 0 V120" stroke="${C}" stroke-width="3" opacity=".7"/>` + scis(150, 170, 1, 90, C, Y);
+      svg += `<path d="M610 0 V150" stroke="${C}" stroke-width="3" opacity=".7"/>` + scis(610, 200, 1, 90, C, Y);
+      [[90,330,14],[680,350,14],[120,500,10],[650,520,10]].forEach(([x,y,r]) => svg += sparkle(x,y,r,Y));
     } else if (kind === 'raya') {
-      // back of the head: songkok on, fresh fade and clean neckline, baju Melayu collar
-      svg += disc(380, 300, 250, Y);
-      svg += ketupatS(120, 150, 46) + ketupatS(650, 120, 38);
-      svg += head(380, 120, .82, { songkok:true, shirt:C, collar:'#E8E2D2' });
+      // ketupat framed by four combs, teeth pointing in like the weave
+      const cx = 380, cy = 270, r = 200;
+      svg += `<path d="M${cx} 0 V${cy-r}" stroke="${C}" stroke-width="4"/>`;
+      svg += `<clipPath id="kw"><path d="M${cx} ${cy-r+30} L${cx+r-30} ${cy} L${cx} ${cy+r-30} L${cx-r+30} ${cy} Z"/></clipPath><g clip-path="url(#kw)">`;
+      svg += `<rect x="${cx-r}" y="${cy-r}" width="${2*r}" height="${2*r}" fill="${Y2}"/>`;
+      for (let k = -6; k <= 6; k++) svg += `<path d="M${cx-r} ${cy+k*56} l${2*r} ${-2*r} v26 l${-2*r} ${2*r} Z" fill="${C}" opacity=".9"/>`;
+      for (let k = -6; k <= 6; k++) svg += `<path d="M${cx-r} ${cy+k*56+28} l${2*r} ${2*r} v12 l${-2*r} ${-2*r} Z" fill="${Y}"/>`;
+      svg += `</g>`;
+      const L = r*Math.SQRT2 - 20;
+      [[cx+r/2, cy-r/2, 45],[cx-r/2, cy-r/2, -45],[cx+r/2, cy+r/2, 135],[cx-r/2, cy+r/2, 225]].forEach(([x,y,a]) =>
+        svg += `<g transform="translate(${x} ${y}) rotate(${a}) translate(0 -14)">${combL(L, 26, Y)}</g>`);
+      svg += `<path d="M${cx-8} ${cy+r-6} l-30 120 M${cx+8} ${cy+r-6} l34 100" stroke="${Y}" stroke-width="16" stroke-linecap="round"/>`;
+      [[90,120,14],[680,150,14],[110,420,10],[660,440,12]].forEach(([x,y,rr]) => svg += sparkle(x,y,rr,C));
     } else if (kind === 'haji') {
-      // father and son from behind, matching fresh cuts and songkok
-      svg += disc(380, 300, 250, C);
-      svg += head(290, 110, .74, { songkok:true, shirt:N, collar:'#13284f', skin:'#B57B50', skin2:'#9a6440' });
-      svg += head(525, 250, .5, { songkok:true, shirt:Y, collar:Y2, skin:'#C68B5E' });
-    } else if (kind === 'merdeka') {
-      // crescent + 14-point star shaved into the fade as a hair design
-      const sh = '#C68B5E', st = (cx, cy, R, r) => { let p=''; for (let i=0;i<28;i++){const a=-Math.PI/2+i*Math.PI/14, d=i%2?r:R; p+=(i?'L':'M')+(cx+Math.cos(a)*d).toFixed(1)+' '+(cy+Math.sin(a)*d).toFixed(1);} return p+'Z'; };
-      const design = `<path d="M-18 70 a62 62 0 1 0 0 124 a50 50 0 1 1 0 -124 Z" fill="none" stroke="${sh}" stroke-width="7" transform="translate(-40 0)"/>
-        <path d="${st(52, 132, 52, 22)}" fill="none" stroke="${sh}" stroke-width="6" stroke-linejoin="round"/>`;
-      svg += disc(380, 300, 250, Y);
-      // red-white stripe ribbon behind (Jalur Gemilang colours) as a backdrop band
-      for (let i = 0; i < 7; i++) svg += `<rect x="130" y="${70+i*30}" width="500" height="15" fill="${i%2?'rgba(255,255,255,.0)':'rgba(204,0,1,.0)'}"/>`;
-      svg += head(380, 110, .82, { shirt:'#FFFFFF', collar:'#CC0001', design });
-      svg += `<g transform="translate(540 470) rotate(-8)"><rect x="0" y="0" width="120" height="60" fill="#fff"/>` +
-        [0,1,2,3,4,5,6].map(i => `<rect x="0" y="${i*60/7}" width="120" height="${60/14}" fill="#CC0001"/>`).join('') +
-        `<rect x="0" y="0" width="60" height="34" fill="#010066"/><circle cx="20" cy="17" r="11" fill="#FFCC00"/><circle cx="23" cy="17" r="9.5" fill="#010066"/>
-        <path d="${st(42, 17, 10, 4)}" fill="#FFCC00"/></g>`;
-    } else if (kind === 'msday') {
-      // 14 heads, 14 different hairstyles, in a ring around the star: every style, one Malaysia
-      const cx = 380, cy = 290, tones = ['#E8BE94','#C68B5E','#8D5A3B','#B57B50','#6E4329','#D9A273','#A0673F'];
-      const mini = (x, y, k) => {
-        const t = tones[k % tones.length], hr = ['#17181c','#2b1d14','#17181c','#3a2a1e'][k%4], st = k % 7;
-        let g = `<g transform="translate(${x} ${y})"><path d="M-46 60 C-40 40 -20 34 0 34 C20 34 40 40 46 60 Z" fill="${[Y,C,Y2][k%3]}"/>`;
-        g += `<rect x="-11" y="18" width="22" height="22" rx="6" fill="${t}"/><ellipse cx="0" cy="0" rx="26" ry="31" fill="${t}"/>`;
-        if (st === 0) g += `<path d="M-26 -2 A26 31 0 0 1 26 -2 L24 8 Q0 2 -24 8 Z" fill="${hr}"/>`;                         // fade
-        if (st === 1) for (let i=0;i<9;i++) g += `<circle cx="${-20+(i%5)*10}" cy="${-22+Math.floor(i/5)*10}" r="8" fill="${hr}"/>`; // curls
-        if (st === 2) g += `<path d="M-26 -4 A26 31 0 0 1 26 -4 Q0 -10 -26 -4 Z" fill="${hr}" opacity=".6"/>`;              // buzz
-        if (st === 3) g += `<path d="M-28 -6 A28 32 0 0 1 28 -6 L28 30 Q0 38 -28 30 Z" fill="${hr}"/>`;                     // long
-        if (st === 4) g += `<path d="M-26 -2 A26 31 0 0 1 26 -2 Q0 -6 -26 -2 Z" fill="${hr}"/><circle cx="0" cy="-34" r="11" fill="${hr}"/>`; // bun
-        if (st === 5) g += `<circle cx="0" cy="-10" r="36" fill="${hr}"/>`;                                                 // afro
-        if (st === 6) g += `<path d="M-8 -30 Q0 -46 8 -30 L8 10 L-8 10 Z" fill="${hr}"/><path d="M-26 -2 A26 31 0 0 1 26 -2" stroke="${hr}" stroke-width="2" fill="none" opacity=".4"/>`; // mohawk
-        return g + '</g>';
+      // lanterns shaped like hair clippers: blade = the fringe, light in the window
+      const clipLantern = (x, top, s) => {
+        let g = `<path d="M${x} 0 V${top}" stroke="${C}" stroke-width="${3*s}"/>`;
+        g += `<path d="M${x-50*s} ${top+44*s} Q${x} ${top-14*s} ${x+50*s} ${top+44*s} Z" fill="${C}"/>`;
+        g += `<rect x="${x-104*s}" y="${top+40*s}" width="${208*s}" height="${270*s}" rx="${42*s}" fill="${Y}"/>`;
+        g += `<rect x="${x-70*s}" y="${top+80*s}" width="${140*s}" height="${170*s}" rx="${70*s}" fill="${N}"/>`;
+        g += `<circle cx="${x}" cy="${top+176*s}" r="${60*s}" fill="rgba(255,186,0,.18)"/>` + flame(x, top+200*s, 2.1*s);
+        g += `<rect x="${x+82*s}" y="${top+120*s}" width="${14*s}" height="${44*s}" rx="${7*s}" fill="${C}"/>`;
+        g += `<rect x="${x-116*s}" y="${top+302*s}" width="${232*s}" height="${22*s}" rx="${8*s}" fill="${C}"/>`;
+        for (let i = 0; i < 14; i++) g += `<rect x="${x-108*s+i*16*s}" y="${top+318*s}" width="${9*s}" height="${30*s}" rx="${3*s}" fill="${C}"/>`;
+        return g;
       };
-      let star = ''; for (let i = 0; i < 28; i++) { const a = -Math.PI/2 + i*Math.PI/14, r = i%2 ? 70 : 140; star += (i?'L':'M') + (cx+Math.cos(a)*r).toFixed(1) + ' ' + (cy+Math.sin(a)*r).toFixed(1); }
-      svg += `<path d="${star}Z" fill="${Y}"/><circle cx="${cx}" cy="${cy}" r="66" fill="${N}"/>`;
-      svg += `<text x="${cx}" y="${cy+16}" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="44" fill="${Y}">16.09</text>`;
-      for (let k = 0; k < 14; k++) { const a = -Math.PI/2 + k*2*Math.PI/14; svg += mini(cx + Math.cos(a)*238, cy + Math.sin(a)*226 - 14, k); }
+      svg += clipLantern(380, 90, 1.05) + clipLantern(130, 60, .55) + clipLantern(630, 60, .55);
+      [[70,360,14],[700,380,14],[250,520,10],[520,520,10]].forEach(([x,y,r]) => svg += sparkle(x,y,r,Y));
+    } else if (kind === 'merdeka') {
+      // Jalur Gemilang with 14 comb stripes, flown from a barber-pole mast
+      const R0 = '#CC0001', B0 = '#010066', G0 = '#FFCC00', fx0 = 170, fy0 = 70, W = 500, H = 280, sh = H/14;
+      svg += pole('mp', 104, 60, 44, 470, ['#FFFFFF', R0, B0]);
+      for (let i = 0; i < 14; i++) svg += `<rect x="${fx0}" y="${fy0+i*sh}" width="${W}" height="${sh+.5}" fill="${i%2?'#FFFFFF':R0}"/>`;
+      svg += `<rect x="${fx0-6}" y="${fy0}" width="8" height="${H}" fill="${C}"/>`;
+      svg += `<rect x="${fx0}" y="${fy0}" width="${W/2}" height="${sh*8}" fill="${B0}"/>`;
+      const ccx = fx0 + 84, ccy = fy0 + sh*4;
+      svg += `<circle cx="${ccx}" cy="${ccy}" r="56" fill="${G0}"/><circle cx="${ccx+15}" cy="${ccy}" r="48" fill="${B0}"/>`;
+      svg += `<path d="${star14(fx0+178, ccy, 52, 22)}" fill="${G0}"/>`;
+      svg += `<text x="${fx0+4}" y="${fy0+H+140}" font-family="Montserrat" font-weight="900" font-size="150" fill="${Y}" letter-spacing="-6">70</text>`;
+      svg += `<text x="${fx0+220}" y="${fy0+H+76}" font-family="Montserrat" font-weight="800" font-size="34" fill="${C}" letter-spacing="4">YEARS</text>`;
+      svg += `<text x="${fx0+220}" y="${fy0+H+124}" font-family="Montserrat" font-weight="800" font-size="34" fill="${C}" letter-spacing="4">1957–2027</text>`;
+    } else if (kind === 'msday') {
+      // 14-point star built from 14 straight razors
+      const cx = 380, cy = 285;
+      const razor = k => `<g transform="rotate(${k*360/14} ${cx} ${cy})">
+        <rect x="${cx-12}" y="${cy-178}" width="24" height="96" rx="12" fill="${k%2?Y2:Y}"/>
+        <circle cx="${cx}" cy="${cy-100}" r="4" fill="${N}"/><circle cx="${cx}" cy="${cy-160}" r="6" fill="${N}"/>
+        <path d="M${cx-10} ${cy-176} C${cx-14} ${cy-210} ${cx-12} ${cy-262} ${cx-4} ${cy-282} L${cx+26} ${cy-282} C${cx+32} ${cy-266} ${cx+30} ${cy-206} ${cx+18} ${cy-178} Z" fill="${C}"/>
+        <path d="M${cx+26} ${cy-280} C${cx+31} ${cy-262} ${cx+29} ${cy-206} ${cx+18} ${cy-180}" stroke="#9aa3b5" stroke-width="5" fill="none"/>
+        <path d="M${cx-4} ${cy-282} q-12 -6 -6 -18" stroke="${C}" stroke-width="6" fill="none" stroke-linecap="round"/></g>`;
+      for (let k = 0; k < 14; k++) svg += razor(k);
+      svg += `<circle cx="${cx}" cy="${cy}" r="76" fill="${Y}"/><circle cx="${cx}" cy="${cy}" r="62" fill="${N}"/>`;
+      svg += `<text x="${cx}" y="${cy+14}" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="40" fill="${Y}">16.09</text>`;
+      svg += `<text x="${cx}" y="${cy+42}" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="16" fill="${C}" letter-spacing="3">1963</text>`;
     } else if (kind === 'deepavali') {
-      // barber mirror ringed with bulbs, reflecting a diya flame: festival of lights, barber lights
-      const mx = 190, my = 30, mw = 380, mh = 420;
-      svg += `<rect x="${mx-40}" y="${my-40}" width="${mw+80}" height="${mh+80}" rx="44" fill="${Y2}"/>`;
-      svg += `<rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="22" fill="#0e2246"/>`;
-      svg += `<circle cx="${mx+mw/2}" cy="${my+mh*.62}" r="150" fill="rgba(255,186,0,.12)"/><circle cx="${mx+mw/2}" cy="${my+mh*.62}" r="90" fill="rgba(255,186,0,.16)"/>`;
-      svg += diya(mx+mw/2, my+mh*.72, 2.4);
-      svg += `<path d="M${mx+40} ${my+30} L${mx+120} ${my+30} L${mx+30} ${my+150} Z" fill="rgba(255,255,255,.07)"/>`;
-      for (let i = 0; i < 5; i++) { const bx = mx + 30 + i*(mw-60)/4; svg += `<circle cx="${bx}" cy="${my-20}" r="22" fill="rgba(255,236,170,.35)"/><circle cx="${bx}" cy="${my-20}" r="13" fill="#FFF4CF"/>`; }
-      for (let i = 0; i < 5; i++) { const by = my + 40 + i*(mh-80)/4;
-        for (const bx of [mx-20, mx+mw+20]) svg += `<circle cx="${bx}" cy="${by}" r="22" fill="rgba(255,236,170,.35)"/><circle cx="${bx}" cy="${by}" r="13" fill="#FFF4CF"/>`; }
-      // counter with comb + scissors
-      svg += `<rect x="60" y="${my+mh+40}" width="640" height="26" rx="10" fill="${C}"/>`;
-      svg += `<g transform="translate(0 -6)">${comb(220, my+mh+8, 150, 0, Y, false).replace(/height="0"/g,'height="0"')}</g>`;
-      svg += scis(560, my+mh+24, .7, 0, C, Y);
-      [[70,80,14],[700,120,14],[60,330,10],[710,360,10]].forEach(([x,y,r]) => svg += sparkle(x,y,r,Y));
+      // kolam made of 8 open scissors (blades = petals) around a diya
+      const cx = 380, cy = 280;
+      for (let k = 0; k < 24; k++) { const a = k*Math.PI/12; svg += `<circle cx="${cx+Math.cos(a)*262}" cy="${cy+Math.sin(a)*262}" r="${k%2?5:8}" fill="${k%2?C:Y}"/>`; }
+      for (let k = 0; k < 8; k++) { const a = k*45;
+        svg += `<path d="M${cx} ${cy-240} Q${cx+46} ${cy-190} ${cx} ${cy-140} Q${cx-46} ${cy-190} ${cx} ${cy-240} Z" fill="${Y2}" transform="rotate(${a+22.5} ${cx} ${cy})"/>`;
+        const rr = 150, x = cx + Math.cos((a-90)*Math.PI/180)*rr, y = cy + Math.sin((a-90)*Math.PI/180)*rr;
+        svg += scis(x, y, 1.45, a-90, C, Y); }
+      svg += `<circle cx="${cx}" cy="${cy}" r="96" fill="${Y}"/><circle cx="${cx}" cy="${cy}" r="82" fill="${N}"/>`;
+      svg += `<circle cx="${cx}" cy="${cy}" r="70" fill="rgba(255,186,0,.14)"/>` + diya(cx, cy+30, 1.5);
     }
     $('art').innerHTML = svg + '</svg>';
   }
