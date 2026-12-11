@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="poster.css">
+<style>
+  body.cream { background:var(--cream); color:var(--navy); }
+  body.cream::after { mix-blend-mode:multiply; opacity:.05; }
+  body.cream .h1 em { color:var(--navy); background:var(--yellow); padding:0 .12em; margin-left:-.04em; }
+  body.cream .footer { border-top-color:rgba(9,25,54,.15); }
+  body.cream .footer .book span, body.cream .eyebrow, body.cream .count b { color:#c98f00; }
+  body.cream .eyebrow::before { background:#c98f00; }
+  body.cream .pts li::before { background:var(--navy); }
+  body.cream .note { color:rgba(9,25,54,.6); }
+  body.cream .logo-navy { display:block; } body.cream .logo-cream { display:none; }
+  .logo-navy { display:none; }
+  .head { position:absolute; left:var(--m); right:var(--m); top:84px; display:flex; justify-content:space-between; align-items:center; }
+  .count { font-weight:800; font-size:22px; letter-spacing:.2em; opacity:.85; } .count b { color:var(--yellow); }
+  .big { position:absolute; right:40px; top:150px; font-weight:900; font-size:420px; line-height:1; letter-spacing:-.04em;
+    color:rgba(255,186,0,.09); }
+  body.cream .big { color:rgba(9,25,54,.06); }
+  body.cream .h1 { line-height:1.16; top:520px; }
+  body.cream .pts { top:830px; }
+  .disc { position:absolute; left:var(--m); top:200px; width:300px; height:300px; border-radius:50%; background:var(--yellow);
+    display:grid; place-items:center; }
+  .disc img { width:190px; height:190px; }
+  .h1 { position:absolute; left:var(--m); right:var(--m); top:560px; font-size:104px; }
+  .pts { position:absolute; left:var(--m); right:var(--m); top:800px; list-style:none; display:flex; flex-direction:column; gap:22px; }
+  .pts li { position:relative; padding-left:44px; font-weight:600; font-size:32px; line-height:1.32; }
+  .pts li::before { content:''; position:absolute; left:4px; top:16px; width:14px; height:14px; background:var(--yellow); transform:rotate(45deg); }
+  .note { position:absolute; left:var(--m); right:var(--m); bottom:176px; font-weight:600; font-size:22px; color:rgba(250,248,242,.55); letter-spacing:.02em; }
+</style></head>
+<body>
+  <div class="big" id="big"></div>
+  <div class="head"><div class="eyebrow">Tips penjagaan rambut</div><div class="count" id="count"></div></div>
+  <div class="disc"><img id="ic" alt=""></div>
+  <div class="h1" id="h1"></div>
+  <ul class="pts" id="pts"></ul>
+  <div class="note" id="note"></div>
+  <div class="footer"><img class="logo logo-cream" src="img/logo.png" alt=""><img class="logo logo-navy" src="img/logo-navy.png" alt=""><div class="book">Ela's Barbershop<span>www.elasbarbershop.com</span></div></div>
+<script>
+  const q = new URLSearchParams(location.search), $ = id => document.getElementById(id);
+  if (q.get('cream')) document.body.classList.add('cream');
+  $('big').textContent = q.get('n').padStart(2,'0');
+  $('count').innerHTML = '<b>' + q.get('n').padStart(2,'0') + '</b> / ' + q.get('of').padStart(2,'0');
+  $('ic').src = 'img/ic-' + q.get('ic') + '.svg';
+  $('h1').innerHTML = q.get('h1');
+  $('pts').innerHTML = q.get('pts').split('|').map(s => '<li>' + s + '</li>').join('');
+  $('note').textContent = q.get('note') || '';
+</script>
+</body></html>

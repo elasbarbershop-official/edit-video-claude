@@ -14,3 +14,19 @@ Nothing is scheduled without owner approval.
 | 02-pilih-fade.png | Low, mid atau high fade? (komen pilihan) | Low, mid atau high fade? Komen pilihan anda 👇 #elasbarbershop #fadehaircut |
 | 03-kemas-setiap-sudut.png | Proses → hasil dari belakang (Barber Yoiey footage, tiada muka) | Detail itu penting. Kemas dari setiap sudut ✂️ DM untuk tempah. #elasbarbershop #gayarambut |
 | 04-siri-di-sebalik-kerusi.png | Pengenalan siri "Di Sebalik Kerusi Barber — by Ela's" | Siri baru! Di Sebalik Kerusi Barber: lebih daripada sekadar gunting rambut. Follow untuk episod seterusnya 🎬 #elasbarbershop |
+
+## Carousel: 5 tips jaga rambut ala barber (`tips/`, 7 slides, tanpa muka)
+
+Post as one Instagram/Facebook carousel in order 00 → 06 (or single slides on Threads). Claims match the published
+siri videos (#8 air panas/suam, #51 pomade vs wax) and topic #6's AAD source on wash frequency; footnotes
+"bergantung pada jenis rambut" kept. No medical claims.
+
+**Kapsyen cadangan (IG/FB):**
+5 tips jaga rambut ala barber 💈 Simple, tapi ramai terlepas pandang 👇
+🚿 Syampu guna air suam
+🧴 Syampu ikut keperluan kulit kepala
+🌬️ Keringkan dengan lembut
+✨ Produk? Sikit dulu
+✂️ Trim berkala (biasanya 3–4 minggu untuk gaya pendek)
+*Bergantung pada jenis rambut. Simpan & kongsi dengan kawan! Nak potongan kemas? DM untuk tempah.
+#tipsrambut #penjagaanrambut #rambutlelaki #hairtipsmalaysia #barbermalaysia #haircutmalaysia #gayarambut #menshaircare #reelsmalaysia #elasbarbershop
