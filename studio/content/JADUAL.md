@@ -174,3 +174,15 @@ Slot utama hari ini sudah dipakai oleh video siri "kulit kepala berminyak", jadi
 | 19:00 | Facebook Reel | haircut-0812.mp4 | 458222961 |
 | 20:00 | YouTube video 16:9 | haircut-0812-16x9.mp4 | 458223058 |
 | 21:00 | Threads | haircut-0812.mp4 | 458223136 |
+
+## Poster tips penjagaan rambut (setiap 2 hari, 09:00, owner approved 12 Dis 2026)
+
+Imej dari `posters/tips/` (reka bentuk grafik, tanpa muka, tidak ditanda AI). IG+FB satu pos; Threads berasingan.
+
+| Tarikh | Tip | IG+FB id | Threads id |
+|---|---|---|---|
+| Ahad 13 Dis | 01 Syampu guna air suam | 464369603 | 464370053 |
+| Selasa 15 Dis | 02 Syampu ikut keperluan | 464369674 | 464370125 |
+| Khamis 17 Dis | 03 Keringkan dengan lembut | 464369751 | 464370195 |
+| Sabtu 19 Dis | 04 Produk? Sikit dulu | 464369829 | 464370254 |
+| Isnin 21 Dis | 05 Trim secara berkala | 464369906 | 464370301 |
