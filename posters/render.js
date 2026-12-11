@@ -38,8 +38,8 @@ jobs.push(
 // Festive greetings
 fs.mkdirSync(path.join(__dirname, 'festive'), { recursive: true });
 jobs.push(
-  ['festive/krismas-2026', 'festive.html?' + new URLSearchParams({kind:'xmas', tag:'25.12', eb:"Season's greetings", h1:'Merry<br><em>Christmas</em>', msg:'Wishing you a joyful day filled with love, laughter and the people who matter most.', foot:"From all of us at Ela's Barbershop<span>www.elasbarbershop.com</span>"})],
-  ['festive/tahun-baru-2027', 'festive.html?' + new URLSearchParams({kind:'ny', tag:'01.01', eb:'Hello 2027', h1:'Happy <em>New Year</em>', msg:'Thank you for your support throughout 2026.<br>New year, fresh look, new energy!', foot:"From all of us at Ela's Barbershop<span>www.elasbarbershop.com</span>"})],
+  ['festive/krismas-2026', 'festive.html?' + new URLSearchParams({kind:'xmas', tag:'25.12', eb:"Season's greetings", h1:'Merry<br><em>Christmas</em>', msg:'Look sharp, celebrate sharper.<br>Have a joyful Christmas with your loved ones.', foot:"From all of us at Ela's Barbershop<span>www.elasbarbershop.com</span>"})],
+  ['festive/tahun-baru-2027', 'festive.html?' + new URLSearchParams({kind:'ny', tag:'01.01', eb:'Cut the old. Style the new.', h1:'Happy <em>New Year</em>', msg:'Thank you for your support throughout 2026.<br>New year, fresh cut, new you!', foot:"From all of us at Ela's Barbershop<span>www.elasbarbershop.com</span>"})],
 );
 module.exports = { jobs, src };
 if (require.main === module) (async () => {

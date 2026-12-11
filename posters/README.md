@@ -54,12 +54,12 @@ Simpan & kongsi dengan kawan! DM untuk tempah slot anda 📩
 
 Belum dijadualkan di Metricool (penjadualan ditolak pada 11 Dis; tunggu kelulusan owner).
 
-Poster perayaan menggunakan bahasa **English** (owner, 11 Dis 2026).
+Poster perayaan menggunakan bahasa **English** dan mesti nampak jelas sebagai barbershop (owner, 11 Dis 2026): pokok Krismas daripada sikat bertingkat + batang tiang barber + hiasan gunting; Tahun Baru = gunting memotong "2026", konfeti potongan rambut.
 
 **Christmas (IG/FB):**
 Merry Christmas 🎄✨
 
-Wishing you a joyful day filled with love, laughter and the people who matter most.
+Look sharp, celebrate sharper. Have a joyful Christmas with your loved ones.
 
 From all of us at Ela's Barbershop 💈
 
@@ -68,7 +68,7 @@ From all of us at Ela's Barbershop 💈
 **New Year (IG/FB):**
 Happy New Year 2027 🎉
 
-Thank you for your support throughout 2026. New year, fresh look, new energy! ✂️
+Cut the old, style the new ✂️ Thank you for your support throughout 2026. New year, fresh cut, new you!
 
 From all of us at Ela's Barbershop 💈
 
