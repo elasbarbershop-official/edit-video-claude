@@ -175,14 +175,21 @@ Slot utama hari ini sudah dipakai oleh video siri "kulit kepala berminyak", jadi
 | 20:00 | YouTube video 16:9 | haircut-0812-16x9.mp4 | 458223058 |
 | 21:00 | Threads | haircut-0812.mp4 | 458223136 |
 
-## Poster tips penjagaan rambut (setiap 2 hari, 09:00, owner approved 12 Dis 2026)
+## Reel tips rambut (setiap 2 hari, 09:00, owner approved 12 Dis 2026)
 
-Imej dari `posters/tips/` (reka bentuk grafik, tanpa muka, tidak ditanda AI). IG+FB satu pos; Threads berasingan.
+Reel 9:16 dari `posters/reels/renders/` (grafik tanpa muka, muzik trap, logo outro; tidak ditanda AI).
+IG Reel + FB Reel satu pos; Threads berasingan (video sama, kapsyen pendek). Set 1 asalnya pos gambar,
+ditukar kepada Reel bermuzik atas permintaan owner ("use some trap music").
 
-| Tarikh | Tip | IG+FB id | Threads id |
+| Tarikh | Reel | IG+FB id | Threads id |
 |---|---|---|---|
-| Ahad 13 Dis | 01 Syampu guna air suam | 464369603 | 464370053 |
-| Selasa 15 Dis | 02 Syampu ikut keperluan | 464369674 | 464370125 |
-| Khamis 17 Dis | 03 Keringkan dengan lembut | 464369751 | 464370195 |
-| Sabtu 19 Dis | 04 Produk? Sikit dulu | 464369829 | 464370254 |
-| Isnin 21 Dis | 05 Trim secara berkala | 464369906 | 464370301 |
+| Ahad 13 Dis | tips-01 Syampu guna air suam | 464410319 | 464410362 |
+| Selasa 15 Dis | tips-02 Syampu ikut keperluan | 464410416 | 464410453 |
+| Khamis 17 Dis | tips-03 Keringkan dengan lembut | 464410510 | 464410544 |
+| Sabtu 19 Dis | tips-04 Produk? Sikit dulu | 464410605 | 464410638 |
+| Isnin 21 Dis | tips-05 Trim secara berkala | 464410681 | 464410713 |
+| Rabu 23 Dis | tips2-01 Bawa gambar rujukan | 464410892 | 464410943 |
+| Jumaat 25 Dis | tips2-02 Cerita rutin anda | 464411016 | 464411045 |
+| Ahad 27 Dis | tips2-03 Tanya tentang bentuk muka | 464411134 | 464411193 |
+| Selasa 29 Dis | tips2-04 Sebut panjang dengan jelas | 464411318 | 464411378 |
+| Khamis 31 Dis | tips2-05 Tempah awal | 464411461 | 464411499 |
