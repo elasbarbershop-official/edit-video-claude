@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="poster.css">
+<style>
+  .txt { position:absolute; left:var(--m); right:var(--m); top:96px; }
+  .txt .h1 { font-size:104px; margin-top:26px; }
+  .cards { position:absolute; left:var(--m); right:var(--m); top:470px; display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .card { position:relative; height:560px; background:linear-gradient(180deg,#132c57,#0c1f40); border:1.5px solid rgba(250,248,242,.12); overflow:hidden; }
+  .card.on { background:var(--yellow); border-color:var(--yellow); }
+  .card img { position:absolute; left:50%; bottom:96px; width:330px; transform:translateX(-50%); }
+  .card .n { position:absolute; top:22px; left:24px; font-weight:800; font-size:18px; letter-spacing:.24em; color:rgba(250,248,242,.55); }
+  .card.on .n { color:rgba(9,25,54,.6); }
+  .card .lab { position:absolute; left:0; right:0; bottom:0; height:96px; display:grid; place-items:center; background:var(--navy);
+    font-weight:900; font-size:32px; letter-spacing:.12em; text-transform:uppercase; }
+  .card.on .lab { color:var(--yellow); }
+  .ask { position:absolute; left:var(--m); right:var(--m); top:1070px; font-weight:700; font-size:30px; color:rgba(250,248,242,.85); }
+  .ask b { color:var(--yellow); font-weight:900; }
+</style></head>
+<body>
+  <div class="txt">
+    <div class="eyebrow">Pilih gaya anda</div>
+    <div class="h1">Low, mid<br>atau <em>high fade?</em></div>
+  </div>
+  <div class="cards">
+    <div class="card"><span class="n">01</span><img src="img/char-low.svg" alt=""><div class="lab">Low</div></div>
+    <div class="card on"><span class="n">02</span><img src="img/char-mid.svg" alt=""><div class="lab">Mid</div></div>
+    <div class="card"><span class="n">03</span><img src="img/char-high.svg" alt=""><div class="lab">High</div></div>
+  </div>
+  <div class="ask">Komen <b>LOW</b>, <b>MID</b> atau <b>HIGH</b>: gaya mana pilihan anda?</div>
+  <div class="footer"><img class="logo" src="img/logo.png" alt=""><div class="book">DM untuk tempah<span>www.elasbarbershop.com</span></div></div>
+</body></html>

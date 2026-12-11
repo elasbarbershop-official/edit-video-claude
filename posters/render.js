@@ -3,9 +3,9 @@ const { chromium } = require('playwright');
 const path = require('path');
 const src = 'file://' + path.join(__dirname, 'src');
 const jobs = [
-  ['01-transformasi-wan', 'transformasi.html?' + new URLSearchParams({h1:'Kerinting ke<br><em>lurus kemas.</em>', barber:'Wan', b:'img/wan-before.jpg', a:'img/wan-after.jpg', bpos:'48% 40%', apos:'40% 40%'})],
-  ['02-transformasi-yoiey', 'transformasi.html?' + new URLSearchParams({h1:'Dari serabut<br>ke <em>kemas.</em>', barber:'Yoiey', b:'img/yoiey-before.jpg', a:'img/yoiey-after2.jpg', bpos:'45% 40%', apos:'40% 40%'})],
-  ['03-tempah-slot', 'tempah.html'],
+  ['01-tempah-slot', 'tempah.html'],
+  ['02-pilih-fade', 'fade.html'],
+  ['03-kemas-setiap-sudut', 'pair.html?' + new URLSearchParams({eb:'Detail itu penting', h1:'Kemas dari<br><em>setiap sudut.</em>', lb:'Proses', la:'Hasil', b:'img/back-process.jpg', a:'img/back-final.jpg', bpos:'60% 40%', apos:'40% 45%'})],
   ['04-siri-di-sebalik-kerusi', 'siri.html'],
 ];
 (async () => {

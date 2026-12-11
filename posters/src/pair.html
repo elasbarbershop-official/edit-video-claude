@@ -4,7 +4,7 @@
   .split { position:absolute; left:0; right:0; top:0; height:860px; display:grid; grid-template-columns:1fr 1fr; gap:6px; background:var(--yellow); }
   .half { position:relative; overflow:hidden; }
   .half img { width:100%; height:100%; object-fit:cover; object-position:var(--pos,50% 35%); display:block; }
-  .before img { filter:saturate(.75) brightness(.92); }
+  
   .half::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg, rgba(9,25,54,0) 62%, rgba(9,25,54,.85) 100%); }
   .lab { position:absolute; left:40px; bottom:40px; z-index:2; display:flex; align-items:center; gap:14px;
     font-weight:800; font-size:22px; letter-spacing:.28em; text-transform:uppercase; }
@@ -19,15 +19,15 @@
 </style></head>
 <body>
   <div class="split">
-    <div class="half before"><img id="b" alt=""><div class="lab">Sebelum</div></div>
-    <div class="half after"><img id="a" alt=""><div class="lab">Selepas</div></div>
+    <div class="half before"><img id="b" alt=""><div class="lab" id="lb">Sebelum</div></div>
+    <div class="half after"><img id="a" alt=""><div class="lab" id="la">Selepas</div></div>
   </div>
   <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#091936" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M12 5l7 7-7 7"/></svg></div>
   <div class="txt"><div class="eyebrow" id="eb"></div><div class="h1" id="h1"></div></div>
   <div class="footer"><img class="logo" src="img/logo.png" alt=""><div class="book">DM untuk tempah<span>www.elasbarbershop.com</span></div></div>
 <script>
   const q = new URLSearchParams(location.search), $ = id => document.getElementById(id);
-  $('h1').innerHTML = q.get('h1'); $('eb').textContent = 'Transformasi · Barber ' + q.get('barber');
+  $('h1').innerHTML = q.get('h1'); $("eb").textContent = q.get("eb"); if (q.get("lb")) $("lb").textContent = q.get("lb"); if (q.get("la")) $("la").textContent = q.get("la");
   $('b').src = q.get('b'); $('a').src = q.get('a');
   if (q.get('bpos')) $('b').style.setProperty('--pos', q.get('bpos'));
   if (q.get('apos')) $('a').style.setProperty('--pos', q.get('apos'));
