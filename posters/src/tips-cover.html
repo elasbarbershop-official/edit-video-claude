@@ -2,20 +2,28 @@
 <html><head><meta charset="utf-8"><link rel="stylesheet" href="poster.css">
 <style>
   .head { position:absolute; left:var(--m); right:var(--m); top:84px; }
-  .h1 { position:absolute; left:var(--m); right:var(--m); top:220px; font-size:124px; text-transform:uppercase; line-height:.92; }
-  .sub2 { position:absolute; left:var(--m); top:610px; font-weight:600; font-size:36px; color:rgba(250,248,242,.85); }
-  .grid { position:absolute; left:var(--m); right:var(--m); top:740px; display:grid; grid-template-columns:repeat(5,1fr); gap:20px; }
+  .stack { position:absolute; left:var(--m); right:var(--m); top:170px; bottom:210px; display:flex; flex-direction:column; justify-content:center; gap:44px; }
+  .h1 { font-size:124px; text-transform:uppercase; line-height:.92; }
+  .sub2 { font-weight:600; font-size:36px; color:rgba(250,248,242,.85); margin-top:-12px; }
+  .grid { display:grid; grid-template-columns:repeat(5,1fr); gap:20px; }
   .grid div { aspect-ratio:1; border-radius:50%; background:var(--yellow); display:grid; place-items:center; }
   .grid div:nth-child(even) { background:var(--cream); }
   .grid img { width:62%; }
-  .swipe { position:absolute; left:var(--m); top:990px; display:flex; align-items:center; gap:16px; font-weight:800; font-size:24px; letter-spacing:.22em; text-transform:uppercase; color:var(--yellow); }
+  .swipe { display:flex; align-items:center; gap:16px; font-weight:800; font-size:24px; letter-spacing:.22em; text-transform:uppercase; color:var(--yellow); }
   .swipe svg { width:40px; height:24px; }
 </style></head>
 <body>
-  <div class="head"><div class="eyebrow">Tips penjagaan rambut</div></div>
-  <div class="h1">5 tips jaga<br><em>rambut</em><br>ala barber</div>
-  <div class="sub2">Simple, tapi ramai terlepas pandang.</div>
-  <div class="grid"><div><img src="img/ic-thermo.svg"></div><div><img src="img/ic-shower.svg"></div><div><img src="img/ic-hairdryer.svg"></div><div><img src="img/ic-jar.svg"></div><div><img src="img/ic-scissors.svg"></div></div>
-  <div class="swipe">Swipe <svg viewBox="0 0 40 24" fill="none" stroke="#FFBA00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h34M26 3l10 9-10 9"/></svg></div>
+  <div class="head"><div class="eyebrow" id="eb">Tips penjagaan rambut</div></div>
+  <div class="stack"><div class="h1" id="h1">5 tips jaga<br><em>rambut</em><br>ala barber</div>
+  <div class="sub2" id="sub">Simple, tapi ramai terlepas pandang.</div>
+  <div class="grid" id="grid"><div><img src="img/ic-thermo.svg"></div><div><img src="img/ic-shower.svg"></div><div><img src="img/ic-hairdryer.svg"></div><div><img src="img/ic-jar.svg"></div><div><img src="img/ic-scissors.svg"></div></div>
+  <div class="swipe">Swipe <svg viewBox="0 0 40 24" fill="none" stroke="#FFBA00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h34M26 3l10 9-10 9"/></svg></div></div>
   <div class="footer"><img class="logo" src="img/logo.png" alt=""><div class="book">Ela's Barbershop<span>www.elasbarbershop.com</span></div></div>
+<script>
+  const q = new URLSearchParams(location.search), $ = id => document.getElementById(id);
+  if (q.get('eb')) $('eb').textContent = q.get('eb');
+  if (q.get('h1')) $('h1').innerHTML = q.get('h1');
+  if (q.get('sub')) $('sub').textContent = q.get('sub');
+  if (q.get('ics')) $('grid').innerHTML = q.get('ics').split(',').map(n => '<div><img src="img/ic-' + n + '.svg"></div>').join('');
+</script>
 </body></html>

@@ -30,3 +30,17 @@ siri videos (#8 air panas/suam, #51 pomade vs wax) and topic #6's AAD source on 
 ✂️ Trim berkala (biasanya 3–4 minggu untuk gaya pendek)
 *Bergantung pada jenis rambut. Simpan & kongsi dengan kawan! Nak potongan kemas? DM untuk tempah.
 #tipsrambut #penjagaanrambut #rambutlelaki #hairtipsmalaysia #barbermalaysia #haircutmalaysia #gayarambut #menshaircare #reelsmalaysia #elasbarbershop
+
+## Carousel 2: 5 tips sebelum potong rambut (`tips2/`, 7 slides, tanpa muka)
+
+Service/booking advice only (no health claims). Tip 3 matches the published siri video #11 (bentuk muka).
+
+**Kapsyen cadangan (IG/FB):**
+5 tips sebelum potong rambut ✂️ Supaya hasil lebih kena dengan gaya anda 👇
+📸 Bawa gambar rujukan (depan, sisi, belakang)
+⏳ Cerita rutin styling anda
+🪞 Tanya tentang bentuk muka
+✂️ Sebut panjang dengan jelas: bila ragu, potong panjang dulu
+📅 Tempah awal & datang 5 minit awal
+Simpan & kongsi dengan kawan! DM untuk tempah slot anda 📩
+#tipsrambut #potongrambut #rambutlelaki #barbermalaysia #haircutmalaysia #gayarambut #menshairstyle #hairtipsmalaysia #reelsmalaysia #elasbarbershop
