@@ -34,6 +34,13 @@ jobs.push(
   ['tips2/05-tempah-awal', T2(5, 0, 'calendar', 'Tempah<br><em>awal.</em>', 'Elak menunggu lama pada waktu sibuk.|DM kami untuk tempah slot anda.|Datang 5 minit awal supaya tidak tergesa-gesa.')],
   ['tips2/06-simpan-kongsi', 'tips-end.html'],
 );
+
+// Festive greetings
+fs.mkdirSync(path.join(__dirname, 'festive'), { recursive: true });
+jobs.push(
+  ['festive/krismas-2026', 'festive.html?' + new URLSearchParams({kind:'xmas', tag:'25.12', eb:"Salam musim perayaan", h1:'Selamat Hari<br><em>Krismas</em>', msg:'Semoga hari anda diraikan dengan penuh kegembiraan bersama insan tersayang.', foot:"Daripada kami semua di Ela's Barbershop<span>www.elasbarbershop.com</span>"})],
+  ['festive/tahun-baru-2027', 'festive.html?' + new URLSearchParams({kind:'ny', tag:'01.01', eb:'Selamat datang 2027', h1:'Selamat <em>Tahun Baru</em>', msg:'Terima kasih atas sokongan anda sepanjang 2026. Gaya baru, semangat baru!', foot:"Daripada kami semua di Ela's Barbershop<span>www.elasbarbershop.com</span>"})],
+);
 module.exports = { jobs, src };
 if (require.main === module) (async () => {
   const b = await chromium.launch();

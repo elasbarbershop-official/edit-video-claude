@@ -1,0 +1,66 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="poster.css">
+<style>
+  .fx { position:absolute; inset:0; overflow:hidden; }
+  .fx i { position:absolute; display:block; }
+  .top { position:absolute; left:var(--m); right:var(--m); top:84px; display:flex; justify-content:space-between; align-items:center; z-index:3; }
+  .top .logo { height:86px; }
+  .art { position:absolute; left:0; right:0; top:200px; height:560px; display:grid; place-items:center; z-index:2; }
+  .txt { position:absolute; left:var(--m); right:var(--m); top:800px; z-index:3; text-align:center; }
+  .txt .eyebrow { justify-content:center; }
+  .txt .eyebrow::after { content:''; width:44px; height:3px; background:var(--yellow); }
+  .txt .h1 { font-size:104px; margin-top:22px; }
+  .msg { margin:28px auto 0; max-width:860px; font-weight:600; font-size:32px; line-height:1.38; color:rgba(250,248,242,.86); }
+  .year { font-weight:900; font-size:330px; letter-spacing:-.05em; line-height:1; color:var(--yellow);
+    text-shadow:0 20px 60px rgba(0,0,0,.35); }
+  .year span { color:transparent; -webkit-text-stroke:5px var(--cream); }
+</style></head>
+<body>
+  <div class="fx" id="fx"></div>
+  <div class="top"><img class="logo" src="img/logo.png" alt=""><span class="eyebrow" id="tag"></span></div>
+  <div class="art" id="art"></div>
+  <div class="txt"><div class="eyebrow" id="eb"></div><div class="h1" id="h1"></div><div class="msg" id="msg"></div></div>
+  <div class="footer"><img class="logo" src="img/logo.png" alt="" style="visibility:hidden"><div class="book" id="foot"></div></div>
+<script>
+  const q = new URLSearchParams(location.search), $ = id => document.getElementById(id);
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const kind = q.get('kind');
+  $('eb').textContent = q.get('eb'); $('h1').innerHTML = q.get('h1'); $('msg').textContent = q.get('msg');
+  $('tag').textContent = q.get('tag') || ''; $('foot').innerHTML = q.get('foot');
+  // footer: centre text, no logo duplicate (logo is at the top)
+  document.querySelector('.footer').style.justifyContent = 'center';
+  document.querySelector('.footer .book').style.textAlign = 'center';
+  document.querySelector('.footer .logo').style.display = 'none';
+  const fx = $('fx');
+  if (kind === 'xmas') {
+    // falling snow + small stars
+    for (let i = 0; i < 70; i++) {
+      const s = 4 + rnd() * 10, e = document.createElement('i');
+      Object.assign(e.style, { left: rnd()*1080+'px', top: (170 + rnd()*1180)+'px', width: s+'px', height: s+'px', borderRadius: '50%',
+        background: 'rgba(250,248,242,' + (0.12 + rnd()*0.35) + ')' });
+      fx.appendChild(e);
+    }
+    // geometric tree: stacked yellow chevrons, cream baubles, star on top
+    let svg = '<svg width="520" height="560" viewBox="0 0 520 560" xmlns="http://www.w3.org/2000/svg">';
+    const tiers = [[260,60,115,160],[260,120,165,250],[260,195,210,340],[260,280,255,425]];
+    tiers.forEach(([cx,top,hw,bot],k) => {
+      svg += `<path d="M${cx} ${top} L${cx+hw} ${bot} L${cx-hw} ${bot} Z" fill="${k%2 ? '#e6a700' : '#FFBA00'}"/>`;
+    });
+    svg += '<rect x="232" y="420" width="56" height="70" fill="#FAF8F2"/>';
+    [[210,190],[300,205],[190,290],[330,280],[250,265],[160,385],[360,380],[260,365],[300,395],[215,395]].forEach(([x,y],k) =>
+      svg += `<circle cx="${x}" cy="${y}" r="${k%3 ? 11 : 15}" fill="${k%2 ? '#FAF8F2' : '#091936'}"/>`);
+    svg += '<path d="M260 14 L272 46 L306 47 L279 68 L289 100 L260 81 L231 100 L241 68 L214 47 L248 46 Z" fill="#FAF8F2"/>';
+    svg += '<path d="M60 520 Q260 470 460 520" stroke="rgba(250,248,242,.35)" stroke-width="4" fill="none"/></svg>';
+    $('art').innerHTML = svg;
+  } else {
+    // confetti
+    for (let i = 0; i < 90; i++) {
+      const e = document.createElement('i'), w = 8 + rnd()*14, h = 4 + rnd()*8;
+      Object.assign(e.style, { left: rnd()*1080+'px', top: (180 + rnd()*600)+'px', width: w+'px', height: h+'px',
+        background: rnd() > .45 ? '#FFBA00' : '#FAF8F2', opacity: 0.35 + rnd()*0.6, transform: `rotate(${rnd()*180}deg)` });
+      fx.appendChild(e);
+    }
+    $('art').innerHTML = '<div class="year">20<span>27</span></div>';
+  }
+</script>
+</body></html>
