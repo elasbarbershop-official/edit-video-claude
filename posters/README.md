@@ -44,3 +44,32 @@ Service/booking advice only (no health claims). Tip 3 matches the published siri
 📅 Tempah awal & datang 5 minit awal
 Simpan & kongsi dengan kawan! DM untuk tempah slot anda 📩
 #tipsrambut #potongrambut #rambutlelaki #barbermalaysia #haircutmalaysia #gayarambut #menshairstyle #hairtipsmalaysia #reelsmalaysia #elasbarbershop
+
+## Poster perayaan (Festive)
+
+| Fail | Cadangan masa |
+|---|---|
+| `festive/krismas-2026.png` | Jumaat 25 Dis 2026, 08:00 (IG, FB, Threads) |
+| `festive/tahun-baru-2027.png` | Jumaat 1 Jan 2027, 00:05 (IG, FB, Threads) |
+
+Belum dijadualkan di Metricool (penjadualan ditolak pada 11 Dis; tunggu kelulusan owner).
+
+**Krismas (IG/FB):**
+Selamat Hari Krismas 🎄✨
+
+Semoga hari anda diraikan dengan penuh kegembiraan bersama insan tersayang.
+
+Daripada kami semua di Ela's Barbershop 💈
+
+#selamatharikrismas #merrychristmas #krismas2026 #salammusimperayaan #elasbarbershop #barbermalaysia
+
+**Tahun Baru (IG/FB):**
+Selamat Tahun Baru 2027 🎉
+
+Terima kasih atas sokongan anda sepanjang 2026. Gaya baru, semangat baru! ✂️
+
+Daripada kami semua di Ela's Barbershop 💈
+
+#selamattahunbaru #happynewyear #2027 #tahunbaru2027 #elasbarbershop #barbermalaysia
+
+Threads: kapsyen yang sama, hashtag dikurangkan kepada 3.
