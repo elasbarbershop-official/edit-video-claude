@@ -193,3 +193,10 @@ ditukar kepada Reel bermuzik atas permintaan owner ("use some trap music").
 | Ahad 27 Dis | tips2-03 Tanya tentang bentuk muka | 464411134 | 464411193 |
 | Selasa 29 Dis | tips2-04 Sebut panjang dengan jelas | 464411318 | 464411378 |
 | Khamis 31 Dis | tips2-05 Tempah awal | 464411461 | 464411499 |
+
+## Poster perayaan (owner approved 12 Dis 2026)
+
+| Tarikh | Poster | IG+FB | Threads |
+|---|---|---|---|
+| Jum 25 Dis 2026 08:00 | `posters/festive/krismas-2026.png` (Merry Christmas, comb tree) | 464440400 | 464440451 |
+| Jum 1 Jan 2027 00:05 | `posters/festive/tahun-baru-2027.png` (Happy New Year, scissors cut 2026) | 464440501 | 464440543 |

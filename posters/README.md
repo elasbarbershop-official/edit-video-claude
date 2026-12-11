@@ -52,7 +52,7 @@ Simpan & kongsi dengan kawan! DM untuk tempah slot anda 📩
 | `festive/krismas-2026.png` | Jumaat 25 Dis 2026, 08:00 (IG, FB, Threads) |
 | `festive/tahun-baru-2027.png` | Jumaat 1 Jan 2027, 00:05 (IG, FB, Threads) |
 
-Belum dijadualkan di Metricool (penjadualan ditolak pada 11 Dis; tunggu kelulusan owner).
+Krismas dan Tahun Baru dijadualkan di Metricool (owner approved 12 Dis); id dalam `studio/content/JADUAL.md`. Poster perayaan Malaysia 2027 belum dijadualkan.
 
 Poster perayaan menggunakan bahasa **English** dan mesti nampak jelas sebagai barbershop (owner, 11 Dis 2026): pokok Krismas daripada sikat bertingkat + batang tiang barber + hiasan gunting; Tahun Baru = gunting memotong "2026", konfeti potongan rambut.
 
