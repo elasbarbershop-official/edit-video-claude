@@ -54,22 +54,24 @@ Simpan & kongsi dengan kawan! DM untuk tempah slot anda 📩
 
 Belum dijadualkan di Metricool (penjadualan ditolak pada 11 Dis; tunggu kelulusan owner).
 
-**Krismas (IG/FB):**
-Selamat Hari Krismas 🎄✨
+Poster perayaan menggunakan bahasa **English** (owner, 11 Dis 2026).
 
-Semoga hari anda diraikan dengan penuh kegembiraan bersama insan tersayang.
+**Christmas (IG/FB):**
+Merry Christmas 🎄✨
 
-Daripada kami semua di Ela's Barbershop 💈
+Wishing you a joyful day filled with love, laughter and the people who matter most.
 
-#selamatharikrismas #merrychristmas #krismas2026 #salammusimperayaan #elasbarbershop #barbermalaysia
+From all of us at Ela's Barbershop 💈
 
-**Tahun Baru (IG/FB):**
-Selamat Tahun Baru 2027 🎉
+#merrychristmas #christmas2026 #seasonsgreetings #elasbarbershop #barbermalaysia #malaysia
 
-Terima kasih atas sokongan anda sepanjang 2026. Gaya baru, semangat baru! ✂️
+**New Year (IG/FB):**
+Happy New Year 2027 🎉
 
-Daripada kami semua di Ela's Barbershop 💈
+Thank you for your support throughout 2026. New year, fresh look, new energy! ✂️
 
-#selamattahunbaru #happynewyear #2027 #tahunbaru2027 #elasbarbershop #barbermalaysia
+From all of us at Ela's Barbershop 💈
 
-Threads: kapsyen yang sama, hashtag dikurangkan kepada 3.
+#happynewyear #hello2027 #newyear2027 #elasbarbershop #barbermalaysia #malaysia
+
+Threads: same caption, hashtags cut down to 3.
