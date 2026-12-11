@@ -99,3 +99,8 @@ Sahkan tarikh cuti umum rasmi sebelum menjadualkan.
 - Merdeka: Happy Merdeka, Malaysia! 🇲🇾 Pride you can see, in every line. 70 years of independence. Proud to be Malaysian. #merdeka #harikebangsaan #malaysia70 #elasbarbershop #barbermalaysia #malaysia
 - Hari Malaysia: Happy Malaysia Day 🇲🇾 Every style, every story, one Malaysia. Proud to serve every Malaysian. #harimalaysia #malaysiaday #elasbarbershop #barbermalaysia #malaysia
 - Deepavali: Happy Deepavali 🪔 Light up your look. May this festival of lights bring you joy. #happydeepavali #deepavali2027 #festivaloflights #elasbarbershop #barbermalaysia #malaysia
+
+### Reel Krismas (9:16, 16.3 s)
+`posters/reels/renders/krismas-2026.mp4`, dibina dengan `python3 posters/reels/festive/xmas.py && posters/reels/render.sh krismas-2026`.
+Animasi: tiang barber naik (jalur berputar), 4 sikat jatuh ikut beat, hiasan gunting/bola pop, bintang berpusing + cahaya,
+"Merry / Christmas" dihentak masuk, salji sepanjang video, outro logo Elas. Muzik `elas-trap-100.mp3` (100 BPM), −14.9 LUFS, puncak −2.8 dBFS.
