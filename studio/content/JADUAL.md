@@ -201,8 +201,12 @@ ditukar kepada Reel bermuzik atas permintaan owner ("use some trap music").
 | Jum 25 Dis 2026 08:00 | 9:16 | `posters/reels/renders/krismas-2026.mp4` (16 s) | Instagram Reel | 465292190 |
 | Jum 25 Dis 2026 08:00 | 16:9 | `posters/reels/renders/krismas-2026-16x9.mp4` (12 s) | Facebook video | 465292003 |
 | Jum 25 Dis 2026 08:00 | 16:9 | `posters/reels/renders/krismas-2026-16x9.mp4` | Threads | 465281058 |
+| Jum 25 Dis 2026 08:00 | 9:16 | `posters/reels/renders/krismas-2026.mp4` | TikTok + YouTube Short | 465293170 |
+| Jum 25 Dis 2026 08:00 | 16:9 | `posters/reels/renders/krismas-2026-16x9.mp4` | YouTube video | 465292909 |
 | Jum 1 Jan 2027 00:05 | 9:16 | `posters/reels/renders/tahun-baru-2027.mp4` (12 s) | Instagram Reel | 465292217 |
 | Jum 1 Jan 2027 00:05 | 16:9 | `posters/reels/renders/tahun-baru-2027-16x9.mp4` (12 s) | Facebook video | 465292141 |
 | Jum 1 Jan 2027 00:05 | 16:9 | `posters/reels/renders/tahun-baru-2027-16x9.mp4` | Threads | 465281119 |
+| Jum 1 Jan 2027 00:05 | 9:16 | `posters/reels/renders/tahun-baru-2027.mp4` | TikTok + YouTube Short | 465293189 |
+| Jum 1 Jan 2027 00:05 | 16:9 | `posters/reels/renders/tahun-baru-2027-16x9.mp4` | YouTube video | 465293016 |
 
-Asalnya poster gambar; diganti dengan video animasi (owner, 12 Dis): 9:16 untuk Instagram, 16:9 untuk Facebook & Threads.
+Asalnya poster gambar; diganti dengan video animasi (owner, 12 Dis): 9:16 untuk Instagram, TikTok & YouTube Short; 16:9 untuk Facebook, Threads & YouTube video. Bukan AI-generated (grafik).
