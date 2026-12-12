@@ -115,3 +115,14 @@ grafik di kiri, teks di kanan (`festive.html?...&land=1`, dijana oleh `node post
 Krismas: tiang barber, sikat jatuh ikut beat, hiasan, bintang, teks. Tahun Baru: gunting memotong "2026" sepanjang garis,
 separuh bawah jatuh, "2027" dihentak masuk + konfeti potongan rambut, teks. Animasi 7.8 s + outro Elas 16:9 4.2 s.
 Muzik `elas-trap-100.mp3`, −15 LUFS, puncak ≈ −3.5 dBFS. **Dijadualkan** (menggantikan poster gambar) 25 Dis 08:00 dan 1 Jan 00:05 di IG, FB, Threads; id dalam `studio/content/JADUAL.md`.
+
+### Festival videos (12 s, 9:16 + 16:9) — 12 Dec 2026
+
+- `posters/reels/renders/{cny,aidilfitri,aidiladha,merdeka,hari-malaysia,deepavali}-2027[-16x9].mp4`
+  built by `posters/reels/festive/fest_video.py` (art from `extract.js` → `festivals.json`), rendered with `render.sh`.
+- Music per festival, synthesised in code by `brand/tools/festive_music.py` (100 BPM, 13 s) → `brand/music/fest-*.mp3`:
+  CNY `fest-cny` (pentatonic plucks, gong, drums) · Aidilfitri `fest-raya` (rebana/kompang, accordion) ·
+  Aidiladha `fest-haji` (calm flute, pad, soft frame drum) · Merdeka `fest-merdeka` (march brass, snare) ·
+  Hari Malaysia `fest-msday` (bright mixed band) · Deepavali `fest-deepavali` (sitar-like pluck, tabla, bells).
+- Loudness ≈ −14.6 LUFS, peaks −1.5 to −2.0 dBFS. Not scheduled: Raya, Aidiladha and Deepavali dates
+  must be confirmed by the owner first.

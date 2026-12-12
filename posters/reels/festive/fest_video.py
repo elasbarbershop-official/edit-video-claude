@@ -51,10 +51,13 @@ for name, d in DATA.items():
     if name.startswith('merdeka'): d['svg'] = keep_flag_whole(d['svg'])
     h1, h2 = split_h1(d['h1']); m = d['msg'].split('<br>'); m1, m2 = m[0], (m[1] if len(m) > 1 else '')
     for land in (False, True):
+        m1, m2 = m[0], (m[1] if len(m) > 1 else '')
         W, H = (1920, 1080) if land else (1080, 1920)
         aw, ah, ax, ay = (880, 672, 60, 190) if land else (1000, 763, 40, 230)
         svg = re.sub(r'<svg width="\d+" height="\d+"', f'<svg width="{aw}" height="{ah}" viewBox="0 0 760 580" overflow="visible"', d['svg'], count=1)
         maxw, cap = (810, 124) if land else (960, 150)
         css = f"#art {{ left:{ax}px; top:{ay}px; width:{aw}px; height:{ah}px; }} #h1 {{ font-size:{fit(h1, maxw, cap)}px; }} #h2 {{ font-size:{fit(h2, maxw, cap)}px; }}"
+        if land and name.startswith('aidiladha'):   # 16:9 text column is narrower: avoid a lone "Aidiladha," line
+            m1, m2 = 'Wishing you a blessed Aidiladha,', 'full of gratitude and togetherness.'
         js = JS.replace('__W__', str(W)).replace('__H__', str(H))
         build(name + ('-16x9' if land else ''), d['tag'], d['eb'], h1, h2, m1, m2, svg, css, js, SFX, head=HEAD if land else HEAD_P, music=music, mstart=0)
