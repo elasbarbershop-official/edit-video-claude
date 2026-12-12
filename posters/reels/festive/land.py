@@ -1,4 +1,4 @@
-"""Animated 16:9 (1920x1080) 12 s versions of the Christmas and New Year posters, trap music + 16:9 Elas outro.
+"""Animated 16:9 (1920x1080) + 9:16 New Year, 12 s versions of the Christmas and New Year posters, trap music + 16:9 Elas outro.
 Usage: python3 posters/reels/festive/land.py && posters/reels/render.sh krismas-2026-16x9 tahun-baru-2027-16x9"""
 import os, shutil, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
@@ -143,9 +143,9 @@ NY_JS = r"""
     const e = document.createElementNS('http://www.w3.org/2000/svg','svg'), L = 18 + rnd()*28, bend = (rnd()-.5)*14;
     e.setAttribute('width', 60); e.setAttribute('height', 60); e.setAttribute('viewBox','-30 -30 60 60');
     e.innerHTML = `<path d="M${-L/2} 0 Q0 ${bend} ${L/2} 0" stroke="${rnd()>.45?'#FFBA00':'#FAF8F2'}" stroke-width="${3+rnd()*2.5}" stroke-linecap="round" fill="none"/>`;
-    Object.assign(e.style, { position:'absolute', left:'470px', top:'600px', opacity: 0 });
+    Object.assign(e.style, { position:'absolute', left:'__CX__px', top:'__CY__px', opacity: 0 });
     fx.appendChild(e);
-    const a = rnd()*Math.PI*2, d = 200 + rnd()*520, dx = Math.max(-440, Math.min(440, Math.cos(a)*d*1.1)), dy = Math.sin(a)*d*.75 - 120, t0 = b(5) + .05;
+    const a = rnd()*Math.PI*2, d = 200 + rnd()*520, dx = Math.max(-__CL__, Math.min(__CL__, Math.cos(a)*d*1.1)), dy = Math.sin(a)*d*.75 - 120, t0 = b(5) + .05;
     tl.fromTo(e, { x: 0, y: 0, rotation: 0, opacity: 0 }, { x: dx, y: dy, rotation: rnd()*540, opacity: .4 + rnd()*.55, duration: .9, ease: 'power3.out' }, t0);
     tl.to(e, { y: dy + 220 + rnd()*240, rotation: '+=' + (rnd()*200), duration: T - t0 - .9, ease: 'none' }, t0 + .9);
   }
@@ -170,14 +170,15 @@ NY_SFX = [('impact-bass-2.mp3', 0, 0.69, 1.9, .5), ('whoosh-short.mp3', b(.5), .
     [('whoosh.mp3', b(4.5), .5, 0, .5), ('impact-bass-1.mp3', b(5) + .05, .9, 0, .6), ('sparkle.mp3', b(5.3), 1.2, 0, .5),
      ('whoosh-short.mp3', b(7) - .05, .4, 0, .5), ('impact-bass-2.mp3', b(8), .69, 1.9, .5)]
 
-def build(name, tag, eb, h1, h2, m1, m2, art, css, js, sfx):
+def build(name, tag, eb, h1, h2, m1, m2, art, css, js, sfx, head=None, conf=(470, 600, 440)):
     D = os.path.join(HERE, '..', 'build', name)
     tags = '\n  '.join(
         f'<audio id="sfx-{i}" class="clip" src="assets/sfx/{f}" data-start="{st}" data-duration="{du}"'
         + (f' data-media-start="{ms}"' if ms else '') + f' data-volume="{v}" data-track-index="{2 + i % 3}"></audio>'
         for i, (f, st, du, ms, v) in enumerate(sfx))
     hold = str(round(OUTRO + .4 - b(10), 2))
-    html = HEAD
+    html = head or HEAD
+    js = js.replace('__CX__', str(conf[0])).replace('__CY__', str(conf[1])).replace('__CL__', str(conf[2]))
     for k, v in [('__CSS__', css), ('__ART__', art), ('__JS__', js.replace('__HOLD__', hold)), ('__SFX__', tags), ('__TAG__', tag),
                  ('__EB__', eb), ('__H1__', h1), ('__H2__', h2), ('__M1__', m1), ('__M2__', m2), ('__TOTAL__', str(TOTAL)),
                  ('__OUTRO__', str(OUTRO)), ('__MUSIC__', MUSIC), ('__MSTART__', str(MSTART)), ('__B__', str(B))]:
@@ -194,7 +195,24 @@ def build(name, tag, eb, h1, h2, m1, m2, art, css, js, sfx):
     open(os.path.join(D, 'index.html'), 'w').write(html)
     print(name, TOTAL, 's')
 
+HEAD_P = (HEAD.replace('data-resolution="landscape"', 'data-resolution="portrait"')
+  .replace('content="width=1920, height=1080"', 'content="width=1080, height=1920"')
+  .replace('width:1920px; height:1080px;', 'width:1080px; height:1920px;')
+  .replace('data-width="1920" data-height="1080"', 'data-width="1080" data-height="1920"')
+  .replace('compositions/elas-outro-16x9.html', 'compositions/elas-outro.html')
+  .replace('radial-gradient(90% 90% at 30% 100%', 'radial-gradient(120% 70% at 50% 100%')
+  .replace('#top { position:absolute; left:104px; right:110px; top:70px;', '#top { position:absolute; left:72px; right:72px; top:110px;')
+  .replace('#txt { position:absolute; left:1000px; right:110px; top:300px; z-index:3; }', '#txt { position:absolute; left:60px; right:60px; top:1090px; z-index:3; text-align:center; } #txt .eb { justify-content:center; } #txt .eb::after { content:""; width:46px; height:3px; background:#FFBA00; }')
+  .replace("font-size:124px; }", "font-size:150px; }")
+  .replace('#msg { margin-top:34px; font-weight:600; font-size:34px;', '#msg { margin-top:40px; font-weight:600; font-size:38px;')
+  .replace('#foot { position:absolute; left:1000px; right:110px; top:925px;', '#foot { position:absolute; left:72px; right:72px; top:1700px; text-align:center;')
+  .replace("transformOrigin: '0% 50%'", "transformOrigin: '50% 50%'"))
+NY_CSS_P = NY_CSS.replace('#art { left:60px; top:190px;', '#art { left:100px; top:250px;')
+
 build('krismas-2026-16x9', '25.12', "Season's greetings", 'Merry', 'Christmas',
       'Look sharp, celebrate sharper.', 'Have a joyful Christmas with your loved ones.', XMAS_ART, XMAS_CSS, XMAS_JS, XMAS_SFX)
 build('tahun-baru-2027-16x9', '01.01', 'Cut the old. Style the new.', 'Happy', 'New Year',
       'Thank you for your support throughout 2026.', 'New year, fresh cut, new you!', NY_ART, NY_CSS, NY_JS, NY_SFX)
+build('tahun-baru-2027', '01.01', 'Cut the old. Style the new.', 'Happy', 'New Year',
+      'Thank you for your support throughout 2026.', 'New year, fresh cut, new you!', NY_ART, NY_CSS_P, NY_JS, NY_SFX,
+      head=HEAD_P, conf=(510, 635, 500))
