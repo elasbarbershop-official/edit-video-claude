@@ -47,11 +47,25 @@ jobs.push(
   ['festive/hari-malaysia-2027', 'festive.html?' + new URLSearchParams({kind:'msday', tag:'16.09', eb:'Every style, one Malaysia', h1:'Happy<br><em>Malaysia Day</em>', msg:'Every style, every story, one Malaysia.<br>Proud to serve every Malaysian.', foot:"From all of us at Ela's Barbershop<span>www.elasbarbershop.com</span>"})],
   ['festive/deepavali-2027', 'festive.html?' + new URLSearchParams({kind:'deepavali', tag:'2027', eb:'Festival of lights', h1:'Happy <em>Deepavali</em>', hs:'90', msg:'Light up your look.<br>Wishing you a joyful festival of lights.', foot:"From all of us at Ela's Barbershop<span>www.elasbarbershop.com</span>"})],
 );
-module.exports = { jobs, src };
+// Landscape 16:9 downloads (Christmas + New Year)
+fs.mkdirSync(path.join(__dirname, 'festive', 'landscape'), { recursive: true });
+const landJobs = jobs.filter(j => /festive\/(krismas-2026|tahun-baru-2027)$/.test(j[0])).map(([n, u]) => {
+  const q = new URLSearchParams(u.split('?')[1]); q.set('land', '1');
+  if (n.includes('tahun')) { q.set('h1', 'Happy<br><em>New Year</em>'); q.set('z', '1.05'); }
+  return [n.replace('festive/', 'festive/landscape/') + '-16x9', 'festive.html?' + q];
+});
+module.exports = { jobs, src, landJobs };
 if (require.main === module) (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
   for (const [name, url] of jobs) {
+    await p.goto(src + '/' + url, { waitUntil: 'networkidle' });
+    await p.evaluate(() => document.fonts.ready);
+    await p.screenshot({ path: path.join(__dirname, name + '.png') });
+    console.log(name);
+  }
+  await p.setViewportSize({ width: 1920, height: 1080 });
+  for (const [name, url] of landJobs) {
     await p.goto(src + '/' + url, { waitUntil: 'networkidle' });
     await p.evaluate(() => document.fonts.ready);
     await p.screenshot({ path: path.join(__dirname, name + '.png') });

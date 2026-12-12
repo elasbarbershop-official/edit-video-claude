@@ -104,3 +104,7 @@ Sahkan tarikh cuti umum rasmi sebelum menjadualkan.
 `posters/reels/renders/krismas-2026.mp4`, dibina dengan `python3 posters/reels/festive/xmas.py && posters/reels/render.sh krismas-2026`.
 Animasi: tiang barber naik (jalur berputar), 4 sikat jatuh ikut beat, hiasan gunting/bola pop, bintang berpusing + cahaya,
 "Merry / Christmas" dihentak masuk, salji sepanjang video, outro logo Elas. Muzik `elas-trap-100.mp3` (100 BPM), −14.9 LUFS, puncak −2.8 dBFS.
+
+### Versi landscape 16:9 (1920×1080, untuk muat turun sahaja)
+`posters/festive/landscape/krismas-2026-16x9.png`, `posters/festive/landscape/tahun-baru-2027-16x9.png`:
+grafik di kiri, teks di kanan (`festive.html?...&land=1`, dijana oleh `node posters/render.js`). Tidak dijadualkan.

@@ -22,6 +22,16 @@
   .scis { position:absolute; left:-10px; top:38px; }
   .art.ny { display:flex; flex-direction:column; align-items:center; justify-content:center; }
   .year span { color:transparent; -webkit-text-stroke:5px var(--cream); }
+  /* landscape 16:9 (land=1): art left, text column right */
+  html.land, html.land body { width:1920px; height:1080px; }
+  .land > .top { left:104px; right:110px; top:70px; }
+  .land .art { left:80px; right:auto; top:118px; width:640px; height:620px; zoom:var(--z,1.3); }
+  .land .txt { left:1000px; right:110px; top:300px; text-align:left; }
+  .land .txt .eyebrow { justify-content:flex-start; }
+  .land .txt .eyebrow::after { display:none; }
+  .land .txt .h1 { font-size:124px; }
+  .land .msg { margin:34px 0 0; font-size:34px; }
+  .land .footer { left:1000px; right:110px; bottom:70px; }
 </style></head>
 <body>
   <div class="fx" id="fx"></div>
@@ -40,6 +50,10 @@
   document.querySelector('.footer').style.justifyContent = 'center';
   document.querySelector('.footer .book').style.textAlign = 'center';
   document.querySelector('.footer .logo').style.display = 'none';
+  const land = q.get('land') === '1';
+  if (land) { document.documentElement.classList.add('land'); document.body.classList.add('land');
+    if (q.get('z')) document.querySelector('.art').style.setProperty('--z', q.get('z'));
+    document.querySelector('.footer').style.justifyContent = 'flex-start'; document.querySelector('.footer .book').style.textAlign = 'left'; }
   const fx = $('fx');
   if (kind === 'xmas') {
     // falling snow + small stars
@@ -227,5 +241,9 @@
     }
     $('art').innerHTML = svg + '</svg>';
   }
+  if (land) [...fx.children].forEach(e => {
+    const L = parseFloat(e.style.left), T = parseFloat(e.style.top);
+    if (kind === 'ny') { e.style.left = 40 + L*860/1080 + 'px'; e.style.top = 150 + (T-190)*700/580 + 'px'; }
+    else { e.style.left = L*1920/1080 + 'px'; e.style.top = (T-120)*0.8 + 'px'; } });
 </script>
 </body></html>
