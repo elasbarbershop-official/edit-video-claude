@@ -170,7 +170,7 @@ NY_SFX = [('impact-bass-2.mp3', 0, 0.69, 1.9, .5), ('whoosh-short.mp3', b(.5), .
     [('whoosh.mp3', b(4.5), .5, 0, .5), ('impact-bass-1.mp3', b(5) + .05, .9, 0, .6), ('sparkle.mp3', b(5.3), 1.2, 0, .5),
      ('whoosh-short.mp3', b(7) - .05, .4, 0, .5), ('impact-bass-2.mp3', b(8), .69, 1.9, .5)]
 
-def build(name, tag, eb, h1, h2, m1, m2, art, css, js, sfx, head=None, conf=(470, 600, 440)):
+def build(name, tag, eb, h1, h2, m1, m2, art, css, js, sfx, head=None, conf=(470, 600, 440), music=MUSIC, mstart=MSTART):
     D = os.path.join(HERE, '..', 'build', name)
     tags = '\n  '.join(
         f'<audio id="sfx-{i}" class="clip" src="assets/sfx/{f}" data-start="{st}" data-duration="{du}"'
@@ -181,14 +181,14 @@ def build(name, tag, eb, h1, h2, m1, m2, art, css, js, sfx, head=None, conf=(470
     js = js.replace('__CX__', str(conf[0])).replace('__CY__', str(conf[1])).replace('__CL__', str(conf[2]))
     for k, v in [('__CSS__', css), ('__ART__', art), ('__JS__', js.replace('__HOLD__', hold)), ('__SFX__', tags), ('__TAG__', tag),
                  ('__EB__', eb), ('__H1__', h1), ('__H2__', h2), ('__M1__', m1), ('__M2__', m2), ('__TOTAL__', str(TOTAL)),
-                 ('__OUTRO__', str(OUTRO)), ('__MUSIC__', MUSIC), ('__MSTART__', str(MSTART)), ('__B__', str(B))]:
+                 ('__OUTRO__', str(OUTRO)), ('__MUSIC__', music), ('__MSTART__', str(mstart)), ('__B__', str(B))]:
         html = html.replace(k, v)
     for sub in ('assets/vendor', 'assets/sfx', 'assets/music', 'img'):
         os.makedirs(os.path.join(D, sub), exist_ok=True)
     shutil.copy(os.path.join(REPO, 'haircut-0812/assets/vendor/gsap.min.js'), os.path.join(D, 'assets/vendor'))
     for f in {x[0] for x in sfx}:
         shutil.copy(os.path.join(REPO, 'haircut-0812/assets/sfx', f), os.path.join(D, 'assets/sfx'))
-    shutil.copy(os.path.join(REPO, 'brand/music', MUSIC), os.path.join(D, 'assets/music'))
+    shutil.copy(os.path.join(REPO, 'brand/music', music), os.path.join(D, 'assets/music'))
     shutil.copy(os.path.join(REPO, 'posters/src/img/logo.png'), os.path.join(D, 'img'))
     subprocess.run([os.path.join(REPO, 'brand/install-outro.sh'), D], check=True, capture_output=True)
     shutil.copy(os.path.join(REPO, 'haircut-0812/hyperframes.json'), D)

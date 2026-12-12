@@ -44,7 +44,10 @@ def keep_flag_whole(svg):  # the Jalur Gemilang must never appear half-built
     a = svg.index('<rect x="170" y="70"'); z = svg.index('fill="#FFCC00"></path>', svg.index('<circle', a)) + len('fill="#FFCC00"></path>')
     return svg[:a] + '<g>' + svg[a:z] + '</g>' + svg[z:]
 
+MUSIC_BY = {'cny': 'cny', 'aidilfitri': 'raya', 'aidiladha': 'haji', 'merdeka': 'merdeka', 'hari-malaysia': 'msday', 'deepavali': 'deepavali'}
+
 for name, d in DATA.items():
+    music = 'fest-%s.mp3' % MUSIC_BY[name.rsplit('-', 1)[0]]   # brand/tools/festive_music.py
     if name.startswith('merdeka'): d['svg'] = keep_flag_whole(d['svg'])
     h1, h2 = split_h1(d['h1']); m = d['msg'].split('<br>'); m1, m2 = m[0], (m[1] if len(m) > 1 else '')
     for land in (False, True):
@@ -54,4 +57,4 @@ for name, d in DATA.items():
         maxw, cap = (810, 124) if land else (960, 150)
         css = f"#art {{ left:{ax}px; top:{ay}px; width:{aw}px; height:{ah}px; }} #h1 {{ font-size:{fit(h1, maxw, cap)}px; }} #h2 {{ font-size:{fit(h2, maxw, cap)}px; }}"
         js = JS.replace('__W__', str(W)).replace('__H__', str(H))
-        build(name + ('-16x9' if land else ''), d['tag'], d['eb'], h1, h2, m1, m2, svg, css, js, SFX, head=HEAD if land else HEAD_P)
+        build(name + ('-16x9' if land else ''), d['tag'], d['eb'], h1, h2, m1, m2, svg, css, js, SFX, head=HEAD if land else HEAD_P, music=music, mstart=0)
