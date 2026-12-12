@@ -209,10 +209,11 @@ HEAD_P = (HEAD.replace('data-resolution="landscape"', 'data-resolution="portrait
   .replace("transformOrigin: '0% 50%'", "transformOrigin: '50% 50%'"))
 NY_CSS_P = NY_CSS.replace('#art { left:60px; top:190px;', '#art { left:100px; top:250px;')
 
-build('krismas-2026-16x9', '25.12', "Season's greetings", 'Merry', 'Christmas',
-      'Look sharp, celebrate sharper.', 'Have a joyful Christmas with your loved ones.', XMAS_ART, XMAS_CSS, XMAS_JS, XMAS_SFX)
-build('tahun-baru-2027-16x9', '01.01', 'Cut the old. Style the new.', 'Happy', 'New Year',
-      'Thank you for your support throughout 2026.', 'New year, fresh cut, new you!', NY_ART, NY_CSS, NY_JS, NY_SFX)
-build('tahun-baru-2027', '01.01', 'Cut the old. Style the new.', 'Happy', 'New Year',
-      'Thank you for your support throughout 2026.', 'New year, fresh cut, new you!', NY_ART, NY_CSS_P, NY_JS, NY_SFX,
-      head=HEAD_P, conf=(510, 635, 500))
+if __name__ == '__main__':
+    build('krismas-2026-16x9', '25.12', "Season's greetings", 'Merry', 'Christmas',
+          'Look sharp, celebrate sharper.', 'Have a joyful Christmas with your loved ones.', XMAS_ART, XMAS_CSS, XMAS_JS, XMAS_SFX)
+    build('tahun-baru-2027-16x9', '01.01', 'Cut the old. Style the new.', 'Happy', 'New Year',
+          'Thank you for your support throughout 2026.', 'New year, fresh cut, new you!', NY_ART, NY_CSS, NY_JS, NY_SFX)
+    build('tahun-baru-2027', '01.01', 'Cut the old. Style the new.', 'Happy', 'New Year',
+          'Thank you for your support throughout 2026.', 'New year, fresh cut, new you!', NY_ART, NY_CSS_P, NY_JS, NY_SFX,
+          head=HEAD_P, conf=(510, 635, 500))
