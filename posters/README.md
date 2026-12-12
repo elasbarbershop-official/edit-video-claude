@@ -108,3 +108,10 @@ Animasi: tiang barber naik (jalur berputar), 4 sikat jatuh ikut beat, hiasan gun
 ### Versi landscape 16:9 (1920×1080, untuk muat turun sahaja)
 `posters/festive/landscape/krismas-2026-16x9.png`, `posters/festive/landscape/tahun-baru-2027-16x9.png`:
 grafik di kiri, teks di kanan (`festive.html?...&land=1`, dijana oleh `node posters/render.js`). Tidak dijadualkan.
+
+### Video animasi landscape 16:9 (12 s, untuk muat turun)
+`posters/reels/renders/krismas-2026-16x9.mp4`, `posters/reels/renders/tahun-baru-2027-16x9.mp4`
+(`python3 posters/reels/festive/land.py && posters/reels/render.sh krismas-2026-16x9 tahun-baru-2027-16x9`).
+Krismas: tiang barber, sikat jatuh ikut beat, hiasan, bintang, teks. Tahun Baru: gunting memotong "2026" sepanjang garis,
+separuh bawah jatuh, "2027" dihentak masuk + konfeti potongan rambut, teks. Animasi 7.8 s + outro Elas 16:9 4.2 s.
+Muzik `elas-trap-100.mp3`, −15 LUFS, puncak ≈ −3.5 dBFS. Tidak dijadualkan.
