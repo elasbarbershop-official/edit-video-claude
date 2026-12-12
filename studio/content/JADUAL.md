@@ -210,3 +210,15 @@ ditukar kepada Reel bermuzik atas permintaan owner ("use some trap music").
 | Jum 1 Jan 2027 00:05 | 16:9 | `posters/reels/renders/tahun-baru-2027-16x9.mp4` | YouTube video | 465293016 |
 
 Asalnya poster gambar; diganti dengan video animasi (owner, 12 Dis): 9:16 untuk Instagram, TikTok & YouTube Short; 16:9 untuk Facebook, Threads & YouTube video. Bukan AI-generated (grafik).
+
+## Ucapan perayaan 2027: CNY, Merdeka, Hari Malaysia (owner approved 13 Dis 2026)
+
+Semua 08:00 (Asia/Kuala_Lumpur), auto-publish, tidak ditanda AI. 9:16 → IG Reel, TikTok + YT Short; 16:9 → FB, Threads, YT video.
+
+| Perayaan | Tarikh | IG | FB | Threads | TikTok+YT Short | YT video |
+|---|---|---|---|---|---|---|
+| Tahun Baru Cina | Sab 6 Feb 2027 | 465460782 | 465460828 | 465460863 | 465460905 | 465460930 |
+| Merdeka | Sel 31 Ogos 2027 | 465460990 | 465461028 | 465461058 | 465461090 | 465461126 |
+| Hari Malaysia | Kha 16 Sep 2027 | 465461212 | 465461250 | 465461279 | 465461315 | 465461358 |
+
+Belum dijadualkan (tunggu tarikh rasmi): Aidilfitri, Aidiladha, Deepavali.
