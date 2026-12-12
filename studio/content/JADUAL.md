@@ -194,11 +194,15 @@ ditukar kepada Reel bermuzik atas permintaan owner ("use some trap music").
 | Selasa 29 Dis | tips2-04 Sebut panjang dengan jelas | 464411318 | 464411378 |
 | Khamis 31 Dis | tips2-05 Tempah awal | 464411461 | 464411499 |
 
-## Poster perayaan (owner approved 12 Dis 2026)
+## Ucapan perayaan: video 2 saiz (owner approved 12 Dis 2026)
 
-| Tarikh | Poster | IG+FB | Threads |
-|---|---|---|---|
-| Jum 25 Dis 2026 08:00 | `posters/reels/renders/krismas-2026-16x9.mp4` (video animasi 16:9, 12 s; IG Reel, FB video) | 465281005 | 465281058 |
-| Jum 1 Jan 2027 00:05 | `posters/reels/renders/tahun-baru-2027-16x9.mp4` (video animasi 16:9, 12 s; IG Reel, FB video) | 465281101 | 465281119 |
+| Tarikh | Saiz | Fail | Platform | Metricool id |
+|---|---|---|---|---|
+| Jum 25 Dis 2026 08:00 | 9:16 | `posters/reels/renders/krismas-2026.mp4` (16 s) | Instagram Reel | 465292190 |
+| Jum 25 Dis 2026 08:00 | 16:9 | `posters/reels/renders/krismas-2026-16x9.mp4` (12 s) | Facebook video | 465292003 |
+| Jum 25 Dis 2026 08:00 | 16:9 | `posters/reels/renders/krismas-2026-16x9.mp4` | Threads | 465281058 |
+| Jum 1 Jan 2027 00:05 | 9:16 | `posters/reels/renders/tahun-baru-2027.mp4` (12 s) | Instagram Reel | 465292217 |
+| Jum 1 Jan 2027 00:05 | 16:9 | `posters/reels/renders/tahun-baru-2027-16x9.mp4` (12 s) | Facebook video | 465292141 |
+| Jum 1 Jan 2027 00:05 | 16:9 | `posters/reels/renders/tahun-baru-2027-16x9.mp4` | Threads | 465281119 |
 
-Diganti daripada poster gambar kepada video animasi 16:9 atas permintaan owner (12 Dis 2026).
+Asalnya poster gambar; diganti dengan video animasi (owner, 12 Dis): 9:16 untuk Instagram, 16:9 untuk Facebook & Threads.
