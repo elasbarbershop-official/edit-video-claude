@@ -198,5 +198,7 @@ ditukar kepada Reel bermuzik atas permintaan owner ("use some trap music").
 
 | Tarikh | Poster | IG+FB | Threads |
 |---|---|---|---|
-| Jum 25 Dis 2026 08:00 | `posters/festive/krismas-2026.png` (Merry Christmas, comb tree) | 464440400 | 464440451 |
-| Jum 1 Jan 2027 00:05 | `posters/festive/tahun-baru-2027.png` (Happy New Year, scissors cut 2026) | 464440501 | 464440543 |
+| Jum 25 Dis 2026 08:00 | `posters/reels/renders/krismas-2026-16x9.mp4` (video animasi 16:9, 12 s; IG Reel, FB video) | 465281005 | 465281058 |
+| Jum 1 Jan 2027 00:05 | `posters/reels/renders/tahun-baru-2027-16x9.mp4` (video animasi 16:9, 12 s; IG Reel, FB video) | 465281101 | 465281119 |
+
+Diganti daripada poster gambar kepada video animasi 16:9 atas permintaan owner (12 Dis 2026).

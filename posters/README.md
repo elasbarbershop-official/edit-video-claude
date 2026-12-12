@@ -114,4 +114,4 @@ grafik di kiri, teks di kanan (`festive.html?...&land=1`, dijana oleh `node post
 (`python3 posters/reels/festive/land.py && posters/reels/render.sh krismas-2026-16x9 tahun-baru-2027-16x9`).
 Krismas: tiang barber, sikat jatuh ikut beat, hiasan, bintang, teks. Tahun Baru: gunting memotong "2026" sepanjang garis,
 separuh bawah jatuh, "2027" dihentak masuk + konfeti potongan rambut, teks. Animasi 7.8 s + outro Elas 16:9 4.2 s.
-Muzik `elas-trap-100.mp3`, −15 LUFS, puncak ≈ −3.5 dBFS. Tidak dijadualkan.
+Muzik `elas-trap-100.mp3`, −15 LUFS, puncak ≈ −3.5 dBFS. **Dijadualkan** (menggantikan poster gambar) 25 Dis 08:00 dan 1 Jan 00:05 di IG, FB, Threads; id dalam `studio/content/JADUAL.md`.
