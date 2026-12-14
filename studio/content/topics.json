@@ -591,14 +591,19 @@
    "subseries": "Sains Rambut",
    "style": "2d-motion",
    "title": "Kenapa kulit kepala cepat berminyak?",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "02-kulit-kepala-berminyak",
    "needs_fact_check": true,
    "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
    "group": "edu",
    "format": "B",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-14",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 10,
@@ -644,14 +649,19 @@
    "subseries": "Gaya Lelaki",
    "style": "2d-motion",
    "title": "Lima gaya rambut yang membuatkan lelaki nampak lebih muda.",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "05-gaya-nampak-muda",
    "needs_fact_check": false,
    "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
    "group": "psy",
    "format": "F",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-14",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 13,
@@ -810,14 +820,19 @@
    "subseries": "Barber Bercerita",
    "style": "2.5d-story",
    "title": "Apabila pelanggan berkata, “Potong sikit sahaja.”",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "15-potong-sikit-sahaja",
    "needs_fact_check": false,
    "note": "Siri tips asal (siri/), dijadual Metricool Isn/Rab/Jum",
    "group": "fun",
    "format": "E",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-14",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 23,
@@ -976,13 +991,18 @@
    "subseries": "Bisnes Di Sebalik Gunting",
    "style": "stickman",
    "title": "Berapa sebenarnya keuntungan daripada satu potongan rambut?",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "28-untung-satu-potongan",
    "needs_fact_check": false,
    "group": "biz",
    "format": "C",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-14",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 33,
@@ -1166,13 +1186,18 @@
    "subseries": "Rahsia Dunia Barber",
    "style": "documentary",
    "title": "Sejarah pekerjaan barber di dunia.",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "29-sejarah-barber",
    "needs_fact_check": true,
    "group": "edu",
    "format": "H",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-14",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 44,
@@ -1326,13 +1351,18 @@
    "subseries": "Seminit Ilmu Barber",
    "style": "product",
    "title": "Kenapa rambut menjadi keras selepas menggunakan hair spray?",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "30-hair-spray-keras",
    "needs_fact_check": true,
    "group": "promo",
    "format": "F",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-14",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 54,
@@ -1486,13 +1516,18 @@
    "subseries": "Barber Bukan Biasa",
    "style": "2.5d-story",
    "title": "Kenapa kemahiran lebih penting daripada ego?",
-   "status": "Scheduled",
+   "status": "Published",
    "slug": "31-kemahiran-vs-ego",
    "needs_fact_check": false,
    "group": "story",
    "format": "D",
    "sources": [],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-14",
+     "status": "Published"
+    }
+   ]
   },
   {
    "id": 64,
